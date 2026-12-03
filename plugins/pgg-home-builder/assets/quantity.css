@@ -1,0 +1,93 @@
+/* Home Builder 2.0.1: float WooCommerce quantity controls over product image. */
+.pgg-home .pgg-home__card-media .pgg-home__quantity{
+  position:absolute;z-index:6;inset:auto auto 9px 9px;
+  margin:0;max-width:calc(100% - 18px);
+}
+.pgg-home .pgg-home__quantity{
+  display:inline-flex;direction:ltr;align-items:center;justify-content:center;
+  gap:3px;min-width:0;min-height:46px;
+  padding:2px 4px;border:1px solid #e8ddcb;border-radius:999px;
+  background:rgba(255,255,255,.98);box-shadow:0 5px 17px rgba(35,27,18,.18);
+  -webkit-tap-highlight-color:transparent;
+}
+.pgg-home .pgg-home__quantity[data-quantity="0"]{
+  padding:2px;width:46px;height:46px;border-radius:50%;
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-btn{
+  box-sizing:border-box;display:inline-flex;flex:0 0 40px;align-items:center;justify-content:center;
+  width:40px;height:40px;min-width:40px;min-height:40px;max-width:40px;
+  margin:0!important;padding:0!important;line-height:1!important;
+  border:0!important;border-radius:50%!important;background:#fff!important;
+  color:#29231c!important;font-family:inherit;font-size:25px!important;font-weight:700!important;
+  text-transform:none!important;box-shadow:none!important;cursor:pointer;touch-action:manipulation;
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-plus{
+  background:#ffbc47!important;color:#2e2416!important;
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-minus{
+  color:#c3572e!important;font-size:25px!important;
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-btn:focus-visible{
+  outline:2px solid #9f661d!important;outline-offset:1px;
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-btn:disabled{opacity:.42!important;cursor:default!important;}
+.pgg-home .pgg-home__quantity[data-quantity="0"] .pgg-home__qty-minus,
+.pgg-home .pgg-home__quantity[data-quantity="0"] .pgg-home__qty-value{display:none!important;}
+.pgg-home .pgg-home__quantity .pgg-home__qty-value{
+  flex:0 0 auto;min-width:22px;text-align:center;color:#2f2a23;
+  font-size:14px;font-weight:850;line-height:40px;font-variant-numeric:tabular-nums;
+}
+.pgg-home .pgg-home__quantity[aria-busy="true"]{opacity:.7;}
+.pgg-home .pgg-home__quantity .pgg-home__qty-error{
+  display:none;position:absolute;bottom:calc(100% + 5px);left:0;
+  width:max-content;max-width:min(240px,calc(100vw - 42px));
+  font-size:11px;font-weight:650;line-height:1.65;color:#8c261b;
+  text-align:right;direction:rtl;background:#fff2ef;border:1px solid #efc4bb;
+  padding:7px 9px;border-radius:9px;box-shadow:0 5px 12px rgba(25,0,0,.09);
+}
+.pgg-home .pgg-home__quantity .pgg-home__qty-error.is-visible{display:block;}
+.pgg-home .pgg-home__card-media:has(.pgg-home__quantity) .pgg-home__card-peek{
+  bottom:61px;
+}
+/* The legacy card has no media overlay slot; controls remain below price. */
+.pgg-home .pgg-home__product-details>.pgg-home__quantity{align-self:flex-end;margin-top:auto;}
+@media(max-width:767px){
+ .pgg-home .pgg-home__card-media .pgg-home__quantity{left:6px;bottom:6px;max-width:calc(100% - 12px)}
+ .pgg-home .pgg-home__quantity{min-height:44px}
+ .pgg-home .pgg-home__quantity[data-quantity="0"]{width:44px;height:44px}
+ .pgg-home .pgg-home__quantity .pgg-home__qty-btn{flex-basis:38px;width:38px;height:38px;min-height:38px;min-width:38px;max-width:38px}
+ .pgg-home .pgg-home__card-media:has(.pgg-home__quantity) .pgg-home__card-peek{bottom:55px}
+}
+@media(prefers-reduced-motion:reduce){
+ .pgg-home .pgg-home__quantity,.pgg-home .pgg-home__qty-btn{transition:none!important;animation:none!important}
+}
+
+/* 2.1.2: immediate tap feedback, no blocking overlay or layout shift. */
+.pgg-home .pgg-home__quantity[aria-busy="true"]{opacity:1!important;}
+.pgg-home .pgg-home__quantity[data-pgg-qty-pending="1"]::after{
+  content:"";position:absolute;top:-3px;left:50%;width:7px;height:7px;
+  border-radius:50%;background:#da9a30;box-shadow:0 0 0 2px #fff;
+  pointer-events:none;
+}
+.pgg-home .pgg-home__qty-btn{user-select:none;-webkit-user-select:none;}
+.pgg-home .pgg-home__quick-button--accessories{
+  background:linear-gradient(135deg,#fff2e5,#fffaf5);border-color:#f0d5b3;
+}
+@media(min-width:768px){
+  .pgg-home .pgg-home__quick-links{grid-template-columns:repeat(5,minmax(0,1fr))!important;}
+}
+
+/* 2.3.2: optimized mobile touch controls after AJAX result swaps.
+   Avoid animations/filters on low-cost devices; never cover the page with a loader. */
+.pgg-home .pgg-home__quantity{contain:layout style;touch-action:manipulation}
+.pgg-home .pgg-home__quantity .pgg-home__qty-btn{transition:background-color .12s ease,transform .1s ease!important;will-change:auto}
+.pgg-home .pgg-home__quantity .pgg-home__qty-btn:active:not(:disabled){transform:scale(.92)}
+@media(max-width:767px){
+ .pgg-home .pgg-home__product--advanced{transition:none!important;box-shadow:0 2px 8px rgba(54,39,23,.05)!important}
+ .pgg-home .pgg-home__product--advanced:hover{box-shadow:0 2px 8px rgba(54,39,23,.05)!important}
+ .pgg-home .pgg-home__quantity .pgg-home__qty-btn{min-height:40px!important;min-width:40px!important;width:40px!important;height:40px!important;flex-basis:40px!important}
+}
+@media(prefers-reduced-motion:reduce){.pgg-home .pgg-home__quantity .pgg-home__qty-btn:active{transform:none!important}}
+
+/* v2.7.102: text label is shown only by the full-width buy CTA, not legacy overlays. */
+.pgg-home .pgg-home__qty-add-label{display:none!important}

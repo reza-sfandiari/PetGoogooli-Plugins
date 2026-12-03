@@ -1,0 +1,11 @@
+.product-element-top,.woocommerce ul.products li.product{position:relative}
+.pgg-expiry-badge{position:absolute;top:9px;left:9px;z-index:5;display:flex!important;flex-direction:column;align-items:center;max-width:60%;padding:5px 8px;border:1px solid #ead9b6;border-radius:9px;background:#fffdf7;color:#49361e;font:inherit;font-size:10px;line-height:1.5;pointer-events:none;direction:rtl}
+.pgg-expiry-badge bdi{font-size:12px;font-weight:800;overflow-wrap:anywhere}
+.pgg-home__card-media:has(.pgg-home__quantity)>.pgg-expiry-badge{top:9px;left:9px;right:auto;bottom:auto}
+
+/* Compact date only. Status uses the earliest of the product's recorded dates. */
+.pgg-expiry-badge.pgg-expiry-badge--later{background:#e8f5ec!important;border-color:#b6d8c0!important;color:#225a36!important}
+.pgg-expiry-badge.pgg-expiry-badge--near{background:#fff0ce!important;border-color:#e8bd63!important;color:#754300!important}
+.pgg-expiry-badge.pgg-expiry-badge--expired{background:#fce7e7!important;border-color:#e6a0a0!important;color:#922828!important}
+.pgg-expiry-badge{pointer-events:auto}
+.pgg-home__sale,.pgg-cart-card-sale,.pgg-pdp__discount{direction:ltr!important;unicode-bidi:isolate}

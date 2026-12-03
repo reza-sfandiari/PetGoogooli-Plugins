@@ -1,0 +1,14 @@
+.pgg-admin-ui .pgg-admin-shortcodes-guide h2{font-size:19px!important;margin-bottom:8px}
+.pgg-admin-ui .pgg-admin-guide-hint{padding:12px 14px;border:1px solid var(--pgg-stroke);border-radius:12px;background:var(--pgg-surface);color:var(--pgg-muted);line-height:1.9}
+.pgg-admin-ui .pgg-admin-shortcodes-groups{display:grid;gap:17px}
+.pgg-admin-ui .pgg-admin-shortcode-group h3{font-size:15px;font-weight:850;margin:10px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--pgg-stroke)}
+.pgg-admin-ui .pgg-admin-shortcode-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.pgg-admin-ui .pgg-admin-shortcode-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:13px;min-height:91px;border:1px solid var(--pgg-stroke);border-radius:12px;background:#fff;color:var(--pgg-ink);cursor:pointer;text-align:right;font-family:inherit;transition:border-color .16s,background .16s}
+.pgg-admin-ui .pgg-admin-shortcode-card:hover,.pgg-admin-ui .pgg-admin-shortcode-card:focus-visible{border-color:var(--pgg-action);background:var(--pgg-surface)}
+.pgg-admin-ui .pgg-admin-shortcode-card__name{font-size:12px;font-weight:800}
+.pgg-admin-ui .pgg-admin-shortcode-card code{display:block;max-width:100%;font-size:11px;direction:ltr;unicode-bidi:plaintext;white-space:normal;overflow-wrap:anywhere;text-align:left;color:var(--pgg-action-hover);background:var(--pgg-selected);padding:4px 7px;border-radius:6px}
+.pgg-admin-ui .pgg-admin-shortcode-card small{font-size:11px}
+.pgg-admin-ui .pgg-admin-shortcode-card .pgg-guide-on{color:#22654a}
+.pgg-admin-ui .pgg-admin-shortcode-card .pgg-guide-off{color:var(--pgg-muted)}
+@media(max-width:1100px){.pgg-admin-ui .pgg-admin-shortcode-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:670px){.pgg-admin-ui .pgg-admin-shortcode-cards{grid-template-columns:1fr}.pgg-admin-ui .pgg-admin-shortcode-card{min-height:70px}}

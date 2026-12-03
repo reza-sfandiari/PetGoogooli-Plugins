@@ -1,0 +1,23 @@
+.pgg-dynamic{--pgg-dyn-accent:#f6b83e;max-width:1280px;margin:0 auto;padding:18px 14px 44px;direction:rtl}
+.pgg-dynamic__hero{background:linear-gradient(145deg,#fff9ed,#fff0d2);border:1px solid #f5e2c5;border-radius:28px;text-align:center;padding:36px 20px}
+.pgg-dynamic__hero h2{font-size:clamp(22px,4vw,38px);margin:8px 0;color:#45311d;font-weight:900}.pgg-dynamic__hero p{color:#755f45;margin:0 0 25px}.pgg-dynamic__eyebrow{font-size:13px;font-weight:800;color:#996519}
+.pgg-dynamic__pets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:800px;margin:auto;gap:12px}.pgg-dynamic__pets button{background:#fff;border:1px solid #f0d9b3;border-radius:18px;min-height:110px;cursor:pointer;box-shadow:0 5px 20px #5d39100a;font-size:29px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;transition:transform .18s,box-shadow .18s}.pgg-dynamic__pets button strong{font-size:14px;font-weight:850}.pgg-dynamic__pets button:hover{transform:translateY(-3px);box-shadow:0 9px 25px #5d391018}
+.pgg-dynamic__catalog{padding-top:28px;scroll-margin-top:90px}.pgg-dynamic__catalog[hidden]{display:none!important}.pgg-dynamic__heading{display:flex;justify-content:space-between;align-items:center;gap:12px}.pgg-dynamic__heading h2{font-size:23px;font-weight:900}.pgg-dynamic__heading button,.pgg-dynamic__more{border-radius:999px;padding:10px 16px;background:#fff7e8;border:1px solid #f1d7a9;font-weight:750;cursor:pointer}
+.pgg-dynamic__categories{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.pgg-dynamic__categories button{border:1px solid #e8decf;background:#fff;border-radius:999px;padding:8px 12px;cursor:pointer;font-size:12px}.pgg-dynamic__categories button.is-selected{background:#f9d57c;border-color:#f2bb47}
+.pgg-dynamic__filters{background:#fff;border:1px solid #eee2d0;border-radius:18px;display:flex;align-items:end;gap:12px;flex-wrap:wrap;padding:13px;margin:12px 0 18px}.pgg-dynamic__filters label{font-size:12px;font-weight:650;display:flex;flex-direction:column;gap:5px}.pgg-dynamic__filters select{font-size:12px;border:1px solid #e4ddcf;background:#fdfbf8;border-radius:10px;padding:8px;max-width:100%}.pgg-dynamic__filters .pgg-dynamic__checkbox{flex-direction:row;align-items:center;gap:6px}.pgg-dynamic__status{font-size:13px;color:#816743;margin:8px 0}.pgg-dynamic__more{display:block;margin:22px auto}.pgg-dynamic__more[hidden]{display:none}
+.pgg-dynamic .pgg-home__product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.pgg-dynamic .pgg-home__product{min-width:0}
+@media(max-width:850px){.pgg-dynamic .pgg-home__product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+@media(max-width:520px){.pgg-dynamic{padding:10px 8px 35px}.pgg-dynamic__hero{padding:25px 12px;border-radius:19px}.pgg-dynamic__pets{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pgg-dynamic__pets button{min-height:88px;font-size:23px;border-radius:13px}.pgg-dynamic__pets button strong{font-size:11px}.pgg-dynamic__filters{gap:8px}.pgg-dynamic__filters label{flex:1 1 42%;min-width:0}}
+
+/* v2.7.16 — category browsing AJAX progress + skeleton. */
+.pgg-dynamic__status:has(.pgg-dynamic__spinner){display:flex;align-items:center;gap:9px}
+.pgg-dynamic__spinner{display:inline-block;width:20px;height:20px;flex:none;border-radius:50%;border:3px solid #f5dfbd;border-top-color:#d99625;animation:pgg-dynamic-spin .8s linear infinite}
+.pgg-dynamic__skeleton{display:contents}
+.pgg-dynamic__skeleton-card{display:flex;flex-direction:column;gap:10px;min-width:0;border:1px solid #f0e3d4;border-radius:15px;padding:9px;background:#fff}
+.pgg-dynamic__skeleton-card span{aspect-ratio:1/1;background:#f2eade;border-radius:12px}
+.pgg-dynamic__skeleton-card i{height:13px;background:#f2eade;border-radius:7px}
+.pgg-dynamic__skeleton-card i:last-child{width:64%}
+@media(prefers-reduced-motion:no-preference){.pgg-dynamic__skeleton-card span,.pgg-dynamic__skeleton-card i{animation:pgg-dynamic-pulse 1.3s ease-in-out infinite alternate}}
+@keyframes pgg-dynamic-pulse{from{opacity:.55}to{opacity:1}}
+@keyframes pgg-dynamic-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.pgg-dynamic__spinner,.pgg-dynamic__skeleton-card *{animation:none!important}}

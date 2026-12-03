@@ -1,0 +1,323 @@
+/* Advanced cards v2 — scoped to Home Builder, no global theme selectors. */
+.pgg-home .pgg-home__product--advanced{position:relative;min-width:0;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;border:1px solid #eaddca;border-radius:18px;background:#fff;box-shadow:0 4px 15px rgba(54,39,23,.05);transition:box-shadow .2s,border-color .2s}
+.pgg-home .pgg-home__product--advanced:hover{border-color:#e3bb87;box-shadow:0 9px 20px rgba(54,39,23,.09)}
+.pgg-home .pgg-home__card-media{position:relative;aspect-ratio:1;min-width:0;overflow:hidden;background:linear-gradient(140deg,#fff7e8,#faf7f0)}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-img{display:block;width:100%;height:100%;aspect-ratio:auto;background:transparent}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-img img{display:block;width:100%;height:100%;max-height:100%;max-width:100%;object-fit:contain;mix-blend-mode:normal;padding:4px}
+.pgg-home .pgg-home__product--advanced .pgg-home__sale{position:absolute;z-index:2;top:9px;right:9px;bottom:auto;left:auto;background:#d94031!important;color:#fff!important;border-radius:9px;box-shadow:0 2px 8px rgba(67,28,12,.15);padding:6px 9px;line-height:1.3;font-size:11px;font-weight:900}
+.pgg-home .pgg-home__card-peek{position:absolute;z-index:3;inset:auto 6px 6px;transform:translateY(calc(100% + 14px));opacity:0;visibility:hidden;pointer-events:none;transition:transform .8s cubic-bezier(.2,.65,.3,1),opacity .6s,visibility .8s;background:rgba(255,252,246,.975);border:1px solid #ecd6b5;border-radius:12px;box-shadow:0 4px 13px rgba(0,0,0,.13);padding:10px;color:#524335}
+.pgg-home .pgg-home__card-peek strong{display:block;margin-bottom:4px;font-size:11px;color:#a76c1d}.pgg-home .pgg-home__card-peek p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;font-size:11px;line-height:1.8}
+.pgg-home .pgg-home__product--advanced.pgg-card--peek .pgg-home__card-peek{transform:translateY(0);opacity:1;visibility:visible}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-details{display:flex;flex:1;flex-direction:column;gap:7px;padding:11px;min-width:0}
+.pgg-home .pgg-home__card-mini{display:flex;min-height:20px;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.pgg-home .pgg-home__card-brand{display:inline-flex;background:#fff2dc;border-radius:7px;padding:3px 6px;font-size:10px;max-width:100%;font-weight:800;color:#8a5e31;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pgg-home .pgg-home__in-stock{font-size:11px;color:#237b48;font-weight:800;white-space:nowrap}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-title{font-weight:850;color:#3b3028!important;line-height:1.75;font-size:13px;min-height:3.5em;max-height:3.5em}
+.pgg-home .pgg-home__rating{display:flex;gap:5px;align-items:center;min-height:16px;color:#5a4530;font-size:11px}.pgg-home .pgg-home__rating span{color:#eca500;font-size:15px}.pgg-home .pgg-home__rating small{color:#948373}
+.pgg-home .pgg-home__card-specs{display:flex;flex-wrap:wrap;gap:4px;min-width:0}
+.pgg-home .pgg-home__card-specs span{padding:4px 6px;font-size:10px;line-height:1.65;background:#fcfaf5;border:1px solid #ece4d6;border-radius:7px;overflow-wrap:anywhere;color:#655848}
+.pgg-home .pgg-home__card-specs b{color:#483e32}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-price{margin-top:auto;display:flex;align-items:center!important;justify-content:center!important;text-align:center;min-height:49px;background:#fff9ee;border:1px solid #f8ead6;border-radius:9px;padding:5px 9px}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-price ins{color:#216b40!important;font-weight:900;font-size:14px}
+.pgg-home .pgg-home__card-actions{display:flex;min-width:0;gap:6px}
+.pgg-home .pgg-home__product--advanced .pgg-home__buy{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:40px;padding:8px 7px;margin:0;background:#ffc05d!important;border:1px solid #efac40;border-radius:10px;color:#4a2d10!important;font-size:11px;font-weight:900;line-height:1.45;white-space:normal}
+.pgg-home .pgg-home__card-view{display:inline-flex;align-items:center;justify-content:center;padding:8px 10px;border-radius:10px;border:1px solid #ebdac1;background:#fffcf7;min-height:40px;color:#82511d!important;font-weight:800;font-size:11px;white-space:nowrap}
+.pgg-home .pgg-home__marketplace{display:block;text-align:center;padding:7px 8px;border:1px dashed #c6ade4;border-radius:9px;background:#faf4ff;color:#69418a!important;font-weight:800;font-size:11px}
+.pgg-home .pgg-home__card-description{margin-top:2px;padding-top:7px;border-top:1px dashed #e7d9c7;min-width:0}
+.pgg-home .pgg-home__card-description summary{display:flex;align-items:center;justify-content:space-between;min-height:29px;list-style:none;cursor:pointer;font-size:11px;font-weight:850;color:#9b6722}
+.pgg-home .pgg-home__card-description summary::-webkit-details-marker{display:none}
+/* v2.7.108: Keep Persian summary text upright when the native details opens.
+   The previous selector rotated *both* spans, including "توضیحات بیشتر". */
+.pgg-home .pgg-home__card-description>summary{direction:rtl;text-align:right}
+.pgg-home .pgg-home__card-description>summary>span:first-child{transform:none!important;writing-mode:horizontal-tb}
+.pgg-home .pgg-home__card-description>summary .pgg-home__card-description-toggle{transform:none!important}
+.pgg-home .pgg-home__card-description-body{font-size:11px;line-height:2;color:#5f5348;overflow-wrap:anywhere;padding:10px;background:#fffaf4;border-radius:9px;margin-top:6px}
+.pgg-home .pgg-home__card-description-body a{color:#965f17!important;font-weight:800}
+@media(max-width:767px){.pgg-home .pgg-home__product--advanced{border-radius:14px}.pgg-home .pgg-home__product--advanced .pgg-home__product-details{padding:8px;gap:5px}.pgg-home .pgg-home__product--advanced .pgg-home__product-title{font-size:11px;line-height:1.65;min-height:3.3em;max-height:3.3em}.pgg-home .pgg-home__product--advanced .pgg-home__product-price{min-height:45px;padding:4px}.pgg-home .pgg-home__product--advanced .pgg-home__product-price ins{font-size:12px}.pgg-home .pgg-home__card-brand,.pgg-home .pgg-home__in-stock{font-size:9.5px}.pgg-home .pgg-home__card-specs span{font-size:9px}.pgg-home .pgg-home__product--advanced .pgg-home__buy,.pgg-home .pgg-home__card-view{min-height:39px;font-size:10px;padding:7px 5px}.pgg-home .pgg-home__card-peek{padding:7px;inset:auto 4px 4px}.pgg-home .pgg-home__card-peek p{font-size:10px}}
+@media(max-width:350px){.pgg-home .pgg-home__card-actions{flex-wrap:wrap}.pgg-home .pgg-home__card-actions>*{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.pgg-home .pgg-home__product--advanced,.pgg-home .pgg-home__card-peek{transition:none!important}.pgg-home .pgg-home__card-peek{visibility:hidden!important}}
+
+/* 2.1.1: optional Digipay installment card — not the Woodmart badge overlay. */
+.pgg-home .pgg-home__digipay-estimate,
+.pgg-home .pgg-home__digipay-provider{
+  box-sizing:border-box;position:relative;display:flex;align-items:center;
+  width:100%;min-width:0;gap:8px;direction:rtl;margin-top:2px;
+  padding:7px 8px;border:1px solid #d9d0fe;border-radius:11px;
+  background:linear-gradient(105deg,#f6f2ff,#fff);color:#4b328b;
+}
+.pgg-home .pgg-home__digipay-estimate{flex-wrap:wrap;}
+.pgg-home .pgg-home__digipay-number{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:0 0 36px;min-width:36px;height:39px;border-radius:8px;background:#6040ed;color:#fff;line-height:1.07;}
+.pgg-home .pgg-home__digipay-number b{font-size:20px;font-weight:900;color:#fff;}
+.pgg-home .pgg-home__digipay-number small{font-size:9px;color:#fff;}
+.pgg-home .pgg-home__digipay-copy{display:flex;flex:1 1 85px;flex-direction:column;gap:3px;min-width:0;font-size:10px;line-height:1.5;}
+.pgg-home .pgg-home__digipay-copy strong{font-size:11px;font-weight:850;color:#5331aa;}
+.pgg-home .pgg-home__digipay-copy small{font-size:10px;line-height:1.6;color:#5c4b81;overflow-wrap:anywhere;}
+.pgg-home .pgg-home__digipay-copy bdi{font-weight:800;color:#392278;}
+.pgg-home .pgg-home__digipay-note{flex:1 1 100%;font-size:9px;line-height:1.5;color:#78669d;text-align:right;}
+/* Provider HTML is confined to Home Builder. Unlike the source Woodmart badge
+   it must never be an absolute overlay or a very high z-index over cart controls. */
+.pgg-home .pgg-home__digipay-provider .digipay-badge-list-container{
+  position:static!important;inset:auto!important;display:flex!important;align-items:center;
+  gap:7px;z-index:auto!important;max-width:100%!important;width:100%!important;
+  background:none!important;box-shadow:none!important;border:0!important;
+}
+.pgg-home .pgg-home__digipay-provider :is(.digipay-badge-list-item,.digipay-badge-list-price,.digipay-badge-list-installments){
+  position:static!important;max-width:100%;min-width:0;
+}
+.pgg-home .pgg-home__digipay-provider .digipay-badge-list-installments{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:800;}
+.pgg-home .pgg-home__digipay-provider .digipay-badge-list-price h4{margin:0;font-size:12px;line-height:1.6;}
+.pgg-home .pgg-home__digipay-provider .woocommerce-Price-currencySymbol{display:inline!important;}
+@media(max-width:767px){
+ .pgg-home .pgg-home__digipay-estimate,.pgg-home .pgg-home__digipay-provider{gap:5px;padding:6px;border-radius:9px;}
+ .pgg-home .pgg-home__digipay-number{flex-basis:30px;min-width:30px;height:35px;}
+ .pgg-home .pgg-home__digipay-copy{flex-basis:70px;}
+ .pgg-home .pgg-home__digipay-copy strong{font-size:10px;}
+ .pgg-home .pgg-home__digipay-copy small{font-size:9px;}
+}
+
+/* 2.3.5 — WooCommerce product gallery, no layout shift or touch hijacking. */
+.pgg-home .pgg-home__gallery-arrow{position:absolute;z-index:4;top:46%;width:30px;height:34px;padding:0;display:grid;place-items:center;border:1px solid #f0d8b0;border-radius:11px;background:rgba(255,255,255,.94);color:#815020;font-size:25px;line-height:1;cursor:pointer;box-shadow:0 3px 10px rgba(72,45,12,.10);touch-action:manipulation}
+.pgg-home .pgg-home__gallery-arrow--prev{right:5px}
+.pgg-home .pgg-home__gallery-arrow--next{left:5px}
+.pgg-home .pgg-home__gallery-arrow:hover{background:#ffbc47;color:#432909}
+.pgg-home .pgg-home__gallery-counter{position:absolute;z-index:4;bottom:7px;right:7px;padding:3px 7px;background:rgba(255,255,255,.94);color:#775330;font-size:10px;font-weight:850;border-radius:99px;direction:ltr;line-height:1.5;pointer-events:none}
+.pgg-home .pgg-home__gallery-thumbs{display:flex;justify-content:center;align-items:center;gap:6px;padding:5px 7px;min-height:45px;max-width:100%;overflow:hidden;background:#fffaf0;border-bottom:1px solid #eee0c9}
+.pgg-home .pgg-home__gallery-thumb{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;overflow:hidden;padding:2px;margin:0;border:1px solid #eee0cc;border-radius:9px;background:white;cursor:pointer;touch-action:manipulation;transition:border-color .18s,box-shadow .18s}
+.pgg-home .pgg-home__gallery-thumb.is-active{border-color:#e3a637;box-shadow:0 0 0 2px rgba(255,188,71,.25)}
+.pgg-home .pgg-home__gallery-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.pgg-home .pgg-home__gallery-thumb:focus-visible,.pgg-home .pgg-home__gallery-arrow:focus-visible{outline:2px solid #e6a031;outline-offset:2px}
+/* Variable-product CTA — whole card width, two lines and premium touch area. */
+.pgg-home .pgg-home__variation-preview{padding:8px 9px;background:#fbfaf5;border:1px solid #eee3d3;border-radius:10px;display:grid;gap:6px;min-width:0}
+.pgg-home .pgg-home__variation-label{font-size:10px;font-weight:850;color:#69533c}
+.pgg-home .pgg-home__variation-tags{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.pgg-home .pgg-home__variation-tags span{border-radius:7px;background:#fff;border:1px solid #e6d7bc;color:#654d32;padding:4px 7px;font-size:10px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pgg-home .pgg-home__card-actions{width:100%}
+.pgg-home .pgg-home__card-options--premium{width:100%;min-height:52px;display:flex;align-items:center;gap:8px;justify-content:space-between;padding:7px 10px!important;border:1px solid #e5a631!important;border-radius:11px!important;background:linear-gradient(110deg,#ffe4a0,#ffbd4d)!important;color:#412c13!important;box-shadow:0 4px 8px rgba(172,109,18,.1);text-align:right;white-space:normal;transition:background .2s,box-shadow .2s}
+.pgg-home .pgg-home__card-options--premium:hover{background:#ffd27a!important;box-shadow:0 5px 14px rgba(172,109,18,.17)}
+.pgg-home .pgg-home__options-icon{width:31px;height:31px;flex:0 0 31px;display:grid;place-items:center;border-radius:9px;background:#fff5df;font-size:16px;color:#9d6625}
+.pgg-home .pgg-home__options-copy{display:flex;flex:1;flex-direction:column;min-width:0;gap:2px}
+.pgg-home .pgg-home__options-copy strong{font-weight:900;font-size:12px;line-height:1.4;color:#412b13}
+.pgg-home .pgg-home__options-copy small{font-size:10px;line-height:1.5;font-weight:600;color:#785d38}
+.pgg-home .pgg-home__options-chevron{font-size:25px;font-weight:900;line-height:1;color:#79531f}
+@media(max-width:767px){.pgg-home .pgg-home__gallery-thumbs{gap:4px;padding:4px;min-height:40px}.pgg-home .pgg-home__gallery-thumb{height:29px;width:29px;flex-basis:29px}.pgg-home .pgg-home__gallery-arrow{width:27px;height:30px;font-size:21px}.pgg-home .pgg-home__options-icon{display:none}.pgg-home .pgg-home__options-copy strong{font-size:10.5px}.pgg-home .pgg-home__options-copy small{font-size:9px}.pgg-home .pgg-home__card-options--premium{min-height:49px;padding:6px 7px!important}.pgg-home .pgg-home__variation-tags span{font-size:9px;padding:3px 5px}}
+@media(prefers-reduced-motion:reduce){.pgg-home .pgg-home__gallery-thumb,.pgg-home .pgg-home__card-options--premium{transition:none!important}}
+
+/* 2.5.6 – Compact RTL mobile cards. Keep imagery uncropped and action targets usable. */
+@media (max-width:767px){
+ .pgg-home .pgg-home__product-grid{align-items:start!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.18!important}
+ .pgg-home.pgg-home--mobile-1 .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.52!important;max-height:310px}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-img img{object-fit:contain!important;padding:2px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-details{flex:0 0 auto!important;padding:7px!important;gap:4px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-title{min-height:0!important;max-height:none!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical;overflow:hidden;line-height:1.5!important}
+ .pgg-home .pgg-home__card-mini{min-height:0;gap:3px}
+ .pgg-home .pgg-home__card-specs{gap:3px}
+ .pgg-home .pgg-home__card-specs span{padding:2px 5px!important;line-height:1.35!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-price{margin-top:2px!important;min-height:36px!important;padding:3px 5px!important;gap:0!important}
+ .pgg-home .pgg-home__product-price del{line-height:1.15}
+ .pgg-home .pgg-home__gallery-thumbs{min-height:0!important;padding:3px 4px!important;gap:4px!important}
+ .pgg-home .pgg-home__gallery-thumb{height:27px!important;width:27px!important;flex-basis:27px!important}
+ .pgg-home .pgg-home__variation-preview{padding:5px 6px!important;gap:3px!important}
+ .pgg-home .pgg-home__variation-tags{gap:3px!important}
+ .pgg-home .pgg-home__variation-tags span{padding:2px 5px!important}
+ .pgg-home .pgg-home__card-options--premium{min-height:43px!important;padding:5px 7px!important;gap:5px!important}
+ .pgg-home .pgg-home__options-copy{gap:0!important}
+ .pgg-home .pgg-home__options-chevron{font-size:22px}
+}
+
+/* 2.5.7 — Mobile product cards: real flex growth, no blank tail under price.
+   Scope to the Home Builder and do not modify desktop or WooCommerce product pages. */
+@media (max-width:767px){
+  .pgg-home .pgg-home__product-grid{
+    align-items:stretch!important;
+    grid-auto-rows:auto;
+  }
+  .pgg-home .pgg-home__product-grid > .pgg-home__product--advanced{
+    align-self:stretch!important;
+    display:flex!important;
+    flex-direction:column!important;
+    height:100%;
+    min-height:0;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-media,
+  .pgg-home .pgg-home__product--advanced .pgg-home__gallery-thumbs{
+    flex:0 0 auto!important;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__product-details{
+    display:flex!important;
+    flex:1 1 auto!important;
+    flex-direction:column!important;
+    min-height:0;
+    gap:5px!important;
+    padding:8px!important;
+  }
+  /* These metadata pills duplicate the product title and overwhelm two-column cards. */
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-specs,
+  .pgg-home .pgg-home__product--advanced .pgg-home__variation-preview,
+  .pgg-home .pgg-home__product--advanced .pgg-home__options-copy small{
+    display:none!important;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-mini{flex:0 0 auto;min-height:18px}
+  .pgg-home .pgg-home__product--advanced .pgg-home__product-title{flex:0 0 auto}
+  .pgg-home .pgg-home__product--advanced .pgg-home__product-price{
+    flex:0 0 auto!important;
+    margin-top:auto!important;
+    width:100%;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-actions{
+    flex:0 0 auto!important;
+    margin-top:3px;
+  }
+  .pgg-home .pgg-home__card-options--premium{
+    min-height:40px!important;
+    padding:7px 8px!important;
+  }
+  .pgg-home .pgg-home__options-copy strong{font-size:10px;line-height:1.35}
+  .pgg-home .pgg-home__card-description{margin-top:3px}
+  .pgg-home .pgg-home__gallery-thumbs{padding:2px 3px!important}
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.22!important}
+}
+
+/* v2.5.9: Mobile image height and separate gallery navigation from cart button. */
+@media(max-width:767px){
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.07!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow{top:38%!important;transform:translateY(-50%)}
+ .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow:hover{transform:translateY(-50%)}
+ .pgg-home.pgg-home--mobile-1 .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.2!important}
+}
+
+/* 2.6.1 - brand is a real, accessible archive link */
+.pgg-home a.pgg-home__card-brand{text-decoration:none;cursor:pointer;position:relative;z-index:2}.pgg-home a.pgg-home__card-brand:hover,.pgg-home a.pgg-home__card-brand:focus-visible{background:#ffe3a2;color:#653c12;text-decoration:underline}
+.pgg-home .pgg-home__card-brand{align-items:center;gap:5px;min-width:0;min-height:24px;padding:3px 7px}
+.pgg-home .pgg-home__card-brand-label{flex:none;color:#795421}
+.pgg-home .pgg-home__card-brand-name{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-decoration:underline;text-underline-offset:2px}
+.pgg-home a.pgg-home__card-brand:focus-visible{outline:2px solid #8a5e31;outline-offset:2px}
+.pgg-home .pgg-home__in-stock{display:inline-flex;align-items:center;min-height:22px;padding:2px 6px;border-radius:6px;background:#e8f5ed;color:#195a37}
+.pgg-home .pgg-stock-backorder{font-size:11px;font-weight:700;color:#795421}
+
+/* 2.6.6 — clean white image canvas and safer mobile gallery navigation. */
+.pgg-home .pgg-home__product--advanced .pgg-home__card-media,
+.pgg-home .pgg-home__product--advanced .pgg-home__product-img {
+  background:#fff!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-img img {
+  background:#fff;
+  object-fit:contain!important;
+}
+@media (max-width:767px) {
+  /* Width / height: less than 1 => a taller image slot in two-column cards. */
+  .pgg-home .pgg-home__product--advanced .pgg-home__card-media {
+    aspect-ratio: .92!important;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow {
+    top:35%!important;
+    width:23px!important;
+    height:26px!important;
+    min-width:23px!important;
+    min-height:26px!important;
+    font-size:19px!important;
+    border-radius:8px!important;
+    transform:translateY(-50%)!important;
+  }
+  .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--prev {right:4px!important}
+  .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--next {left:4px!important}
+  .pgg-home.pgg-home--mobile-1 .pgg-home__product--advanced .pgg-home__card-media {
+    aspect-ratio:1.08!important;
+    max-height:none!important;
+  }
+}
+
+/* v2.7.39: identical gallery arrows on home, campaign-landing, shops, archives and AJAX cards.
+   Replace font-dependent ‹ / › glyphs with a physical arrow shape.
+   -1 points left and sits at the left border; +1 points right at the right border.
+   Higher specificity is necessary because older media rules override side placement. */
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow[data-pgg-gallery-move],
+.pgg-home #pgg-section-amazing .pgg-home__product--advanced .pgg-home__gallery-arrow[data-pgg-gallery-move] {
+ direction:ltr!important;unicode-bidi:isolate!important;
+ display:grid!important;place-items:center!important;
+ pointer-events:auto!important;cursor:pointer!important;
+ touch-action:manipulation!important;z-index:11!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow[data-pgg-gallery-move] > span {
+ font-size:0!important;line-height:0!important;display:none!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow[data-pgg-gallery-move]::after {
+ content:""!important;display:block!important;width:10px!important;height:10px!important;
+ border-top:2.6px solid currentColor!important;border-right:2.6px solid currentColor!important;
+ border-bottom:0!important;border-left:0!important;border-radius:1px!important;
+ position:static!important;background:none!important;box-shadow:none!important;
+ transform:rotate(45deg)!important;direction:ltr!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow[data-pgg-gallery-move="-1"]::after {
+ transform:rotate(225deg)!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--prev,
+.pgg-home #pgg-section-amazing .pgg-home__product--advanced .pgg-home__gallery-arrow--prev {
+ left:6px!important;right:auto!important;
+}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--next,
+.pgg-home #pgg-section-amazing .pgg-home__product--advanced .pgg-home__gallery-arrow--next {
+ right:6px!important;left:auto!important;
+}
+@media (max-width:767px){
+ .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--prev,
+ .pgg-home #pgg-section-amazing .pgg-home__product--advanced .pgg-home__gallery-arrow--prev {left:4px!important;right:auto!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__gallery-arrow--next,
+ .pgg-home #pgg-section-amazing .pgg-home__product--advanced .pgg-home__gallery-arrow--next {right:4px!important;left:auto!important}
+}
+
+/* v2.7.96 — Home Builder media: no hover quick peek, even with cached markup. */
+.pgg-home .pgg-home__card-media .pgg-home__card-peek{display:none!important}
+
+
+/* v2.7.102 — compact, purchasable cards with a real inline add-to-cart CTA. */
+.pgg-home .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.20!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__gallery-thumbs{display:none!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-details{gap:5px!important;padding:9px!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-title{min-height:0!important;max-height:3em!important;line-height:1.5!important;-webkit-line-clamp:2!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__product-price{min-height:34px!important;margin-top:auto!important;padding:4px 7px!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-actions--buy{flex:0 0 auto!important;margin:0!important;min-width:0;width:100%}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity{position:relative!important;inset:auto!important;transform:none!important;box-sizing:border-box!important;display:flex!important;justify-content:center!important;gap:5px!important;width:100%!important;min-width:0!important;max-width:100%!important;min-height:43px!important;height:auto!important;margin:0!important;padding:3px 4px!important;background:#ffbc47!important;border:1px solid #e3a331!important;border-radius:11px!important;box-shadow:0 2px 7px rgba(149,93,12,.12)!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity[data-quantity="0"]{height:43px!important;border-radius:11px!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity[data-quantity="0"] .pgg-home__qty-plus{box-sizing:border-box!important;flex:1 1 auto!important;width:100%!important;max-width:none!important;min-width:0!important;height:35px!important;min-height:35px!important;border-radius:8px!important;background:transparent!important;color:#32200c!important;gap:6px!important;justify-content:center!important;font-size:16px!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__qty-add-label{display:none!important;font-size:12px;font-weight:900;line-height:1.2;white-space:nowrap}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity[data-quantity="0"] .pgg-home__qty-add-label{display:inline!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity:not([data-quantity="0"]){background:#fff8eb!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity:not([data-quantity="0"]) .pgg-home__qty-btn{border-radius:8px!important;flex:0 0 37px!important;min-width:37px!important;width:37px!important;max-width:37px!important;height:36px!important;min-height:36px!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity:not([data-quantity="0"]) .pgg-home__qty-plus{background:#ffbc47!important}
+.pgg-home .pgg-home__card-actions--buy .pgg-home__qty-value{flex:1!important;text-align:center!important;line-height:36px!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-options--premium{min-height:43px!important;padding:6px 9px!important;background:#ffbc47!important;border-color:#e5a533!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__options-copy strong{font-size:12px!important;line-height:1.45!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__options-icon{width:25px;height:25px;flex-basis:25px;font-size:13px}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description{width:100%;margin-top:0!important;padding-top:2px!important;border-top:1px solid #f0e5d6}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description>summary{min-height:29px!important;gap:6px;padding:1px 2px!important;color:#876021!important;font-size:11px!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description-toggle{display:grid;place-items:center;width:22px;height:22px;flex:0 0 22px;border:1px solid #ead2a5;border-radius:7px;background:#fff6e5;color:#8b590e;font-size:16px;line-height:1;font-weight:900;transition:transform .15s}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description[open] .pgg-home__card-description-toggle{transform:none!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description[open] .pgg-home__card-description-toggle{font-size:0}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description[open] .pgg-home__card-description-toggle::before{content:'−';font-size:17px}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description-body{margin-top:3px!important;padding:7px!important;line-height:1.7!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description-body p{margin:0 0 6px!important;font-size:11px!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description-body .pgg-home__card-specs{display:flex!important;gap:4px!important;margin:4px 0!important}
+.pgg-home .pgg-home__product--advanced .pgg-home__card-description-body .pgg-home__variation-preview{display:grid!important}
+@media(max-width:767px){
+ .pgg-home .pgg-home__product-grid{gap:7px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-media{aspect-ratio:1.24!important;max-height:230px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-details{gap:4px!important;padding:6px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__product-price{min-height:33px!important;padding:3px 4px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-mini{min-height:0!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-actions--buy .pgg-home__quantity{min-height:41px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-actions--buy .pgg-home__quantity[data-quantity="0"]{height:41px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-actions--buy .pgg-home__qty-add-label{font-size:10.5px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-options--premium{min-height:41px!important;padding:5px 6px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__options-copy strong{font-size:10.5px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-description>summary{font-size:10.5px!important;min-height:26px!important}
+ .pgg-home .pgg-home__product--advanced .pgg-home__card-description-toggle{height:20px;width:20px;flex-basis:20px}
+}
+@media(max-width:360px){.pgg-home .pgg-home__card-actions--buy .pgg-home__quantity[data-quantity="0"] .pgg-home__qty-symbol{display:none}}
+
+/* Real expiry terms, over the image; separate from discount and gallery controls. */
+.pgg-home__card-media,.pgg-pdp__gallery-main{position:relative}
+.pgg-expiry-badge{position:absolute;top:9px;left:9px;z-index:4;display:flex;flex-direction:column;align-items:center;gap:1px;max-width:65%;padding:5px 8px;border:1px solid #ead9b6;border-radius:9px;background:rgba(255,253,247,.96);color:#49361e;font:inherit;font-size:10px;line-height:1.5;box-shadow:0 2px 8px #36251012;pointer-events:none;direction:rtl}
+.pgg-expiry-badge bdi{font-size:12px;font-weight:800;overflow-wrap:anywhere}
+.pgg-pdp__gallery-main>.pgg-expiry-badge{font-size:12px;max-width:60%}
+.pgg-home__card-media>.pgg-expiry-badge{top:9px;left:9px;right:auto;bottom:auto;max-width:60%}

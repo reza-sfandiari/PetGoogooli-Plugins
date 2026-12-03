@@ -1,0 +1,322 @@
+/* Petgoogooli catalog, only in the [pgg_shop] wrapper. No global Woodmart overrides. */
+.pgg-shop{--ps-orange:#ffbc47;--ps-brown:#463221;background:#fffdf9;max-width:100%;overflow:clip;padding:16px 0 42px;color:#372d25}
+.pgg-shop,.pgg-shop *{box-sizing:border-box}
+.pgg-shop .pgg-home__wrap{max-width:1240px;margin-inline:auto}
+.pgg-shop__hero{display:flex;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(112deg,#fff1d7,#fff9eb 62%,#f7ffec);border:1px solid #f0dec3;border-radius:22px;padding:clamp(18px,3vw,34px);min-height:154px;margin:6px 0 20px}
+.pgg-shop__eyebrow{color:#a15a1d;font-size:12px;font-weight:850}
+.pgg-shop__hero h1{font-size:clamp(24px,3vw,36px)!important;line-height:1.45!important;color:#352719!important;margin:4px 0 6px;font-weight:900}
+.pgg-shop__hero p{margin:0;font-size:13px;line-height:2;color:#716454}
+.pgg-shop__basket{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;background:#fff;border:1px solid #eacb94;padding:10px 16px;border-radius:12px;color:#56381b!important;font-weight:850;font-size:13px;white-space:nowrap}
+.pgg-shop__basket span{min-width:20px;height:20px;display:grid;place-items:center;background:#ffbc47;border-radius:100px}
+.pgg-shop__pet-pills,.pgg-shop__sort{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px;direction:rtl}
+.pgg-shop__pet-pills a,.pgg-shop__sort a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 17px;color:#735135!important;font-weight:800;font-size:12px;border-radius:99px;border:1px solid #ead6ba;background:#fff;white-space:nowrap;text-decoration:none!important}
+.pgg-shop__pet-pills a[aria-current=true],.pgg-shop__sort a[aria-current=true]{background:#ffbc47!important;border-color:#d99a2e!important;color:#40280f!important}
+.pgg-shop__pet-pills a:focus-visible,.pgg-shop__sort a:focus-visible,.pgg-shop button:focus-visible,.pgg-shop select:focus-visible,.pgg-shop input:focus-visible{outline:3px solid #8f591c;outline-offset:2px}
+.pgg-shop__filter-form{margin:8px 0 22px}
+.pgg-shop__filter-details{border:1px solid #eee0cf;border-radius:16px;background:#fff;overflow:hidden}
+.pgg-shop__filter-details>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;min-height:52px;padding:11px 17px;font-size:13px;font-weight:850;color:#5a3a21}
+.pgg-shop__filter-details>summary::-webkit-details-marker{display:none}
+.pgg-shop__filter-details[open]>summary{border-bottom:1px solid #f1e6d7}
+.pgg-shop__filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:17px}
+.pgg-shop__filter-grid label{font-size:12px;font-weight:750;display:flex;flex-direction:column;gap:6px;min-width:0}
+.pgg-shop__filter-grid input,.pgg-shop__filter-grid select{display:block;max-width:100%;width:100%;border:1px solid #e4d5be!important;border-radius:10px!important;background:#fffcf8!important;color:#342719!important;min-height:44px!important;font-size:13px!important;direction:rtl;box-shadow:none!important}
+.pgg-shop__filter-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 17px 17px}
+.pgg-shop__filter-actions button{border:0;border-radius:10px;background:#ffbc47!important;color:#402916!important;font-weight:850;min-height:44px;padding:10px 22px}
+.pgg-shop__filter-actions a{color:#775d41!important;font-size:12px;font-weight:800}
+.pgg-shop__sort-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.pgg-shop__sort-header p{margin:0;font-size:14px;font-weight:700;color:#473426}.pgg-shop__sort-header strong{font-variant-numeric:tabular-nums;color:#a46019}
+.pgg-shop__sort-header span{font-size:12px;color:#887361}
+.pgg-shop__sort{margin-bottom:17px}
+.pgg-shop__sort a{border-radius:9px;padding:8px 13px;min-height:40px;font-size:11.5px}
+.pgg-shop__results{min-width:0;min-height:180px}
+.pgg-shop__empty{text-align:center;border:1px dashed #e6c69a;border-radius:16px;background:#fffaf2;padding:28px 16px}
+.pgg-shop__empty strong{display:block;font-size:17px;color:#55351b}
+.pgg-shop__empty p{font-size:13px;color:#796751;margin:8px 0 14px}
+.pgg-shop__empty a{display:inline-flex;background:#ffbc47;color:#44301b!important;border-radius:10px;padding:10px 15px;font-weight:850}
+.pgg-shop__pages{display:flex;gap:7px;flex-wrap:wrap;align-items:center;justify-content:center;margin:28px auto 12px;direction:rtl}
+.pgg-shop__pages .page-numbers{display:inline-flex;justify-content:center;align-items:center;min-width:42px;height:42px;padding:6px 13px;border-radius:11px;border:1px solid #e8d7bd;color:#704724!important;background:#fff;font-weight:800;font-size:12px}
+.pgg-shop__pages .page-numbers.current{background:#ffbc47;color:#442900!important;border-color:#e4ac48}
+.pgg-shop .pgg-home__product-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important;align-items:stretch}
+@media(max-width:1024px){.pgg-shop__filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pgg-shop .pgg-home__product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:767px){.pgg-shop{padding:8px 0 38px}.pgg-shop__hero{min-height:140px;padding:16px;border-radius:16px;align-items:flex-start;flex-direction:column;gap:12px}.pgg-shop__hero h1{font-size:24px!important}.pgg-shop__hero p{font-size:12px}.pgg-shop__basket{min-height:40px;padding:8px 11px;font-size:11px}.pgg-shop__pet-pills,.pgg-shop__sort{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;padding:3px 0 9px}.pgg-shop__pet-pills::-webkit-scrollbar,.pgg-shop__sort::-webkit-scrollbar{display:none}.pgg-shop__pet-pills a,.pgg-shop__sort a{flex:none;scroll-snap-align:start}.pgg-shop__filter-details>summary{min-height:48px}.pgg-shop__filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:12px}.pgg-shop__filter-grid label{font-size:11px}.pgg-shop__sort-header p{font-size:12px}.pgg-shop .pgg-home__product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}}
+@media(max-width:355px){.pgg-shop__filter-grid{grid-template-columns:1fr}.pgg-shop .pgg-home__product-grid{gap:7px!important}}
+@media(prefers-reduced-motion:reduce){.pgg-shop *{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+@media(max-width:767px){.pgg-shop.pgg-home--mobile-1 .pgg-home__product-grid{grid-template-columns:1fr!important}}
+
+/* v2.2.2 – specialist filters, scoped to the PGG shop only. */
+.pgg-shop__type-strip{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:1px 0 18px;min-width:0}
+.pgg-shop__type-strip a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 13px;background:#fff;border:1px solid #eddfc8;border-radius:12px;color:#54402d!important;font-size:12px;font-weight:800;text-decoration:none!important;white-space:nowrap;touch-action:manipulation}
+.pgg-shop__type-strip a[aria-current="true"]{border-color:#df9b36;background:#fff0d3!important;color:#593715!important;box-shadow:inset 0 0 0 1px #f6c86c}
+.pgg-shop__type-strip a.pgg-shop__sale-pill{background:#fff3ec;border-color:#f3cead}
+.pgg-shop__layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:20px;align-items:start;min-width:0}
+.pgg-shop__main{display:block;min-width:0}
+.pgg-shop__filters{min-width:0;position:sticky;top:95px;max-height:calc(100dvh - 115px);overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;border-radius:17px;border:1px solid #eddfc9;background:#fff;box-shadow:0 5px 22px rgba(73,49,23,.05)}
+.pgg-shop__filter-form{margin:0;display:flex;flex-direction:column;gap:0}
+.pgg-shop__filter-panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:17px 16px;background:#fff9ef;border-bottom:1px solid #f0e2cc}
+.pgg-shop__filter-panel-head strong{display:block;font-size:16px;font-weight:900;color:#46301e}
+.pgg-shop__filter-panel-head small{display:block;font-size:11px;color:#82725e;margin-top:2px}
+.pgg-shop__filters-toggle,.pgg-shop__filters-close,.pgg-shop__filter-backdrop{display:none!important}
+.pgg-shop__filter-block{display:block;min-width:0;border:0;border-bottom:1px solid #f3eade;padding:15px 15px 17px;margin:0}
+.pgg-shop__filter-block legend{float:none;width:auto;padding:0;margin:0 0 11px;line-height:1.6;color:#5d3b22;font-weight:900;font-size:13px}
+.pgg-shop__filter-field{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:11px;color:#7b6c5d;font-weight:750}
+.pgg-shop__filter-field select,.pgg-shop__filter-field input{display:block;width:100%;max-width:100%;min-width:0;min-height:43px!important;padding:8px 11px!important;border:1px solid #e9d9c3!important;border-radius:10px!important;background:#fffdf8!important;color:#4a3320!important;font-size:12px!important;box-shadow:none!important}
+.pgg-shop__price-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pgg-shop__filter-block>small{display:block;margin-top:8px;color:#948678;font-size:10px}
+.pgg-shop__switch{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 10px;border-radius:12px;background:#fff9f0;cursor:pointer;color:#543b26;font-size:12px;font-weight:850}
+.pgg-shop__switch input{position:static;flex:none;appearance:auto!important;accent-color:#d88e28!important;width:19px!important;height:19px!important;margin:0!important}
+.pgg-shop__stock-note{margin-top:10px;color:#207743;background:#f0fcf2;border-radius:9px;padding:9px 10px;font-size:11px;line-height:1.65;font-weight:750}
+.pgg-shop__filter-actions{position:sticky;bottom:0;display:flex;gap:7px;flex-direction:column;padding:14px 15px!important;margin:0;background:#fff;border-top:1px solid #f0e4d1}
+.pgg-shop__filter-actions button{width:100%;min-height:47px;background:#ffbc47!important;border:0!important;color:#3c270c!important;font-size:13px;font-weight:900}
+.pgg-shop__filter-actions a{text-align:center;min-height:30px;align-content:center;font-size:11px!important}
+.pgg-shop__active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 14px}
+.pgg-shop__active-filters>span{font-size:11px;color:#827361;font-weight:700}
+.pgg-shop__active-filters a{display:inline-flex;align-items:center;gap:7px;border:1px solid #f2d4ad;background:#fff5e7;border-radius:99px;padding:5px 11px;color:#6f4a26!important;text-decoration:none!important;font-size:11px;font-weight:800;min-height:32px}
+.pgg-shop__active-filters a span{font-size:17px;line-height:1}
+.pgg-shop__active-filters a.pgg-shop__clear{border-color:transparent;background:transparent;text-decoration:underline!important}
+.pgg-shop__type-strip a:focus-visible,.pgg-shop__active-filters a:focus-visible{outline:3px solid #aa701f;outline-offset:2px}
+@media(min-width:768px) and (max-width:1100px){.pgg-shop__layout{grid-template-columns:230px minmax(0,1fr);gap:13px}.pgg-shop__filters{top:70px;max-height:calc(100dvh - 85px)}.pgg-shop__price-fields{grid-template-columns:1fr}}
+@media(max-width:767px){
+  .pgg-shop__layout{display:flex;flex-direction:column;gap:12px}
+  .pgg-shop__main{width:100%}
+  .pgg-shop__type-strip{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;padding:3px 0 10px;max-width:100%}
+  .pgg-shop__type-strip::-webkit-scrollbar{display:none}
+  .pgg-shop__type-strip>a{flex:none;min-height:43px;font-size:11px;padding:8px 12px}
+  .pgg-shop__filters{position:relative;top:auto;max-height:none;width:100%;overflow:visible;margin-bottom:6px}
+  .pgg-shop__filter-form{margin:0}
+  .pgg-shop__filters-toggle{width:100%;min-height:46px;border:1px solid #edc987!important;border-radius:11px!important;color:#643c18!important;background:#fff3db!important;font-weight:900;font-size:13px;justify-content:center}
+  .pgg-shop--js .pgg-shop__filters-toggle{display:flex!important}
+  .pgg-shop--js .pgg-shop__filters{position:fixed;z-index:11051;inset:auto 0 0!important;top:auto!important;width:100%;max-width:none;height:min(88dvh,740px);max-height:calc(100dvh - 10px);padding-bottom:env(safe-area-inset-bottom,0px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:#fff;border-radius:22px 22px 0 0;border:1px solid #f2d9ac;box-shadow:0 -8px 45px rgba(0,0,0,.2);transform:translateY(105%);visibility:hidden;pointer-events:none;transition:transform .25s ease,visibility .25s;scrollbar-width:thin;margin:0}
+  .pgg-shop--js.pgg-shop--filters-open .pgg-shop__filters{transform:none;visibility:visible;pointer-events:auto}
+  .pgg-shop--js .pgg-shop__filter-backdrop{display:block!important;position:fixed;inset:0;z-index:11050;background:rgba(33,26,18,.53);opacity:0;pointer-events:none;visibility:hidden;transition:opacity .25s ease,visibility .25s}
+  .pgg-shop--js.pgg-shop--filters-open .pgg-shop__filter-backdrop{opacity:1;pointer-events:auto;visibility:visible}
+  .pgg-shop--js .pgg-shop__filters-close{display:inline-flex!important;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border-radius:50%;background:#f8ebda!important;color:#614021!important;font-size:25px!important;border:0!important;padding:0!important}
+  .pgg-shop__filter-block{padding:14px 16px}
+  .pgg-shop__filter-actions{padding:12px 16px!important;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))!important}
+  .pgg-shop__price-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pgg-shop__sort-header{margin:0 0 4px}
+  .pgg-shop__active-filters{gap:5px}
+  .pgg-shop__active-filters a{font-size:10px;padding:4px 9px}
+  body.pgg-shop-filter-body-locked{overflow:hidden!important}
+}
+@media(max-width:359px){.pgg-shop__price-fields{grid-template-columns:1fr}.pgg-shop__filters-toggle{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.pgg-shop--js .pgg-shop__filters,.pgg-shop--js .pgg-shop__filter-backdrop{transition:none!important}}
+
+
+/* v2.3.0 AJAX catalog enhancements. Scoped to PGG Shop, no Woodmart globals. */
+.pgg-shop .pgg-shop__ajax-announcer{min-height:26px;visibility:hidden;font-size:12px;font-weight:700;color:#4b7250;line-height:1.7;margin:0 0 8px}
+.pgg-shop .pgg-shop__ajax-announcer:not(:empty){visibility:visible}
+.pgg-shop .pgg-shop__ajax-announcer--error{color:#a63b31;background:#fff0ed;border:1px solid #f4c9c2;padding:9px 12px;border-radius:12px}
+.pgg-shop .pgg-shop__ajax-fallback{color:#704511!important;text-decoration:underline!important;margin-inline-start:8px;font-weight:850}
+.pgg-shop .pgg-shop__results{position:relative;min-width:0;min-height:210px}
+.pgg-shop .pgg-shop__results--loading>.pgg-home__product-grid,.pgg-shop .pgg-shop__results--loading>.pgg-shop__empty{opacity:.1;pointer-events:none}
+.pgg-shop .pgg-shop__skeleton{position:absolute;z-index:5;inset:0 0 auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;pointer-events:none}
+.pgg-shop .pgg-shop__skeleton-card{border-radius:16px;padding:9px;border:1px solid #efe4d5;background:#fff;display:flex;flex-direction:column;gap:9px;min-width:0}
+.pgg-shop .pgg-shop__skeleton-media{display:block;aspect-ratio:1;width:100%;border-radius:12px;background:#f4ebdf}
+.pgg-shop .pgg-shop__skeleton-line{display:block;width:100%;height:12px;border-radius:6px;background:#f2e9dc}
+.pgg-shop .pgg-shop__skeleton-line.short{width:68%}
+.pgg-shop .pgg-shop__skeleton-price{display:block;height:32px;border-radius:9px;margin-top:12px;background:#faf2e7}
+@media (prefers-reduced-motion:no-preference){.pgg-shop .pgg-shop__skeleton-card>*{animation:pgg-shop-ajax-pulse 1.2s ease-in-out infinite alternate}@keyframes pgg-shop-ajax-pulse{from{opacity:.52}to{opacity:1}}}
+@media(max-width:1024px){.pgg-shop .pgg-shop__skeleton{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}}
+@media(max-width:767px){.pgg-shop .pgg-shop__skeleton{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.pgg-shop .pgg-shop__skeleton-card{gap:7px;padding:7px;border-radius:12px}.pgg-shop .pgg-shop__skeleton-price{height:28px;margin-top:7px}}
+
+
+/* v2.3.1 – pet-specific filters and genuinely unavailable choices. */
+.pgg-shop .pgg-shop__pet-pills .pgg-shop__facet-disabled,
+.pgg-shop .pgg-shop__type-strip .pgg-shop__facet-disabled{
+  display:inline-flex;align-items:center;justify-content:center;min-height:42px;
+  padding:8px 14px;white-space:nowrap;border-radius:12px;
+  border:1px dashed #e4ddd3;background:#f7f5f2;color:#9a9185;
+  font-size:12px;font-weight:750;cursor:not-allowed;opacity:.65;
+  flex-shrink:0;user-select:none;
+}
+.pgg-shop .pgg-shop__pet-pills .pgg-shop__facet-disabled{border-radius:99px}
+.pgg-shop .pgg-shop__pet-guide{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  border:1px solid #f0dfbb;background:#fff9ef;border-radius:14px;
+  margin:0 0 12px;padding:12px 14px;min-width:0;
+}
+.pgg-shop .pgg-shop__pet-guide strong{font-size:13px;color:#61401c;font-weight:900}
+.pgg-shop .pgg-shop__pet-guide span{font-size:11px;color:#7a6750;line-height:1.75}
+.pgg-shop .pgg-shop__facet-intro{display:flex;align-items:center;gap:10px;
+  padding:13px 15px;background:linear-gradient(110deg,#fff3dd,#fffaf4);
+  border-bottom:1px solid #eadbc9;color:#67411e}
+.pgg-shop .pgg-shop__facet-intro>span{font-size:24px}
+.pgg-shop .pgg-shop__facet-intro strong{display:block;font-size:13px;font-weight:900}
+.pgg-shop .pgg-shop__facet-intro small{display:block;font-size:11px;line-height:1.7;color:#806c55}
+.pgg-shop .pgg-shop__filter-field select option:disabled{color:#aaa096}
+@media(max-width:767px){
+  .pgg-shop .pgg-shop__pet-guide{padding:10px 12px;gap:5px;display:block}
+  .pgg-shop .pgg-shop__pet-guide strong{display:block}
+  .pgg-shop .pgg-shop__pet-guide span{display:block;line-height:1.75}
+  .pgg-shop .pgg-shop__pet-pills .pgg-shop__facet-disabled,
+  .pgg-shop .pgg-shop__type-strip .pgg-shop__facet-disabled{font-size:11px;min-height:43px}
+}
+
+/* v2.3.3 – search and specialist filters share one catalog/results surface. */
+.pgg-shop__query-form{margin:10px 0 17px;padding:14px;border:1px solid #edd9bc;border-radius:16px;background:linear-gradient(130deg,#fffefa,#fff6e8);min-width:0;box-sizing:border-box}
+.pgg-shop__query-form *{box-sizing:border-box}
+.pgg-shop__query-label{display:block;font-size:14px;font-weight:850;color:#4b3320;margin-bottom:8px}
+.pgg-shop__query-bar{display:flex;gap:8px;min-width:0;align-items:stretch}
+.pgg-shop__query-bar>input{flex:1 1 auto;min-width:0;width:auto!important;min-height:45px!important;padding:8px 13px!important;border:1px solid #e9d4b6!important;border-radius:11px!important;background:#fff!important;color:#30291f!important;font-size:14px!important}
+.pgg-shop__query-bar>button{flex:none;min-width:99px;padding:9px 15px!important;min-height:45px;border-radius:11px!important;background:#ffbc47!important;color:#39270e!important;font-size:13px;font-weight:850}
+.pgg-shop__query-hint{display:block;margin-top:7px;color:#8a745d;font-size:11px;line-height:1.7}
+.pgg-shop__query-bar>input:focus-visible,.pgg-shop__query-bar>button:focus-visible{outline:3px solid #a56819;outline-offset:2px}
+@media(max-width:767px){.pgg-shop__query-form{margin:8px 0 12px;padding:11px;border-radius:13px}.pgg-shop__query-label{font-size:12px}.pgg-shop__query-bar>input{min-height:44px!important;font-size:12px!important}.pgg-shop__query-bar>button{min-width:76px;font-size:11px;padding:8px!important}.pgg-shop__query-hint{font-size:10px}}
+
+/* v2.3.5: related suggestions are strictly from the queried product category. */
+.pgg-shop .pgg-shop__related{margin-top:30px;padding:15px 0 3px;border-top:1px solid #eedfca}
+.pgg-shop .pgg-shop__related-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:15px}
+.pgg-shop .pgg-shop__related-head h2{margin:0;font-size:clamp(16px,1.8vw,23px);line-height:1.6;color:#35291c}
+.pgg-shop .pgg-shop__related-head span{font-size:11px;color:#826b54;background:#fff6e6;border-radius:9px;padding:5px 8px}
+
+/* v2.4.1 – stock-only filter facets and keyboard-accessible autocomplete. */
+.pgg-shop .pgg-shop__combo{display:block;position:relative;min-width:0;width:100%}
+.pgg-shop .pgg-shop__filter-field select.pgg-shop__combo-native{display:none!important}
+.pgg-shop .pgg-shop__combo input.pgg-shop__combo-search{
+  width:100%!important;min-width:0!important;min-height:45px!important;
+  border:1px solid #e8d3b5!important;border-radius:11px!important;
+  padding:9px 12px 9px 28px!important;background:#fffdf8!important;
+  color:#40301e!important;font-weight:750!important;font-size:12px!important;
+  appearance:none!important;box-shadow:none!important;direction:rtl;
+}
+.pgg-shop .pgg-shop__combo input.pgg-shop__combo-search:focus{border-color:#e3a246!important;outline:2px solid #ffe3ac!important;outline-offset:1px}
+.pgg-shop .pgg-shop__combo input.pgg-shop__combo-search::placeholder{color:#9a8a76;opacity:1}
+.pgg-shop .pgg-shop__combo-list{display:block;max-height:232px;overflow-y:auto;overscroll-behavior:contain;margin-top:5px;padding:5px;
+ background:#fff;border:1px solid #ebdcc6;border-radius:12px;box-shadow:0 4px 12px rgba(49,29,4,.08);scrollbar-width:thin}
+.pgg-shop .pgg-shop__combo-list[hidden],.pgg-shop .pgg-shop__filter-block[hidden]{display:none!important}
+.pgg-shop .pgg-shop__combo-option{display:block;text-align:right!important;width:100%!important;min-height:39px!important;padding:8px 11px!important;
+ font-size:12px!important;font-weight:700!important;color:#4c3621!important;border:0!important;border-radius:8px!important;
+ background:transparent!important;cursor:pointer!important;white-space:normal;line-height:1.6;box-shadow:none!important}
+.pgg-shop .pgg-shop__combo-option:hover,.pgg-shop .pgg-shop__combo-option.is-active,.pgg-shop .pgg-shop__combo-option[aria-selected="true"]{
+ background:#fff1d8!important;color:#563915!important}
+.pgg-shop .pgg-shop__combo-empty,.pgg-shop .pgg-shop__combo-hint{padding:10px;color:#8a745d;font-size:11px;line-height:1.7}
+@media(max-width:767px){.pgg-shop .pgg-shop__combo input.pgg-shop__combo-search{font-size:16px!important;min-height:48px!important}
+ .pgg-shop .pgg-shop__combo-option{min-height:45px!important;font-size:13px!important}}
+
+/* v2.4.3: Facet autocomplete must stay INSIDE the filter card in every viewport.
+   Do not portal the list to <body>: the mobile filter is a scrollable modal. */
+.pgg-shop .pgg-shop__layout,.pgg-shop .pgg-shop__filters,.pgg-shop .pgg-shop__filter-form,
+.pgg-shop .pgg-shop__filter-block,.pgg-shop .pgg-shop__combo{min-inline-size:0!important;max-inline-size:100%;box-sizing:border-box!important}
+.pgg-shop .pgg-shop__combo,.pgg-shop .pgg-shop__combo *{box-sizing:border-box!important}
+.pgg-shop .pgg-shop__combo{display:block!important;inline-size:100%!important;max-inline-size:100%!important;isolation:isolate}
+.pgg-shop .pgg-shop__combo input.pgg-shop__combo-search{display:block!important;inline-size:100%!important;max-inline-size:100%!important;text-overflow:ellipsis}
+.pgg-shop .pgg-shop__combo-list{position:static!important;inset:auto!important;float:none!important;inline-size:100%!important;max-inline-size:100%!important;min-inline-size:0!important;max-block-size:min(196px,29dvh);
+    overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior:contain;contain:layout;z-index:auto!important;margin:6px 0 0!important;padding:5px!important}
+.pgg-shop .pgg-shop__combo-option{display:block!important;inline-size:100%!important;max-inline-size:100%!important;min-inline-size:0!important;margin:0!important;padding:9px 10px!important;
+    overflow-wrap:anywhere!important;word-break:normal;white-space:normal!important;text-overflow:clip!important}
+.pgg-shop .pgg-shop__combo-empty,.pgg-shop .pgg-shop__combo-hint{overflow-wrap:anywhere;max-width:100%}
+@media(max-width:767px){.pgg-shop .pgg-shop__combo-list{max-block-size:min(170px,24dvh)}}
+
+.pgg-shop .pgg-shop__filter-field--enhanced{display:none!important}
+
+/* v2.7.16 — spinner paired with the existing AJAX skeleton. */
+.pgg-shop .pgg-shop__loading-indicator{position:absolute;z-index:9;top:14px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;max-width:95%;padding:9px 15px;border:1px solid #f2d5a8;background:#fffefaed;border-radius:999px;box-shadow:0 8px 25px #4930161a;color:#6b431b;font-size:12px;font-weight:800;pointer-events:none}
+.pgg-shop .pgg-shop__progress-spinner{width:21px;height:21px;border-radius:50%;border:3px solid #f4e0bb;border-top-color:#e5a020;display:inline-block;animation:pgg-shop-progress-spin .75s linear infinite}
+@keyframes pgg-shop-progress-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.pgg-shop .pgg-shop__progress-spinner{animation:none!important}}
+
+/* v2.7.17: readable grouped integer prices, scoped to Petgoogooli Shop. */
+.pgg-shop .pgg-shop__price-fields input[data-pgg-price-input]{
+  direction:ltr!important;text-align:center!important;font-size:14px!important;
+  font-weight:850!important;font-variant-numeric:tabular-nums;letter-spacing:.15px;
+  unicode-bidi:plaintext;max-width:100%;min-width:0;box-sizing:border-box;
+}
+.pgg-shop .pgg-shop__price-fields input[data-pgg-price-input]:focus{
+  border-color:#d88e28!important;outline:2px solid rgba(216,142,40,.18);outline-offset:0;
+}
+@media(max-width:390px){.pgg-shop .pgg-shop__price-fields input[data-pgg-price-input]{font-size:12px!important;padding-inline:5px!important}}
+
+
+/* v2.7.60 — mobile-first filter trigger and confined product cards.
+   The trigger and closed drawer do not depend on the AJAX script adding
+   .pgg-shop--js. Hash :target is a native fallback if JS is delayed.
+   Also include landscape phones and small tablets. */
+@media (max-width:991px) {
+  .pgg-shop{min-inline-size:0!important;max-inline-size:100%!important;overflow:visible!important}
+  .pgg-shop .pgg-home__wrap,
+  .pgg-shop .pgg-shop__layout,
+  .pgg-shop .pgg-shop__main,
+  .pgg-shop .pgg-shop__results{min-inline-size:0!important;max-inline-size:100%!important;width:100%;box-sizing:border-box!important}
+  .pgg-shop .pgg-shop__layout{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important}
+  .pgg-shop .pgg-shop__filters-toggle{
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    position:relative;z-index:1;width:100%!important;max-width:100%;min-height:48px;
+    border:1px solid #eac582!important;border-radius:12px!important;
+    background:#fff2db!important;color:#563819!important;
+    font:inherit;font-size:13px!important;font-weight:850!important;
+    text-decoration:none!important;line-height:1.6;padding:10px 14px!important;
+    margin:0!important;cursor:pointer;touch-action:manipulation;
+  }
+  .pgg-shop .pgg-shop__filters{
+    position:fixed!important;top:auto!important;bottom:0!important;left:0!important;right:0!important;
+    inset-inline:0!important;margin:0 auto!important;
+    width:min(100%,560px)!important;max-width:100%!important;
+    height:min(88dvh,740px)!important;max-height:calc(100dvh - 8px)!important;
+    border-radius:20px 20px 0 0!important;border:1px solid #f2d9ac!important;
+    padding-bottom:env(safe-area-inset-bottom,0px)!important;
+    box-shadow:0 -10px 45px rgba(0,0,0,.22)!important;
+    background:#fff!important;overflow-x:hidden!important;overflow-y:auto!important;
+    scrollbar-width:thin;overscroll-behavior:contain;z-index:11051!important;
+    transform:translateY(110%)!important;visibility:hidden!important;
+    opacity:0;pointer-events:none!important;
+    transition:transform .25s ease,opacity .25s;
+  }
+  .pgg-shop .pgg-shop__filter-backdrop{
+    display:block!important;position:fixed!important;inset:0!important;
+    z-index:11050!important;background:rgba(33,26,18,.55)!important;
+    opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+    transition:opacity .25s ease;
+  }
+  .pgg-shop .pgg-shop__filters-close{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    flex:none;width:40px;height:40px;min-width:40px;min-height:40px;
+    border-radius:50%;background:#f8ebda!important;color:#614021!important;
+    font-size:25px!important;line-height:1!important;text-decoration:none!important;
+    border:0!important;padding:0!important;cursor:pointer;
+  }
+  .pgg-shop.pgg-shop--filters-open .pgg-shop__filters,
+  .pgg-shop:not(.pgg-shop--js) .pgg-shop__filters:target{
+    transform:translateY(0)!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+  }
+  .pgg-shop.pgg-shop--filters-open .pgg-shop__filter-backdrop,
+  .pgg-shop:not(.pgg-shop--js) .pgg-shop__filters:target + .pgg-shop__filter-backdrop{
+    opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+  }
+  .pgg-shop .pgg-shop__filter-form,
+  .pgg-shop .pgg-shop__filter-block,
+  .pgg-shop .pgg-shop__price-fields,
+  .pgg-shop .pgg-shop__filter-field,
+  .pgg-shop .pgg-shop__combo{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+  .pgg-shop .pgg-shop__filter-field input,
+  .pgg-shop .pgg-shop__filter-field select{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+  .pgg-shop .pgg-home__product-grid{min-width:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+  .pgg-shop .pgg-home__product-grid > *{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+  .pgg-shop .pgg-home__product--advanced :is(.pgg-home__product-details,.pgg-home__product-price,.pgg-home__card-actions){min-width:0!important;max-width:100%!important}
+  .pgg-shop .pgg-home__product-price, .pgg-shop .pgg-home__product-title{overflow-wrap:anywhere}
+  body.pgg-shop-filter-body-locked{overflow:hidden!important}
+}
+@media(max-width:767px){
+  .pgg-shop .pgg-home__product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .pgg-shop.pgg-home--mobile-1 .pgg-home__product-grid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:355px){
+  .pgg-shop .pgg-home__product-grid{gap:7px!important}
+  .pgg-shop .pgg-home__product--advanced .pgg-home__card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  .pgg-shop .pgg-shop__filters,.pgg-shop .pgg-shop__filter-backdrop{transition:none!important}
+}
+
+
+/* v2.7.102: tighter result grids only, no changes to filter drawer dimensions. */
+@media(max-width:767px){
+ .pgg-home .pgg-shop{padding-inline:0!important}
+ .pgg-shop .pgg-home__product-grid{gap:7px!important}
+ .pgg-shop .pgg-home__product-grid>.pgg-home__product{margin-inline:0!important}
+}
+
+/* v2.7.118: search-aware specialist filters. */
+.pgg-shop__search-facet-note{display:grid;gap:6px;padding:13px;margin:10px 0 16px;border:1px solid #efd7ab;border-radius:13px;background:#fff8e9;color:#4b3820;overflow-wrap:anywhere}
+.pgg-shop__search-facet-note strong{font-size:13px;line-height:1.8}
+.pgg-shop__search-facet-note span{font-size:12px;line-height:1.9;color:#685640}

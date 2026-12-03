@@ -1,0 +1,147 @@
+/* Optional, reversible Petgoogooli shell. */
+.pgg-shell,.pgg-shell *,.pgg-shell__bottom,.pgg-shell__bottom *{box-sizing:border-box}
+.pgg-shell{direction:rtl;position:sticky;top:0;z-index:190;background:#fff;box-shadow:0 3px 18px rgba(65,43,20,.07);color:#473728;font-family:inherit}
+.admin-bar .pgg-shell{top:32px}
+.pgg-shell a,.pgg-shell__bottom a{text-decoration:none!important;color:inherit}
+.pgg-shell__promo{background:#fff1de;text-align:center;min-height:27px;padding:5px;color:#865b29;font-size:11px;font-weight:800}
+.pgg-shell__desktop{display:block}
+.pgg-shell__bar,.pgg-shell__top-nav{width:min(1380px,calc(100% - 32px));margin:auto}
+.pgg-shell__bar{min-height:77px;display:grid;grid-template-columns:auto minmax(200px,1fr) auto;align-items:center;gap:24px}
+.pgg-shell__logo{display:inline-flex;align-items:center;gap:8px;font-size:21px;font-weight:900;color:#604017!important;white-space:nowrap}
+.pgg-shell__logo b{color:#da8b25}.pgg-shell__logo img{width:auto;height:auto;max-width:150px;max-height:54px;object-fit:contain}
+.pgg-shell__logo-icon{background:#fff0d5;border-radius:11px;padding:8px;font-size:20px}
+.pgg-shell__search{display:flex;align-items:center;gap:8px;min-width:0;width:100%;height:46px;border:1px solid #e7d9c5;border-radius:12px;padding:5px 7px;background:#faf8f5;margin:0;color:#7d6551}
+.pgg-shell__search svg{flex:none;width:20px;height:20px}
+.pgg-shell__search input[type=search]{flex:1;min-width:0;border:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;margin:0!important;padding:4px!important;color:#342f29!important;font-size:13px!important}
+.pgg-shell__search button{flex:none;background:#ffc269;border:0;border-radius:9px;font-size:12px;font-weight:850;color:#50300d;padding:8px 14px;cursor:pointer}
+.pgg-shell__sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+.pgg-shell__actions{display:flex;align-items:center;gap:7px}.pgg-shell__actions a{display:flex;align-items:center;gap:7px;border:1px solid #e9dac4;border-radius:11px;padding:9px;background:#fffaf4;white-space:nowrap;font-size:12px;font-weight:800}
+.pgg-shell__top-nav{min-height:43px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #f2e8da}
+.pgg-shell__menu{display:flex;align-items:center;gap:25px;list-style:none;margin:0;padding:0;min-width:0}
+.pgg-shell__menu li{position:relative;list-style:none}.pgg-shell__menu a{white-space:nowrap;font-size:12px;font-weight:800;color:#4f4639!important}
+.pgg-shell__menu .sub-menu{display:none;position:absolute;top:100%;right:0;min-width:170px;background:#fff;border-radius:10px;border:1px solid #e8dac6;padding:10px;box-shadow:0 9px 20px rgba(0,0,0,.08);list-style:none}
+.pgg-shell__menu li:hover .sub-menu,.pgg-shell__menu li:focus-within .sub-menu{display:block}
+.pgg-shell__phone{color:#a76b22!important;font-size:11px;font-weight:750;white-space:nowrap}
+.pgg-shell__mobile,.pgg-shell__bottom{display:none}
+/* Theme is hidden only when custom header really exists. */
+body.pgg-shell--replace:has(.pgg-shell) :is(.whb-header,.main-header,header.site-header,.elementor-location-header){display:none!important}
+@media(max-width:767px){
+ .admin-bar .pgg-shell{top:46px}
+ .pgg-shell__desktop{display:none}.pgg-shell__mobile{display:block;padding:8px 12px 10px}
+ .pgg-shell__promo{font-size:10px;min-height:24px}
+ .pgg-shell__mobile-head{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:0 0 9px}
+ .pgg-shell__mobile .pgg-shell__logo{font-size:18px}.pgg-shell__logo-icon{font-size:17px;padding:6px}.pgg-shell__logo img{max-height:37px;max-width:120px}
+ .pgg-shell__mobile-cart{border:1px solid #e9dac4;display:grid;place-items:center;width:37px;height:37px;border-radius:11px}
+ .pgg-shell__search{height:42px}.pgg-shell__search button{padding:7px 10px}
+ body.pgg-shell--mobile-nav{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important}
+ body.pgg-shell--mobile-nav:has(.pgg-shell__bottom) :is(.wd-toolbar,.wd-toolbar-label-show,.woodmart-toolbar,.mobile-bottom-navbar){display:none!important}
+ .pgg-shell__bottom{position:fixed;bottom:0;right:0;left:0;z-index:999;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:calc(60px + env(safe-area-inset-bottom,0px));padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));border-top:1px solid #e9decd;box-shadow:0 -3px 17px rgba(40,30,20,.1);background:#fff}
+ .pgg-shell__bottom-link{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:4px;border-radius:10px;padding:5px 1px;font-size:10px;white-space:nowrap;font-weight:750;color:#7a6d61!important}
+ .pgg-shell__bottom-link svg{width:21px;height:21px}.pgg-shell__bottom-link.is-active{background:#fff0d7;color:#9a6423!important}
+}
+@media(max-width:360px){.pgg-shell__bottom-link{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.pgg-shell *,.pgg-shell__bottom *{transition:none!important;animation:none!important}}
+/* Home Builder 2.1.2: responsive cart counts updated from private Woo cart state. */
+.pgg-shell__actions a,.pgg-shell__mobile-cart{position:relative}
+.pgg-shell__cart-count{
+ display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;
+ padding-inline:4px;border-radius:50px;background:#ffbc47;color:#382717;
+ font-size:11px;font-weight:900;line-height:1;white-space:nowrap;
+}
+.pgg-shell__bottom-link{position:relative}
+.pgg-shell__bottom-count{position:absolute;top:3px;inset-inline-start:calc(50% + 8px);
+ display:grid;place-items:center;min-width:18px;height:18px;padding:2px 3px;
+ background:#ffbc47;color:#352410;border-radius:99px;font-size:10px;line-height:1}
+
+/* 2.3.4 — Ava-inspired horizontal desktop layout, uniquely styled for Petgoogooli.
+   Desktop-only. No global button, body or Woodmart rules are changed. */
+@media (min-width:768px){
+ .pgg-shell--desktop-modern{display:flex;flex-direction:column;isolation:isolate}
+ .pgg-shell--desktop-modern>.pgg-shell__desktop{order:0}
+ .pgg-shell--desktop-modern>.pgg-shell__promo{order:1;position:relative;background:#fff5e7;color:#8e5b22;border-top:1px solid #ffead0;padding:8px 16px;min-height:34px;font-size:12px}
+ .pgg-shell__desktop--modern{
+  --pgg-h-bg:#fff;--pgg-h-text:#292a31;--pgg-h-secondary:#756f6d;
+  --pgg-h-border:#f0e6da;--pgg-h-control:#f9f7f3;--pgg-h-hover:#fff2dd;
+  --pgg-h-shadow:0 10px 30px rgba(55,42,22,.09);
+  display:block;position:relative;background:var(--pgg-h-bg);color:var(--pgg-h-text)
+ }
+ .pgg-shell__desktop--modern[data-pgg-header-theme="dark"]{
+  --pgg-h-bg:#21262d;--pgg-h-text:#f6f2ed;--pgg-h-secondary:#d3c5b3;
+  --pgg-h-border:#46505b;--pgg-h-control:#343c46;--pgg-h-hover:#45403a;
+  --pgg-h-shadow:0 16px 34px rgba(0,0,0,.26)
+ }
+ .pgg-shell__modern-row{width:min(1440px,calc(100% - 32px));margin:auto;min-height:82px;display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;align-items:center;gap:clamp(12px,1.7vw,26px);padding:12px 0}
+ .pgg-shell__brand-side{display:flex;align-items:center;gap:12px;min-width:0}
+ .pgg-shell__brand-side .pgg-shell__logo{font-size:18px;color:var(--pgg-h-text)!important}
+ .pgg-shell__brand-side .pgg-shell__logo img{max-width:127px;max-height:51px}
+ .pgg-shell__brand-side .pgg-shell__logo-icon{background:#fff0d5;color:#ad6510;border:1px solid #ffe3b5}
+ .pgg-shell__catalog{position:relative;flex:none}
+ .pgg-shell__catalog>summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:0 10px;border:1px solid var(--pgg-h-border);border-radius:12px;background:var(--pgg-h-control);color:var(--pgg-h-text);font-size:12px;font-weight:800;cursor:pointer;list-style:none;user-select:none}
+ .pgg-shell__catalog>summary::-webkit-details-marker{display:none}
+ .pgg-shell__catalog>summary:hover,.pgg-shell__catalog[open]>summary{background:var(--pgg-h-hover);border-color:#efc17c}
+ .pgg-shell__catalog>summary svg{width:20px;height:20px;flex:none}
+ .pgg-shell__catalog-panel{position:absolute;z-index:205;top:calc(100% + 13px);right:0;width:236px;padding:9px;display:grid;gap:4px;border:1px solid var(--pgg-h-border);border-radius:15px;background:var(--pgg-h-bg);box-shadow:var(--pgg-h-shadow)}
+ .pgg-shell__catalog-panel a{display:block;padding:11px 13px;border-radius:10px;color:var(--pgg-h-text)!important;font-size:12px;font-weight:750}
+ .pgg-shell__catalog-panel a:hover,.pgg-shell__catalog-panel a:focus-visible{background:var(--pgg-h-hover)}
+ .pgg-shell__modern-nav{min-width:0;align-self:stretch;display:flex;align-items:center}
+ .pgg-shell__modern-nav .pgg-shell__menu{display:flex;align-items:center;gap:clamp(8px,1.25vw,23px);list-style:none;margin:0;padding:0;min-width:0;flex-wrap:wrap}
+ .pgg-shell__modern-nav .pgg-shell__menu>li{margin:0;padding:0;position:relative;list-style:none}
+ .pgg-shell__modern-nav .pgg-shell__menu>a,.pgg-shell__modern-nav .pgg-shell__menu>li>a{display:inline-flex;align-items:center;min-height:38px;padding:6px 3px;color:var(--pgg-h-text)!important;font-size:13px;font-weight:800;line-height:1.5;white-space:nowrap;position:relative}
+ .pgg-shell__modern-nav .pgg-shell__menu>li>a:after,.pgg-shell__modern-nav .pgg-shell__menu>a:after{content:"";position:absolute;bottom:0;right:0;left:0;height:2px;border-radius:2px;background:#ee9222;transform:scaleX(0);transition:transform .2s ease}
+ .pgg-shell__modern-nav .pgg-shell__menu>li>a:hover:after,.pgg-shell__modern-nav .pgg-shell__menu>li.current-menu-item>a:after,.pgg-shell__modern-nav .pgg-shell__menu>a:hover:after{transform:scaleX(1)}
+ .pgg-shell__modern-nav .pgg-shell__menu .sub-menu{min-width:188px;top:100%;right:0;background:var(--pgg-h-bg);border:1px solid var(--pgg-h-border);padding:10px;z-index:201;box-shadow:var(--pgg-h-shadow);border-radius:14px}
+ .pgg-shell__modern-nav .pgg-shell__menu .sub-menu a{color:var(--pgg-h-text)!important;display:block;padding:8px 10px;white-space:normal}
+ .pgg-shell__modern-nav .pgg-shell__menu .sub-menu a:hover{background:var(--pgg-h-hover);border-radius:8px}
+ .pgg-shell__modern-tools{display:flex;align-items:center;gap:8px;min-width:0}
+ .pgg-shell__modern-tools .pgg-shell__search{width:clamp(174px,20vw,320px);height:43px;background:var(--pgg-h-control);border:1px solid var(--pgg-h-border);border-radius:24px;padding:4px 6px;gap:4px;color:var(--pgg-h-secondary);position:relative}
+ .pgg-shell__modern-tools .pgg-shell__search input[type=search]{color:var(--pgg-h-text)!important;min-width:0;font-size:12px!important;line-height:1.6!important}
+ .pgg-shell__modern-tools .pgg-shell__search input[type=search]::placeholder{color:var(--pgg-h-secondary);opacity:1}
+ .pgg-shell__modern-tools .pgg-shell__search button{min-height:32px;padding:4px 11px;font-size:11px;background:#ffca72;border-radius:19px;color:#4b3117;box-shadow:none}
+ .pgg-shell__theme-toggle{flex:none;width:41px;height:41px;display:grid;place-items:center;border:1px solid var(--pgg-h-border);border-radius:12px;background:var(--pgg-h-control);color:var(--pgg-h-text);cursor:pointer;margin:0;padding:0;box-shadow:none}
+ .pgg-shell__theme-toggle:hover{background:var(--pgg-h-hover)}
+ .pgg-shell__theme-toggle svg{width:20px;height:20px}
+ .pgg-shell__theme-toggle svg:nth-child(2){display:none}
+ .pgg-shell__desktop--modern[data-pgg-header-theme="dark"] .pgg-shell__theme-toggle svg:nth-child(1){display:none}
+ .pgg-shell__desktop--modern[data-pgg-header-theme="dark"] .pgg-shell__theme-toggle svg:nth-child(2){display:block}
+ .pgg-shell__modern-tools .pgg-shell__actions{gap:7px;flex:none}
+ .pgg-shell__modern-tools .pgg-shell__actions a{min-height:41px;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 11px;border:1px solid var(--pgg-h-border);border-radius:12px;background:var(--pgg-h-control);color:var(--pgg-h-text)!important;font-size:12px;white-space:nowrap;font-weight:800;box-shadow:none;line-height:1.3}
+ .pgg-shell__modern-tools .pgg-shell__actions svg{flex:none;width:19px;height:19px}
+ .pgg-shell__modern-tools .pgg-shell__actions a:hover{background:var(--pgg-h-hover)}
+ .pgg-shell__modern-tools .pgg-shell__actions a.pgg-shell__cart-action{background:#ffb94e;border-color:#ffb94e;color:#422c0e!important}
+ .pgg-shell__modern-tools .pgg-shell__actions a.pgg-shell__cart-action:hover{background:#ffa92c}
+ .pgg-shell__modern-tools .pgg-shell__cart-count{min-width:19px;height:19px;background:#fff7e8;color:#6c3d0b}
+ .pgg-shell__desktop--modern :is(a,button,summary,input):focus-visible{outline:2px solid #f49a24!important;outline-offset:3px}
+}
+/* Medium desktop/laptop: retain a visible, wrapping navigation row and keep search usable. */
+@media (min-width:768px) and (max-width:1240px){
+ .pgg-shell__modern-row{grid-template-columns:minmax(0,1fr) max-content;gap:4px 16px;padding:10px 0 8px;min-height:99px}
+ .pgg-shell__brand-side{grid-column:1;grid-row:1}
+ .pgg-shell__modern-tools{grid-column:2;grid-row:1}
+ .pgg-shell__modern-nav{grid-column:1/-1;grid-row:2;border-top:1px solid var(--pgg-h-border);padding-top:6px;min-height:40px}
+ .pgg-shell__modern-nav .pgg-shell__menu{gap:10px 22px}
+ .pgg-shell__modern-nav .pgg-shell__menu>li>a,.pgg-shell__modern-nav .pgg-shell__menu>a{font-size:12px;min-height:30px}
+ .pgg-shell__modern-tools .pgg-shell__search{width:clamp(174px,28vw,275px)}
+}
+@media (min-width:768px) and (max-width:930px){
+ .pgg-shell__modern-tools .pgg-shell__search{width:190px}
+ .pgg-shell__modern-tools .pgg-shell__search button{padding:4px 8px}
+ .pgg-shell__theme-toggle{display:none}
+ .pgg-shell__cart-label{display:none}
+ .pgg-shell__modern-tools .pgg-shell__actions a{padding:7px 9px}
+ .pgg-shell__catalog-text{display:none}
+}
+@media (max-width:767px){
+ /* Keep the entire v2.3.3 mobile header and bottom navigation untouched. */
+ .pgg-shell--desktop-modern{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+ .pgg-shell__desktop--modern *{transition:none!important;animation:none!important}
+}
+/* Make standard 1280px desktop a single-line header without squeezing the search. */
+@media (min-width:1241px) and (max-width:1399px){
+ .pgg-shell__desktop--modern .pgg-shell__catalog-text{display:none}
+ .pgg-shell__desktop--modern .pgg-shell__modern-tools .pgg-shell__search{width:205px}
+ .pgg-shell__desktop--modern .pgg-shell__modern-row{gap:13px}
+ .pgg-shell__desktop--modern .pgg-shell__modern-nav .pgg-shell__menu{gap:9px}
+ .pgg-shell__desktop--modern .pgg-shell__modern-nav .pgg-shell__menu>li>a,.pgg-shell__desktop--modern .pgg-shell__modern-nav .pgg-shell__menu>a{font-size:12px}
+}

@@ -1,0 +1,112 @@
+/* Petgoogooli Festival 2.7.91 - readable one-source campaign presentation.
+ * Front-end only, scoped to festival hub. All pricing and expiry stay server-owned. */
+.pgg-festivals--streamlined{--pf-ink:#17243b;--pf-gold:#ffbc47;--pf-muted:#6f7784;--pf-line:#e9ecf1;--pf-bg:#f9fafc;color:var(--pf-ink);font-family:inherit}
+.pgg-festivals--streamlined :is(section,article,aside,details){box-sizing:border-box}
+.pgg-festivals--streamlined :is(a,button,summary):focus-visible{outline:3px solid #d08c17!important;outline-offset:3px}
+.pgg-festivals--streamlined .pgg-festivals__hero{position:relative;display:flex;min-height:0!important;align-items:center!important;justify-content:space-between;gap:20px;margin-bottom:20px!important;padding:25px clamp(20px,3.2vw,42px)!important;border:1px solid #e6e9f1!important;border-radius:24px!important;background:linear-gradient(115deg,#fffdf7,#fff)!important;box-shadow:none!important}
+.pgg-festivals--streamlined .pgg-festivals__hero h1{font-size:clamp(25px,3.3vw,37px)!important;letter-spacing:-.4px!important;margin:8px 0 7px!important;color:#19273e!important}
+.pgg-festivals--streamlined .pgg-festivals__hero p{font-size:13px!important;color:#667082!important;line-height:1.95!important;max-width:620px!important;margin:0!important}
+.pgg-festivals--streamlined .pgg-festivals__hero-icon{font-size:clamp(42px,5vw,65px)!important;transform:none!important;filter:none!important;opacity:.9}
+.pgg-festivals--streamlined .pgg-festivals__pinned{padding:clamp(15px,2.8vw,27px)!important;margin:0 0 20px!important;border-radius:24px!important;border:1px solid #e5e7ee!important;background:white!important;box-shadow:0 10px 33px #17243b0b!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-heading{margin-bottom:13px!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-heading>div>span{color:#8c6550!important;font-size:12px!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-heading h2{font-size:clamp(18px,2.3vw,23px)!important;color:var(--pf-ink)!important;line-height:1.4!important;margin:4px 0 0!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-state{background:#ebf8ec!important;border:1px solid #bbdec2!important;color:#207441!important;white-space:nowrap}
+.pgg-festivals--streamlined .pgg-festivals__featured{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr)!important;align-items:center!important;gap:24px!important;margin:0!important;padding:clamp(18px,3vw,31px)!important;border:none!important;border-radius:21px!important;background:linear-gradient(110deg,#192b45,#101c31)!important;color:#fff!important;box-shadow:none!important}
+.pgg-festivals--streamlined .pgg-festivals__feature-copy{display:flex;flex-direction:column;gap:10px;min-width:0}
+.pgg-festivals--streamlined .pgg-festivals__feature-copy>span{display:block;font-size:12px;font-weight:750;color:#ffdc92}
+.pgg-festivals--streamlined .pgg-festivals__feature-copy>strong{display:block;color:#fff!important;font-size:clamp(31px,5.1vw,55px)!important;font-weight:900!important;line-height:1.32!important;font-family:inherit!important;white-space:normal}
+.pgg-festivals--streamlined .pgg-festivals__feature-copy>strong em{font-style:normal;font-size:.43em;font-weight:750;white-space:nowrap;color:#ffdf99}
+.pgg-festivals--streamlined .pgg-festivals__feature-copy>p{color:#f9f5ec!important;font-size:clamp(13px,1.5vw,16px)!important;font-weight:700!important;margin:0!important}
+.pgg-festivals--streamlined .pgg-festivals__featured-facts{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.pgg-festivals--streamlined .pgg-festivals__featured-facts>span{color:#f8e6c3;background:#ffffff16;border:1px solid #ffffff29;padding:7px 10px;border-radius:9px;font-size:11px;font-weight:750}
+.pgg-festivals--streamlined .pgg-festivals__feature-cta{min-width:0;border:1px solid #ffffff30;border-radius:17px;background:#ffffff0e;padding:17px;display:flex;flex-direction:column;gap:11px}
+.pgg-festivals--streamlined .pgg-festivals__ticket-label{font-size:11px;color:#ffdf9f;font-weight:700}
+.pgg-festivals--streamlined .pgg-festivals__featured-actions{display:grid!important;grid-template-columns:1fr 78px!important;gap:7px!important;align-items:stretch!important}
+.pgg-festivals--streamlined .pgg-festivals__featured-actions>b{grid-column:1!important;min-width:0!important;background:#fff!important;color:#1f2940!important;border:1px dashed #d6a64f!important;border-radius:11px!important;text-align:center!important;padding:9px 5px!important;font:850 18px/1.5 ui-monospace,monospace!important;letter-spacing:1px!important}
+.pgg-festivals--streamlined .pgg-festivals__featured-actions>button{grid-column:2!important;min-width:0!important;font-size:12px!important;font-weight:800!important;line-height:1.5!important;font-family:inherit!important;background:#ffcf72!important;border-color:#ffcf72!important;color:#263348!important;padding:9px 5px!important;min-height:44px!important;display:grid!important;place-items:center!important}
+.pgg-festivals--streamlined .pgg-festivals__featured-actions>a{grid-column:1/-1!important;min-width:0!important;display:grid!important;place-items:center!important;min-height:45px!important;color:#1c2c41!important;background:#ffbc47!important;border:1px solid #ffbc47!important;border-radius:11px!important;text-align:center!important;font-size:13px!important;font-weight:850!important;padding:10px!important}
+.pgg-festivals--streamlined .pgg-festivals__fine-print{font-size:11px;color:#d7d9df}
+.pgg-festivals--streamlined .pgg-festivals__fine-print summary{cursor:pointer;color:#e8d6b6;list-style:none;font-size:11px;text-decoration:underline;text-underline-offset:3px}
+.pgg-festivals--streamlined .pgg-festivals__fine-print summary::-webkit-details-marker{display:none}
+.pgg-festivals--streamlined .pgg-festivals__fine-print p{font-size:11px!important;line-height:1.9!important;margin:8px 0 0!important;color:#e5e1da!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-offers{display:block!important;margin:12px 0 0!important;border:1px solid var(--pf-line);border-radius:14px;background:#fbfcfe;padding:0!important}
+.pgg-festivals--streamlined .pgg-festivals__pinned-offers summary,.pgg-festivals--streamlined .pgg-festivals__product-details>summary,.pgg-festivals--streamlined .pgg-festivals__daily>summary{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:13px 15px;color:#3c4a60;font-size:12px!important;font-weight:800!important;line-height:1.8!important;font-family:inherit!important;cursor:pointer;list-style:none;background:#f8fafc}
+.pgg-festivals--streamlined :is(.pgg-festivals__pinned-offers,.pgg-festivals__product-details,.pgg-festivals__daily)>summary::-webkit-details-marker{display:none}
+.pgg-festivals--streamlined :is(.pgg-festivals__pinned-offers,.pgg-festivals__product-details,.pgg-festivals__daily)>summary::after{content:'+';font-size:21px;font-weight:800;line-height:1;font-family:inherit;display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#e9eef6;color:#33435d;flex-shrink:0}
+.pgg-festivals--streamlined :is(.pgg-festivals__pinned-offers,.pgg-festivals__product-details,.pgg-festivals__daily)[open]>summary::after{content:'−'}
+.pgg-festivals--streamlined .pgg-festivals__pinned-offers-items{padding:13px;display:flex;gap:8px;flex-wrap:wrap}
+.pgg-festivals--streamlined .pgg-festivals__pinned-offers-items>span{display:block;border-radius:10px;padding:9px 11px;background:white;border:1px solid #eceff4;font-size:12px;color:#39475d}
+.pgg-festivals--streamlined .pgg-festivals__product-details{display:block!important;margin-top:13px!important;border-radius:14px!important;border:1px solid var(--pf-line)!important;overflow:hidden!important;background:#fff!important;padding:0!important}
+.pgg-festivals--streamlined .pgg-festivals__product-details>summary{min-height:48px}
+.pgg-festivals--streamlined .pgg-festivals__pinned-products-heading,.pgg-festivals--streamlined .pgg-festivals__products-head{padding:13px 14px 0}
+.pgg-festivals--streamlined .pgg-festivals__product-details .pgg-home__product-grid{padding:14px!important}
+.pgg-festivals--streamlined .pgg-today-coupons{margin:0 0 24px!important;background:#fff!important;border:1px solid #e9edf3!important;border-radius:23px!important;box-shadow:0 7px 24px #162c460a!important;padding:20px clamp(15px,2.4vw,26px)!important}
+.pgg-festivals--streamlined .pgg-today-coupons__head{margin-bottom:12px!important;gap:3px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__head h2{font-size:clamp(20px,2.4vw,26px)!important;color:#1a2a44!important}
+.pgg-festivals--streamlined .pgg-today-coupons__head p{font-size:12px!important;line-height:1.8!important;color:#738092!important}
+.pgg-festivals--streamlined .pgg-today-coupons__eyebrow{font-size:11px!important;color:#be832c!important}
+.pgg-festivals--streamlined .pgg-today-coupons__status{font-size:11px;color:#68826d;margin:6px 0 11px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))!important;gap:12px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__card{background:#fdfdfa!important;border:1px solid #eae5da!important;border-radius:16px!important;box-shadow:none!important;padding:16px!important;gap:9px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__amount{font-size:clamp(20px,2.4vw,25px)!important;color:#1c2c45!important}
+.pgg-festivals--streamlined .pgg-today-coupons__label{display:none!important}
+.pgg-festivals--streamlined .pgg-today-coupons__minimum{color:#635f5a!important;font-size:12px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__copy{background:#182941!important;color:#fff!important}
+.pgg-festivals--streamlined .pgg-today-coupons__shop{background:#ffbc47!important;color:#253246!important}
+.pgg-festivals--streamlined .pgg-festivals__filters{display:grid!important;grid-template-columns:2fr 1fr 1fr auto!important;align-items:end!important;gap:10px!important;padding:15px!important;border:1px solid #e9edf3!important;background:#fff!important;box-shadow:none!important;border-radius:16px!important}
+.pgg-festivals--streamlined .pgg-festivals__filters label{min-width:0;font-size:11px;color:#6e7888;font-weight:750}
+.pgg-festivals--streamlined .pgg-festivals__filters :is(input,select){margin:6px 0 0!important;border:1px solid #e3e7ef!important;border-radius:10px!important;height:43px!important;min-height:43px!important;background:#fff!important;box-shadow:none!important;max-width:100%;font:inherit!important;font-size:12px!important}
+.pgg-festivals--streamlined .pgg-festivals__filter-count{white-space:nowrap;padding-bottom:10px;color:#69768a;font-size:11px}
+.pgg-festivals--streamlined .pgg-festivals__jump{margin:11px 0 17px!important}
+.pgg-festivals--streamlined .pgg-festivals__jump a{padding:8px 12px!important;border-radius:11px!important;background:#fff!important;color:#54627a!important;border:1px solid #e9edf3!important}
+.pgg-festivals--streamlined .pgg-festivals__group{margin-top:18px!important}
+.pgg-festivals--streamlined .pgg-festivals__group-title{margin-bottom:10px!important;padding-bottom:7px!important}
+.pgg-festivals--streamlined .pgg-festivals__group-title h2{font-size:clamp(18px,2.3vw,22px)!important;color:#1b2943!important}
+.pgg-festivals--streamlined .pgg-festivals__list{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,425px),1fr))!important;gap:14px!important;align-items:start}
+.pgg-festivals--streamlined .pgg-festivals__card{display:grid!important;grid-template-columns:76px minmax(0,1fr)!important;min-height:0!important;gap:0!important;border:1px solid #e9edf3!important;border-radius:18px!important;background:#fff!important;box-shadow:none!important;overflow:hidden!important;transform:none!important;align-items:stretch!important}
+.pgg-festivals--streamlined .pgg-festivals__card:hover{box-shadow:0 8px 25px #17243b0b!important;transform:none!important}
+.pgg-festivals--streamlined .pgg-festivals__card>.pgg-festivals__art{grid-column:1!important;grid-row:1!important;min-height:100%!important;background-color:#f7f3eb!important;background-image:var(--pgg-festivals-image,none)!important;background-size:cover!important;background-position:center!important;display:flex!important;align-items:flex-start!important;justify-content:center!important;padding:20px 5px!important}
+.pgg-festivals--streamlined .pgg-festivals__card>.pgg-festivals__art>span{font-size:36px!important;filter:none!important}
+.pgg-festivals--streamlined .pgg-festivals__body{grid-column:2!important;grid-row:1!important;padding:19px!important;gap:9px!important;background:#fff!important;color:#26334a!important}
+.pgg-festivals--streamlined .pgg-festivals__top{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:7px!important}
+.pgg-festivals--streamlined .pgg-festivals__status{padding:5px 10px!important;font-size:11px!important}
+.pgg-festivals--streamlined .pgg-festivals__time{font-size:11px!important;color:#738093!important}
+.pgg-festivals--streamlined .pgg-festivals__body>h3{color:#1b2b45!important;font-size:clamp(17px,2vw,21px)!important;line-height:1.5!important}
+.pgg-festivals--streamlined .pgg-festivals__body>p{font-size:12px!important;color:#6b7584!important;line-height:1.8!important;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.pgg-festivals--streamlined .pgg-festivals__daily{margin:5px 0!important;padding:0!important;border:1px solid var(--pf-line)!important;background:#fff!important;border-radius:12px!important;overflow:hidden!important}
+.pgg-festivals--streamlined .pgg-festivals__schedule-content{padding:10px}
+.pgg-festivals--streamlined .pgg-festivals__schedule-content .pgg-festivals__offer-item{border:1px solid #e9edf2!important;background:#fafbfc!important;border-radius:9px!important;padding:11px!important;display:flex;flex-direction:column;gap:3px;color:#3b4759}
+.pgg-festivals--streamlined .pgg-festivals__schedule-note{padding:0 11px 11px;margin:0!important;font-size:10px!important;line-height:1.8!important;color:#7d8693!important}
+.pgg-festivals--streamlined .pgg-festivals__cta{display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;min-width:0!important;min-height:44px!important;border-radius:11px!important;background:#ffbc47!important;color:#233044!important;font-size:12px!important;text-align:center!important;margin-top:4px!important}
+.pgg-festivals--streamlined .pgg-festivals__products{grid-column:1/-1!important;grid-row:2!important;border-top:1px solid #eceff4!important;background:#fff!important;margin:0!important;border-radius:0!important}
+.pgg-festivals--streamlined .pgg-festivals__products>summary{border-radius:0}
+.pgg-festivals--streamlined .pgg-festivals__disclaimer{font-size:11px!important;color:#8791a0!important;text-align:center!important;margin:18px auto!important;line-height:1.8!important}
+@media(max-width:850px){.pgg-festivals--streamlined .pgg-festivals__featured{grid-template-columns:1fr!important;gap:19px!important}.pgg-festivals--streamlined .pgg-festivals__feature-cta{max-width:100%}.pgg-festivals--streamlined .pgg-festivals__filters{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pgg-festivals--streamlined .pgg-festivals__filters label:first-child{grid-column:1/-1}.pgg-festivals--streamlined .pgg-festivals__filter-count{padding:0}}
+@media(max-width:550px){.pgg-festivals--streamlined .pgg-festivals__hero{padding:19px 16px!important;border-radius:18px!important}.pgg-festivals--streamlined .pgg-festivals__hero-icon{font-size:38px!important}.pgg-festivals--streamlined .pgg-festivals__pinned{padding:12px!important;border-radius:18px!important}.pgg-festivals--streamlined .pgg-festivals__pinned-heading h2{font-size:18px!important}.pgg-festivals--streamlined .pgg-festivals__featured{padding:20px 16px!important;border-radius:16px!important}.pgg-festivals--streamlined .pgg-festivals__feature-copy>strong{font-size:35px!important}.pgg-festivals--streamlined .pgg-festivals__filters{grid-template-columns:1fr!important}.pgg-festivals--streamlined .pgg-festivals__filters label:first-child{grid-column:auto}.pgg-festivals--streamlined .pgg-festivals__list{grid-template-columns:1fr!important}.pgg-festivals--streamlined .pgg-festivals__card{grid-template-columns:57px minmax(0,1fr)!important}.pgg-festivals--streamlined .pgg-festivals__card>.pgg-festivals__art>span{font-size:27px!important}.pgg-festivals--streamlined .pgg-festivals__body{padding:15px 12px!important}.pgg-festivals--streamlined .pgg-festivals__product-details .pgg-home__product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:9px!important;gap:9px!important}}
+@media(prefers-reduced-motion:reduce){.pgg-festivals--streamlined .pgg-festivals__card{transition:none!important}}
+
+.pgg-festivals--streamlined .pgg-festivals__hero .pgg-shop__eyebrow{color:#866129!important;opacity:1!important}
+
+/* v2.7.92: Small, on-card redemption instructions; no extra page section. */
+.pgg-festivals--streamlined .pgg-festivals__redeem-hint{display:block!important;margin:0!important;font-size:11px!important;line-height:1.85!important;color:#fcebc6!important;font-weight:500!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-hint strong{color:#fff!important;font-weight:850!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details{margin:0!important;border-top:1px solid #ffffff2a!important;padding:7px 0 0!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details>summary{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;min-height:35px!important;cursor:pointer!important;color:#ffe1a4!important;font-size:11px!important;font-weight:750!important;text-decoration:none!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details>summary::after{content:'+';display:grid;place-items:center;flex:0 0 23px;width:23px;height:23px;border:1px solid #ffffff31;border-radius:7px;background:#ffffff15;font-size:17px;font-weight:700;color:#ffe1a4}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details[open]>summary::after{content:'−'}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details ol{padding:4px 19px 0 0!important;margin:4px 0 7px!important;list-style:decimal!important;font-size:11px!important;line-height:2!important;color:#f4f0e8!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details li{padding:0 2px!important;margin:0 0 4px!important;list-style:decimal!important;color:inherit!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details small{display:block!important;color:#d5dce8!important;font-size:10px!important;line-height:1.85!important}
+.pgg-festivals--streamlined .pgg-festivals__redeem-details code{display:inline-block!important;white-space:nowrap!important;direction:ltr!important;unicode-bidi:isolate!important;border-radius:4px!important;padding:0 5px!important;background:#ffffff1a!important;color:#fff!important;font-size:11px!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-hint{margin:0!important;font-size:11px!important;line-height:1.8!important;color:#6e5c43!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-hint strong{font-weight:850!important;color:#35445a!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide{margin:0!important;padding:0!important;border:1px solid #e8e4dc!important;border-radius:9px!important;background:#fffdf9!important;overflow:hidden!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide>summary{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;min-height:40px!important;padding:8px 10px!important;cursor:pointer!important;list-style:none!important;font-size:11px!important;font-weight:850!important;line-height:1.65!important;color:#4f5970!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide>summary::-webkit-details-marker{display:none!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide>summary::after{content:'+';display:grid;place-items:center;flex:0 0 23px;width:23px;height:23px;background:#f2ece0;color:#695838;border-radius:7px;font-size:17px;font-weight:800}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide[open]>summary::after{content:'−'}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide ol{margin:0 13px 5px!important;padding:9px 18px 2px 2px!important;border-top:1px solid #eee8dd!important;font-size:11px!important;line-height:1.95!important;list-style:decimal!important;color:#505d6e!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide li{list-style:decimal!important;margin:0 0 5px!important;padding:0!important;color:inherit!important}
+.pgg-festivals--streamlined .pgg-today-coupons__redeem-guide small{display:block;margin:0 12px 12px;color:#857b71;font-size:10px;line-height:1.85}
+@media(max-width:550px){.pgg-festivals--streamlined .pgg-festivals__redeem-hint,.pgg-festivals--streamlined .pgg-today-coupons__redeem-hint{font-size:11px!important}}

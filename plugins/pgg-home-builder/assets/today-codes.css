@@ -1,0 +1,29 @@
+/* Premium, accessible daily-coupon spotlight. Scoped to avoid Woodmart/Elementor conflicts. */
+.pgg-today-coupons{direction:rtl;box-sizing:border-box;max-width:1280px;margin:24px auto 28px;padding:clamp(17px,2.7vw,30px);border:1px solid #f2daaa;background:linear-gradient(125deg,#fff5df 0%,#fffcf8 54%,#fff6e8 100%);box-shadow:0 12px 33px rgba(91,54,22,.08);border-radius:25px;color:#39282c}
+.pgg-today-coupons[hidden]{display:none!important}
+.pgg-today-coupons,.pgg-today-coupons *{box-sizing:border-box}
+.pgg-today-coupons__head{display:grid;gap:7px;margin-bottom:17px;text-align:right}
+.pgg-today-coupons__eyebrow{font-size:12px;font-weight:850;color:#a76a19}
+.pgg-today-coupons__head h2{font-size:clamp(23px,2.8vw,32px)!important;line-height:1.5!important;color:#352328!important;font-weight:950!important;margin:0!important}
+.pgg-today-coupons__head p{color:#725f55!important;font-size:13px!important;line-height:1.9!important;margin:0!important}
+.pgg-today-coupons__status{color:#8c6740;font-size:12px;font-weight:800;margin-bottom:12px}
+.pgg-today-coupons__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.pgg-today-coupons__card{display:flex;flex-direction:column;gap:11px;background:#fff;border:1px solid #f0debd;border-radius:19px;padding:19px;box-shadow:0 7px 22px rgba(69,38,17,.06);min-width:0}
+.pgg-today-coupons__card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pgg-today-coupons__channel{display:inline-flex;align-items:center;border-radius:99px;padding:6px 10px;background:#fff1d0;color:#745117;font-weight:900;font-size:11px}
+.pgg-today-coupons__expiry{color:#b3433a;font-weight:900;font-size:11px}
+.pgg-today-coupons__amount{font-size:clamp(19px,2.2vw,27px)!important;font-weight:950!important;line-height:1.5!important;color:#3f2828!important;margin:0!important}
+.pgg-today-coupons__minimum{font-size:13px!important;font-weight:850!important;color:#704f3c!important;margin:0!important}
+.pgg-today-coupons__label{font-size:12px;color:#695b50;margin:0}
+.pgg-today-coupons__code-row{display:flex;align-items:stretch;gap:9px;border:1px dashed #d9ab64;background:#fff9ee;border-radius:13px;padding:7px}
+.pgg-today-coupons__code{display:flex;align-items:center;justify-content:center;flex:1;min-width:0;direction:ltr;text-align:center;letter-spacing:1px;overflow-wrap:anywhere;font:900 19px/1.6 ui-monospace,monospace;color:#32293b}
+.pgg-today-coupons__copy{background:#3c273c!important;color:#fff!important;font-size:12px!important;font-weight:850!important;font-family:inherit!important;line-height:1.4!important;border:0!important;border-radius:9px!important;padding:12px 14px!important;cursor:pointer;min-height:44px;white-space:nowrap}
+.pgg-today-coupons__copy:focus-visible,.pgg-today-coupons__shop:focus-visible{outline:3px solid #b07821;outline-offset:3px}
+.pgg-today-coupons__terms{font-size:11px!important;line-height:1.9!important;color:#847060!important;margin:0!important}
+.pgg-today-coupons__shop{display:flex;justify-content:center;align-items:center;min-height:46px;padding:10px 16px;border-radius:11px;text-decoration:none!important;background:linear-gradient(110deg,#ffce69,#ffb72f);color:#3d291b!important;font-weight:900;font-size:12px;margin-top:auto;transition:filter .15s ease}
+.pgg-today-coupons__shop:hover{filter:brightness(.96)}
+.pgg-campaign-landing-v2>.pgg-today-coupons{margin-top:25px}
+@media(max-width:540px){.pgg-today-coupons{padding:17px 12px;border-radius:18px;margin:16px auto 22px}.pgg-today-coupons__card{padding:15px;border-radius:14px}.pgg-today-coupons__grid{grid-template-columns:1fr;gap:11px}.pgg-today-coupons__code{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.pgg-today-coupons__shop{transition:none}}
+
+.pgg-today-coupons .pgg-code-icon-copy{display:inline-grid!important;place-items:center!important;min-width:38px!important;min-height:38px!important;width:38px!important;padding:5px!important;font-size:22px!important;line-height:1!important}

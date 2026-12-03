@@ -1,0 +1,75 @@
+/* Petgoogooli Home Builder 2.7.44 — fast, scoped search in header and shop; RTL first. */
+.pgg-hb-search-preview,.pgg-hb-search-preview *{box-sizing:border-box}
+.pgg-hb-search-preview[hidden]{display:none!important}
+.pgg-hb-search-preview{position:fixed;z-index:2147482000;direction:rtl;text-align:right;color:#183b36;background:#fff;border:1px solid #cce4dd;border-radius:21px;box-shadow:0 24px 75px rgb(24 59 54 / 15%),0 5px 18px rgb(24 59 54 / 8%);max-height:min(76vh,590px);overflow:auto;overscroll-behavior:contain;padding:11px;line-height:1.6;font-family:inherit;font-size:13px;isolation:isolate;scrollbar-width:thin;scrollbar-color:#6ea99d transparent;animation:pgg-hb-appear .18s ease-out}
+.pgg-hb-search-preview:focus-visible,.pgg-hb-search-preview a:focus-visible,.pgg-hb-search-preview button:focus-visible{outline:2px solid #087569;outline-offset:2px}
+.pgg-hb-search-preview__section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:15px;background:#daf5ee;border:1px solid #cce4dd;padding:13px 14px;margin:0 0 9px}
+.pgg-hb-search-preview__section-titles{display:flex;min-width:0;flex-direction:column;gap:1px}
+.pgg-hb-search-preview__eyebrow{font-size:10px;color:#46635e;font-weight:750}
+.pgg-hb-search-preview__section-title{font-size:13px;color:#183b36;font-weight:850;white-space:normal;overflow-wrap:anywhere}
+.pgg-hb-search-preview__count{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid #efc6b4;background:#ffede4;border-radius:999px;min-height:30px;min-width:30px;padding:5px 9px;color:#864327;font-size:11px;font-weight:750}
+.pgg-hb-search-preview__head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 5px 6px}
+.pgg-hb-search-preview__title{color:#183b36;font-weight:850;font-size:12px;padding:6px}
+.pgg-hb-search-preview__clear{color:#087569;font:inherit;font-size:11px;background:#e7f8f3;border:1px solid #cce4dd;border-radius:9px;min-height:31px;padding:4px 10px;cursor:pointer}
+.pgg-hb-search-preview__history-row{display:flex;align-items:center;gap:8px;min-height:48px;border:1px solid #cce4dd;background:#fff;border-radius:12px;margin:5px 2px;padding:0 9px;transition:border-color .16s,background .16s}
+.pgg-hb-search-preview__history-row:hover,.pgg-hb-search-preview__history-row:focus-within{background:#e7f8f3;border-color:#6ea99d}
+.pgg-hb-search-preview__history-icon{display:flex;align-items:center;justify-content:center;flex:none;width:27px;height:27px;background:#e7f8f3;color:#087569;border-radius:9px;font-size:17px}
+.pgg-hb-search-preview__history-term{font:inherit;text-align:right;flex:1;min-width:0;padding:10px 1px;color:#183b36;background:none;border:0;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.pgg-hb-search-preview__remove{font:inherit;border:0;background:#f7fcfa;color:#46635e;flex:0 0 28px;height:28px;border-radius:9px;cursor:pointer;font-size:18px;line-height:1}
+.pgg-hb-search-preview__remove:hover{background:#ffded8;color:#9d321c}
+.pgg-hb-search-preview__hint{display:flex;gap:11px;align-items:center;background:#fff8f4;color:#46635e;font-size:11px;border:1px dashed #efc6b4;border-radius:12px;padding:12px;margin:4px 2px 9px}
+.pgg-hb-search-preview__hint-symbol{width:27px;height:27px;display:flex;align-items:center;justify-content:center;font-size:19px;border-radius:50%;color:#864327;background:#ffede4}
+.pgg-hb-search-preview__product{display:flex!important;align-items:center;gap:12px;text-decoration:none!important;color:#183b36!important;background:#fff;border:1px solid #cce4dd;border-radius:14px;padding:9px;margin:6px 1px;min-height:90px;transition:border-color .17s,box-shadow .17s,transform .17s}
+.pgg-hb-search-preview__product:hover,.pgg-hb-search-preview__product:focus-visible{transform:translateY(-1px);border-color:#6ea99d;box-shadow:0 7px 18px rgb(24 59 54 / 8%);background:#e7f8f3}
+.pgg-hb-search-preview__product:is(:hover,:focus-visible) .pgg-hb-search-preview__product-arrow{background:#c8eee4;color:#075b52}
+.pgg-hb-search-preview__product-img{width:68px;height:68px;flex:0 0 68px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;background:#f7fcfa;border:1px solid #cce4dd;font-size:27px}
+.pgg-hb-search-preview__product-img img{width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important;display:block!important;margin:0!important}
+.pgg-hb-search-preview__product-details{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;flex:1}
+.pgg-hb-search-preview__product-micro{display:flex;align-items:center;gap:5px;min-height:15px}
+.pgg-hb-search-preview__product-status{font-size:10px;font-weight:650;color:#087569}
+.pgg-hb-search-preview__sale{font-size:10px;font-weight:800;background:#fff0e6;color:#843917;padding:1px 6px;border-radius:6px}
+.pgg-hb-search-preview__product-name{font-size:12px;font-weight:800;line-height:1.7;text-align:right;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;width:100%;color:#183b36}
+.pgg-hb-search-preview__product-price{font-size:12px;font-weight:850;color:#087569;display:block;direction:rtl;line-height:1.55}
+.pgg-hb-search-preview__product-price del{font-size:10px;color:#46635e;margin-left:6px;font-weight:450}
+.pgg-hb-search-preview__product-price ins{text-decoration:none;color:#087569}
+.pgg-hb-search-preview__product-arrow{display:grid;place-items:center;width:28px;height:28px;flex:0 0 28px;border-radius:10px;color:#087569;background:#e7f8f3;font-size:18px}
+.pgg-hb-search-preview__all{display:flex!important;align-items:center;justify-content:center;gap:10px;width:100%;min-height:45px;text-decoration:none!important;text-align:center;background:#087569;color:#fff!important;font-size:12px;font-weight:900;border:1px solid #087569;border-radius:13px;padding:10px 16px;margin:11px 0 0;box-shadow:0 4px 10px #08756924;transition:background-color .16s,transform .16s}
+.pgg-hb-search-preview__all:is(:hover,:focus-visible){background:#075b52;transform:translateY(-1px)}
+.pgg-hb-search-preview__all-arrow{font-size:17px;line-height:1}
+.pgg-hb-search-preview__empty{margin:7px 2px;padding:20px 11px;text-align:center;color:#46635e;font-size:12px;background:#f7fcfa;border-radius:12px}
+.pgg-hb-search-preview__related{border-top:1px solid #cce4dd;padding:12px 5px 4px;display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:11px;color:#46635e;margin-top:8px}
+.pgg-hb-search-preview__related button{font:inherit;border:1px solid #cce4dd;background:#e7f8f3;color:#087569;border-radius:999px;padding:5px 9px;cursor:pointer}
+.pgg-hb-search-preview__related button:hover{background:#daf5ee}
+.pgg-hb-search-preview__skeleton{display:flex;gap:11px;padding:10px 6px;align-items:center;background:#fff;border-radius:13px;margin:5px 1px}
+.pgg-hb-search-preview__skeleton-img,.pgg-hb-search-preview__skeleton-text{display:block;border-radius:10px;background:linear-gradient(100deg,#f7fcfa,#daf5ee,#f7fcfa);background-size:220% 100%;animation:pgg-hb-skeleton 1.3s linear infinite}
+.pgg-hb-search-preview__skeleton-img{height:59px;width:59px;flex:0 0 59px}
+.pgg-hb-search-preview__skeleton-text{height:15px;width:62%}
+/* Match the input to the overlay, without changing the Woodmart layout. */
+.pgg-hdr__search{transition:box-shadow .16s,border-color .16s!important}
+.pgg-hdr__search:focus-within{border-color:#087569!important;box-shadow:0 0 0 4px #08756928!important;background:#fff!important}
+.pgg-shop__query-bar>input:focus{border-color:#087569!important;box-shadow:0 0 0 4px #08756928!important;outline:none!important}
+.pgg-hdr__search input[type=search]::placeholder,.pgg-shop__query-bar input[type=search]::placeholder{color:#46635e!important;opacity:1}
+@keyframes pgg-hb-skeleton{to{background-position:-220% 0}}
+@keyframes pgg-hb-appear{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+@media(max-width:767px){.pgg-hb-search-preview{border-radius:18px;padding:8px;max-height:min(68dvh,510px);font-size:12px}.pgg-hb-search-preview__section-head{padding:10px 12px}.pgg-hb-search-preview__product{gap:9px;padding:7px;min-height:77px}.pgg-hb-search-preview__product-img{width:57px;height:57px;flex-basis:57px}.pgg-hb-search-preview__product-arrow{width:25px;height:25px;flex-basis:25px}.pgg-hb-search-preview__all{min-height:45px}}
+@media(prefers-reduced-motion:reduce){.pgg-hb-search-preview,.pgg-hb-search-preview__product,.pgg-hb-search-preview__all{transition:none;animation:none}.pgg-hb-search-preview__skeleton-img,.pgg-hb-search-preview__skeleton-text{animation:none}}
+
+/* Keep suggestions usable with zoom, keyboard navigation and reduced motion. */
+.pgg-hb-search-preview button,.pgg-hb-search-preview__all{min-height:44px}
+.pgg-hb-search-preview__remove{flex-basis:44px}
+.pgg-hb-search-preview .pgg-hb-search-preview__all:focus-visible{outline-color:#fff;outline-offset:-4px}
+.pgg-hb-search-preview__product-micro{flex-wrap:wrap}
+.pgg-hb-search-preview__product-name{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.pgg-hb-search-preview,.pgg-hb-search-preview *{animation:none!important;transition:none!important}}
+.wd-search-full-screen:has(form[data-pgg-live-search]) .wd-search-results{display:none!important}
+
+/* End the panel exactly at the results CTA, with no stretched empty area. */
+#pgg-hb-search-preview{height:auto!important;min-height:0!important}
+#pgg-hb-search-preview:has(>.pgg-hb-search-preview__all:last-child){padding-bottom:0!important}
+#pgg-hb-search-preview>.pgg-hb-search-preview__all:last-child{margin-bottom:0!important;border-bottom-left-radius:0;border-bottom-right-radius:0}
+
+/* Results scroll independently; the full-results link always occupies the bottom row. */
+#pgg-hb-search-preview:has(>.pgg-hb-search-preview__scroll){display:flex;flex-direction:column;overflow:hidden;padding:0!important}
+#pgg-hb-search-preview>.pgg-hb-search-preview__scroll{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:11px}
+#pgg-hb-search-preview:has(>.pgg-hb-search-preview__scroll)>.pgg-hb-search-preview__all{flex:0 0 auto;position:relative;width:100%;margin:0!important;border-radius:0!important;min-height:48px;box-shadow:0 -3px 12px #183b3614;transform:none!important}
+@media(max-width:767px){#pgg-hb-search-preview>.pgg-hb-search-preview__scroll{padding:8px}}

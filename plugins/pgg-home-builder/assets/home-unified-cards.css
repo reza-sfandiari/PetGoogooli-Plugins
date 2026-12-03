@@ -1,0 +1,66 @@
+/* Petgoogooli 2.7.105 — HOME ONLY fallback polish for native Woodmart/WC cards.
+ * The full card bridge remains preferred. Do not change slider/grid positioning,
+ * cart or WooCommerce templates; do not hide products without verified stock data.
+ */
+@media all {
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card):not(.pgg-home__product)>.product-wrapper,
+  body.home .elementor .woocommerce ul.products li.product:not(.pgg-home__product){
+    box-sizing:border-box!important;background:#fff!important;
+    border:1px solid #eadcc9!important;border-radius:15px!important;
+    box-shadow:0 3px 12px rgba(62,43,21,.06)!important;
+    overflow:hidden!important;min-width:0!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .product-element-top{
+    aspect-ratio:1.18!important;margin:0!important;overflow:hidden!important;
+    background:#fffaf1!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .product-element-top img{
+    max-width:100%!important;object-fit:contain!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .product-element-bottom{
+    box-sizing:border-box!important;padding:10px!important;min-width:0!important;
+    display:flex!important;flex-direction:column!important;gap:5px!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .wd-entities-title,
+  body.home .elementor .woocommerce ul.products li.product:not(.pgg-home__product) .woocommerce-loop-product__title{
+    display:-webkit-box!important;-webkit-box-orient:vertical!important;
+    -webkit-line-clamp:2!important;overflow:hidden!important;
+    line-height:1.65!important;max-height:3.3em!important;
+    min-height:0!important;font-size:13px!important;font-weight:780!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .price,
+  body.home .elementor .woocommerce ul.products li.product:not(.pgg-home__product) .price{
+    min-height:0!important;padding:4px 0!important;margin:0!important;
+    line-height:1.55!important;font-weight:850!important;
+  }
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .wd-add-btn>a,
+  body.home .elementor .woocommerce ul.products li.product:not(.pgg-home__product)>a.button{
+    background:#ffbc47!important;color:#36260f!important;border:1px solid #dba33c!important;
+    border-radius:10px!important;min-height:41px!important;font-weight:850!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    text-align:center!important;white-space:normal!important;
+  }
+}
+@media (max-width:767px){
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .product-element-bottom{padding:7px!important;gap:4px!important}
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .wd-entities-title{font-size:12px!important}
+  body.home .elementor .wd-product.product:not(.pgg-wdb-card) .product-element-top{aspect-ratio:1.23!important}
+  body.home .elementor .woocommerce ul.products{column-gap:7px!important;row-gap:9px!important}
+}
+
+/* 2.7.114: the shared Elementor bridge stylesheet owns button sizing/placement.
+   Homepage override only adds keyboard focus and one consistent min-height. */
+body.home .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity button:focus-visible{
+  outline:2px solid #915d0c!important;outline-offset:2px!important}
+/* v2.7.113 — match general Elementor card quantity layout on front page. */
+body.home .elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-quantity{
+  position:relative!important;top:auto!important;right:auto!important;left:auto!important;bottom:auto!important;
+  display:flex!important;align-self:stretch!important;width:100%!important;max-width:100%!important;
+  margin:2px 0 0!important;min-height:44px!important;
+}
+body.home .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity:not([data-quantity="0"]){
+  justify-content:space-between!important;direction:rtl!important;
+}
+body.home .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-plus{
+  width:100%!important;max-width:none!important;flex:1 1 auto!important;
+}
