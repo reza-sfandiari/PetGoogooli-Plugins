@@ -9,12 +9,12 @@ A public collection of WordPress and WooCommerce extensions developed for [PetGo
 | Order Timeout | 1.2.4 | Unpaid order timeout and status automation | Pending source upload |
 | Delivery Schedule | 1.1.3 | Delivery scheduling and capacity | Pending source upload |
 | Fidar 2+1 | 1.0.0 | Buy-two-get-one promotion | Pending source upload |
-| Login Required | 1.0.0 | Require sign-in for cart and checkout | Pending source upload |
+| [Login Required](plugins/petgoogooli-login-required/) | 1.0.0 | Require sign-in for cart and checkout | PHP source published |
 | Customer & Order Manager | 2.3.0 | Customer identity and order management | Pending source upload |
 | Campaign Center | 2.2.1 | Campaign and purchase limits | Pending source upload |
 | Article Inbox | 1.4.3 | Editorial workflow | Pending source upload |
 | Home Builder | 2.7.144 | Responsive WooCommerce storefront and WoodMart integration | Pending source upload |
-| UTM Analytics | — | Marketing attribution | Source not yet available |
+| UTM Analytics / Dashboard | 2.83.48 | Marketing attribution and gateway reporting | Pending source upload |
 
 Only plugins whose source is actually present under `plugins/` are available in this repository. Do not treat catalog entries as releases.
 
