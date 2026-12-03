@@ -13,6 +13,7 @@ A public collection of WordPress and WooCommerce extensions developed for [PetGo
 | Customer & Order Manager | 2.3.0 | Customer identity and order management | Pending source upload |
 | Campaign Center | 2.2.1 | Campaign and purchase limits | Pending source upload |
 | Article Inbox | 1.4.3 | Editorial workflow | Pending source upload |
+| Home Builder | 2.7.144 | Responsive WooCommerce storefront and WoodMart integration | Pending source upload |
 | UTM Analytics | — | Marketing attribution | Source not yet available |
 
 Only plugins whose source is actually present under `plugins/` are available in this repository. Do not treat catalog entries as releases.
