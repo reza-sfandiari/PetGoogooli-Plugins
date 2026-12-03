@@ -1,0 +1,154 @@
+/* Small, accessible fixed entrance; never cover payment or WC mini cart. */
+.pgg-dynamic-floating-entry{position:fixed;z-index:900;bottom:max(28px,env(safe-area-inset-bottom));left:max(18px,env(safe-area-inset-left));display:inline-flex;align-items:center;gap:9px;padding:13px 19px;min-height:48px;border:2px solid #fff;border-radius:999px;background:#17243b;color:#fff!important;font-family:inherit;font-size:13px;font-weight:800;line-height:1.5;text-decoration:none!important;box-shadow:0 8px 24px #17243b55;transition:transform .15s,background .15s}
+.pgg-dynamic-floating-entry:hover,.pgg-dynamic-floating-entry:focus-visible{background:#bc5a0d;color:#fff!important;transform:translateY(-2px)}
+.pgg-dynamic-floating-entry:focus-visible{outline:3px solid #ffc658;outline-offset:3px}
+@media(max-width:767px){.pgg-dynamic-floating-entry{bottom:max(75px,calc(env(safe-area-inset-bottom) + 74px));left:max(10px,env(safe-area-inset-left));padding:10px 13px;min-height:44px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.pgg-dynamic-floating-entry{transition:none}}
+@media(max-width:767px){
+  body.pgg-search--open .pgg-dynamic-floating-entry{display:none!important}
+}
+
+/* v2.7.72: original floating button, site-native font. Safe-area and RTL retained. */
+.pgg-dynamic-floating-entry{font-family:inherit!important;letter-spacing:normal!important}
+.pgg-dynamic-floating-entry[aria-busy="true"]{pointer-events:none}
+/* Keep the floating start pill usable over the cart page but away from WC sticky actions. */
+@media(max-width:767px){body.woocommerce-cart .pgg-dynamic-floating-entry{bottom:max(88px,calc(env(safe-area-inset-bottom) + 80px))}}
+
+/* v2.7.80: floating restart is a button, not a navigation anchor. */
+button.pgg-dynamic-floating-entry{
+  appearance:none;-webkit-appearance:none;box-sizing:border-box;
+  width:auto;max-width:calc(100vw - 24px);margin:0;cursor:pointer;
+  text-transform:none;letter-spacing:normal;white-space:nowrap;
+  font:inherit;font-size:13px;font-weight:800;line-height:1.5;
+  display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:9px;
+}
+button.pgg-dynamic-floating-entry:disabled{cursor:wait;opacity:.75;transform:none;pointer-events:none}
+@media(max-width:767px){button.pgg-dynamic-floating-entry{font-size:12px}}
+
+/* v2.7.81: keep restart visible above WooCommerce/Elementor cart elements;
+   modal/drawers still override when open. */
+body.woocommerce-cart button.pgg-dynamic-floating-entry,
+body:has(.pgg-cart-modern) button.pgg-dynamic-floating-entry{
+ display:inline-flex!important;visibility:visible!important;opacity:1!important;
+ z-index:1099!important;position:fixed!important;
+}
+
+/* 2.7.82: robust floating restart UI.  Keep this last: Woodmart button CSS
+   and Perfmatters' unused CSS must not turn it into a bare textual button. */
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{
+  -webkit-appearance:none!important;appearance:none!important;
+  display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
+  align-items:center!important;justify-content:center!important;
+  gap:8px!important;min-width:0!important;min-height:48px!important;
+  width:max-content!important;max-width:min(90vw,240px)!important;
+  padding:11px 17px!important;margin:0!important;
+  position:fixed!important;left:clamp(12px,1.5vw,24px)!important;right:auto!important;
+  bottom:24px!important;z-index:1109!important;
+  border:1px solid rgba(255,255,255,.22)!important;border-radius:999px!important;
+  background:linear-gradient(135deg,#203452,#17243b)!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font-family:inherit!important;font-size:13px!important;font-weight:800!important;
+  line-height:1.65!important;letter-spacing:normal!important;text-transform:none!important;
+  text-decoration:none!important;white-space:nowrap!important;
+  box-shadow:0 10px 30px rgba(23,36,59,.25),0 2px 6px rgba(23,36,59,.1)!important;
+  cursor:pointer!important;opacity:1!important;visibility:visible!important;
+  transform:none!important;transition:box-shadow .18s,transform .18s,background .18s!important;
+  direction:rtl!important;isolation:isolate!important;
+}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset] > span{
+  display:inline-block!important;flex:none!important;width:auto!important;height:auto!important;
+  font-family:inherit!important;font-size:inherit!important;line-height:1.5!important;
+  color:inherit!important;background:none!important;margin:0!important;padding:0!important;
+}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset] > span:first-child{font-size:18px!important;line-height:1.1!important}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset] > span:last-child{font-size:18px!important;color:#ffbc47!important}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]:not(:disabled):hover{
+  background:#263b5e!important;transform:translateY(-2px)!important;
+  box-shadow:0 14px 34px rgba(23,36,59,.3)!important;
+}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]:focus-visible{
+  outline:3px solid #ffbc47!important;outline-offset:4px!important;
+}
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]:disabled{
+  opacity:.78!important;cursor:progress!important;transform:none!important;
+}
+/* v2.7.115: single fixed location on ALL pages, including the cart. */
+body.woocommerce-cart button.pgg-dynamic-floating-entry[data-pgg-discovery-reset],
+body:has(.pgg-cart-modern) button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{
+  left:clamp(12px,1.5vw,24px)!important;right:auto!important;
+  bottom:24px!important;z-index:1109!important;
+}
+@media(max-width:767px){
+  button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{
+    min-height:44px!important;padding:9px 12px!important;
+    font-size:12px!important;bottom:calc(86px + env(safe-area-inset-bottom,0px))!important;
+  }
+  body.woocommerce-cart button.pgg-dynamic-floating-entry[data-pgg-discovery-reset],
+  body:has(.pgg-cart-modern) button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{
+    bottom:calc(84px + env(safe-area-inset-bottom,0px))!important;
+    left:12px!important;right:auto!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+ button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{transition:none!important}
+}
+/* Accessible destructive confirmation, never visible until user clicks restart. */
+.pgg-reset-confirm{box-sizing:border-box;width:min(420px,calc(100vw - 30px));max-width:100%;
+ max-height:calc(100dvh - 32px);margin:auto;padding:25px;background:#fff;border:1px solid #e8dfd1;
+ border-radius:22px;box-shadow:0 22px 85px rgba(22,28,44,.25);color:#332c24;
+ direction:rtl;text-align:right;font-family:inherit;line-height:1.75}
+.pgg-reset-confirm::backdrop{background:rgba(18,27,43,.55);backdrop-filter:blur(3px)}
+.pgg-reset-confirm *{box-sizing:border-box;font-family:inherit}
+.pgg-reset-confirm .pgg-reset-confirm__mark{display:grid;place-items:center;width:48px;height:48px;
+ border-radius:15px;background:#fff4dc;font-size:24px;margin-bottom:12px}
+.pgg-reset-confirm h3{margin:0 0 8px;color:#232b3d;font-size:19px;font-weight:850}
+.pgg-reset-confirm p{margin:0 0 16px;color:#6c6258;font-size:13px;line-height:1.85}
+.pgg-reset-confirm__buttons{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.pgg-reset-confirm__buttons button{display:flex;align-items:center;justify-content:center;min-height:46px;
+ margin:0!important;padding:10px 12px!important;border-radius:12px!important;font-size:13px!important;
+ font-weight:800!important;line-height:1.6!important;white-space:normal!important;cursor:pointer!important}
+.pgg-reset-confirm__cancel{border:1px solid #e2dfd9!important;background:#fff!important;color:#423c35!important}
+.pgg-reset-confirm__ok{border:1px solid #203452!important;background:#203452!important;color:#fff!important}
+.pgg-reset-confirm__buttons button:focus-visible{outline:3px solid #ffbc47!important;outline-offset:2px!important}
+
+/* v2.7.115 final safety rule: stay bottom-left on every breakpoint. */
+button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{left:max(12px,env(safe-area-inset-left,0px))!important;right:auto!important}
+@media(max-width:767px){button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{left:max(10px,env(safe-area-inset-left,0px))!important;right:auto!important}}
+
+/* 2.7.119: an idle restart docks to the left edge; activation first expands it. */
+body button.pgg-dynamic-floating-entry[data-pgg-discovery-reset].pgg-restart--docked{
+ left:env(safe-area-inset-left,0px)!important;right:auto!important;
+ width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;
+ padding:10px!important;gap:0!important;border-radius:0 16px 16px 0!important;
+ transform:none!important;
+}
+body button.pgg-dynamic-floating-entry[data-pgg-discovery-reset].pgg-restart--docked > span:not(:first-child){display:none!important}
+body button.pgg-dynamic-floating-entry[data-pgg-discovery-reset].pgg-restart--docked > span:first-child{font-size:18px!important}
+
+/* One floating group, above the theme's back-to-top control. */
+#pgg-restart-controls{--pgg-restart-base:24px;--pgg-restart-inline:24px;position:fixed;z-index:1109;left:max(var(--pgg-restart-inline),env(safe-area-inset-left,0px));bottom:max(calc(var(--pgg-restart-base) + env(safe-area-inset-bottom,0px)),var(--pgg-restart-avoid-bottom,0px));display:flex;align-items:center;gap:4px;direction:ltr;max-width:calc(100vw - 20px)}
+body #pgg-restart-controls>button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{position:relative!important;inset:auto!important;max-width:calc(100vw - 72px)!important}
+#pgg-restart-controls>.pgg-restart-close{appearance:none;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;margin:0;padding:0;border:1px solid #dce6e0;border-radius:50%;background:#fff;color:#253430;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgb(25 54 43 / 13%)}
+#pgg-restart-controls>.pgg-restart-close[hidden]{display:none!important}
+#pgg-restart-controls>.pgg-restart-close:focus-visible{outline:2px solid #175b4c;outline-offset:3px}
+body #pgg-restart-controls > button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]{
+ border-color:#dce6e0!important;background:#fff!important;color:#175b4c!important;
+ -webkit-text-fill-color:currentColor!important;
+ box-shadow:0 4px 14px rgb(25 54 43 / 16%)!important;
+}
+body #pgg-restart-controls > button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]:is(:hover,:focus-visible){
+ background:#eef7f2!important;color:#175b4c!important;transform:none!important;
+}
+body #pgg-restart-controls > button.pgg-dynamic-floating-entry[data-pgg-discovery-reset]:focus-visible{
+ outline:2px solid #175b4c!important;outline-offset:3px!important;
+}
+body #pgg-restart-controls > button.pgg-dynamic-floating-entry.pgg-restart--docked[data-pgg-discovery-reset]{
+ width:50px!important;min-width:50px!important;height:50px!important;min-height:50px!important;
+ border-radius:50%!important;
+}
+.pgg-restart-glyph{display:block;width:22px;height:22px}
+body:has(.cart-widget-side.wd-opened) #pgg-restart-controls{visibility:hidden}
+@media(max-width:767px){
+ #pgg-restart-controls{--pgg-restart-base:76px;--pgg-restart-inline:12px}
+ body:not(.pgg-shell--mobile-nav):not(.sticky-toolbar-on) #pgg-restart-controls{--pgg-restart-base:18px}
+}

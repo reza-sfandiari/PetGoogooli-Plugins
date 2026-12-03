@@ -1,0 +1,2 @@
+/* 2.4.9 — Disable the unrelated Smart Search popup, keep normal search forms. */
+.pgg-search-panel{display:none!important;visibility:hidden!important;pointer-events:none!important}

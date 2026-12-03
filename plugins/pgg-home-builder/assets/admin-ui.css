@@ -1,0 +1,136 @@
+/* Home Builder settings. Mint marks selections and peach highlights shortcuts. */
+.pgg-admin-ui {
+  --pgg-accent: #ffbc47;
+  --pgg-ink: #20363b;
+  --pgg-muted: #49645f;
+  --pgg-stroke: #d6e7e2;
+  --pgg-surface: #f2faf7;
+  --pgg-selected: #daf5ee;
+  --pgg-control: #668079;
+  --pgg-action: #087569;
+  --pgg-action-hover: #085b53;
+  --pgg-focus: #087569;
+  --pgg-peach: #ffede3;
+  --pgg-peach-line: #e8c9ba;
+  --pgg-peach-ink: #81473b;
+  max-width:1440px!important;text-align:right;margin-left:20px!important;direction:rtl;color:var(--pgg-ink);font-family:inherit;
+}
+.pgg-admin-ui,.pgg-admin-ui *{box-sizing:border-box}
+.pgg-admin-ui button,.pgg-admin-ui input,.pgg-admin-ui select,.pgg-admin-ui textarea{font-family:inherit}
+.pgg-admin-ui .notice{margin:16px 0}
+.pgg-admin-hero{background:linear-gradient(115deg,var(--pgg-peach),#fff 49%,var(--pgg-selected));border:1px solid var(--pgg-stroke);display:flex;align-items:center;justify-content:space-between;padding:25px 30px;border-radius:22px;margin:16px 0;gap:25px;box-shadow:0 6px 24px rgba(30,65,55,.06)}
+.pgg-admin-eyebrow{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--pgg-peach-ink);font-size:12px;font-weight:750;padding:7px 10px;background:var(--pgg-peach);border-radius:8px}
+.pgg-admin-eyebrow .dashicons{color:var(--pgg-peach-ink)}
+.pgg-admin-eyebrow b{font-size:11px;color:var(--pgg-muted)}
+.pgg-admin-ui .pgg-admin-hero h1{font-size:clamp(22px,2.5vw,29px);font-weight:850;color:var(--pgg-ink);line-height:1.6;padding:0;margin:13px 0 6px}
+.pgg-admin-hero p{max-width:770px;font-size:13px;color:var(--pgg-muted);line-height:1.9;margin:0 0 16px}
+.pgg-admin-hero__actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.pgg-admin-link{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 13px;border-radius:10px;border:1px solid var(--pgg-stroke);background:#fff;color:var(--pgg-action)!important;font-size:12px;font-weight:700;text-decoration:none}
+.pgg-admin-link:hover{background:var(--pgg-surface);border-color:var(--pgg-control)}
+.pgg-admin-hero__hint{font-size:12px;color:var(--pgg-muted)}
+.pgg-admin-hero__mark{width:104px;height:104px;flex:0 0 104px;border-radius:23px;border-top:3px solid var(--pgg-accent);background:linear-gradient(155deg,var(--pgg-action),var(--pgg-action-hover));display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;box-shadow:0 6px 16px rgba(8,117,105,.20)}
+.pgg-admin-hero__mark span{font-size:42px;line-height:1.4}.pgg-admin-hero__mark small{font-size:11px;font-weight:700;letter-spacing:.05em}
+.pgg-admin-status{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:0 0 15px}
+.pgg-admin-status__item{background:#fff;border:1px solid var(--pgg-stroke);border-radius:15px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:9px;min-width:0}
+.pgg-admin-status__item>span{font-size:12px;font-weight:650;color:#667085}
+.pgg-admin-status__item strong{font-size:11px;font-weight:780;white-space:nowrap;border-radius:30px;padding:5px 9px;background:#f3f4f6;color:#525c69}
+.pgg-admin-status__item strong.is-on{background:#e9f8ef;color:#227749}
+.pgg-admin-status__item strong.is-alert{background:#fff1e6;color:#a34c00}
+.pgg-admin-toolbar{background:#fff;border:1px solid var(--pgg-stroke);border-radius:14px;padding:7px 12px;display:flex;align-items:center;gap:10px;margin-bottom:16px;min-height:58px;box-shadow:0 2px 10px rgba(31,43,61,.03)}
+.pgg-admin-toolbar .dashicons{color:var(--pgg-action);font-size:20px}
+.pgg-admin-toolbar input[type="search"]{width:100%;max-width:none;flex:1;min-width:110px;border:0!important;box-shadow:none!important;background:none!important;font-size:13px;color:#303746;padding:8px 4px;min-height:38px}
+.pgg-admin-toolbar #pgg-admin-search-result{color:#696f7c;font-size:12px;white-space:nowrap}
+.pgg-admin-toolbar .button{border-radius:9px;font-size:12px;min-height:34px}
+.pgg-admin-layout{display:grid;grid-template-columns:244px minmax(0,1fr);gap:17px;align-items:start}
+.pgg-admin-sidebar{background:#fff;border:1px solid var(--pgg-stroke);border-radius:18px;padding:13px;position:sticky;top:44px;min-width:0;box-shadow:0 4px 20px rgba(31,43,61,.035)}
+.pgg-admin-sidebar__head{color:var(--pgg-muted);font-size:12px;font-weight:800;padding:10px 10px 15px}
+.pgg-admin-nav{display:flex;flex-direction:column;gap:5px}
+.pgg-admin-nav button{display:flex;align-items:center;gap:11px;width:100%;text-align:right;min-height:45px;border:0;background:transparent;color:#535c6d;padding:10px 13px;border-radius:11px;cursor:pointer;font-size:12px;font-weight:700;transition:background .16s,color .16s}
+.pgg-admin-nav button .dashicons{font-size:19px;display:inline-flex;align-items:center;justify-content:center}
+.pgg-admin-nav button:hover{background:var(--pgg-surface);color:var(--pgg-action-hover)}
+.pgg-admin-nav button.is-active{background:var(--pgg-selected);color:var(--pgg-action-hover);border-inline-start:3px solid var(--pgg-accent);padding-inline-start:10px}
+.pgg-admin-sidebar__tip{border-top:1px dashed #e1e4e8;margin-top:20px;padding:15px 10px 6px}
+.pgg-admin-sidebar__tip strong{font-size:12px;color:var(--pgg-ink)}.pgg-admin-sidebar__tip p{font-size:12px;color:var(--pgg-muted);line-height:1.8;margin:6px 0}
+.pgg-admin-content{min-width:0;padding-bottom:10px}
+.pgg-admin-ui .pgg-admin-box{background:#fff;border:1px solid var(--pgg-stroke);border-radius:17px;padding:23px 24px;margin:0 0 15px;direction:rtl;min-width:0;box-shadow:0 5px 18px rgba(31,43,61,.035)}
+.pgg-admin-ui .pgg-admin-box>h2{color:var(--pgg-ink);font-size:17px!important;font-weight:800;line-height:1.65;margin:0 0 18px;border-bottom:1px solid var(--pgg-stroke);padding-bottom:13px}
+.pgg-admin-ui .pgg-admin-box h3{font-size:14px;color:#3b4859}
+.pgg-admin-ui .pgg-admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+.pgg-admin-ui .pgg-admin-field{display:block;min-width:0;margin:0 0 13px}
+.pgg-admin-ui .pgg-admin-field>span,.pgg-admin-ui .pgg-media-field label>span{color:#424a59;display:block;font-size:12px;font-weight:750;margin:0 0 7px}
+.pgg-admin-ui .pgg-admin-field input:not([type="checkbox"]),.pgg-admin-ui .pgg-admin-field select,.pgg-admin-ui .pgg-admin-field textarea,.pgg-admin-ui .pgg-media-field input,.pgg-admin-ui .pgg-admin-box>input{width:100%;max-width:100%;min-width:0;box-sizing:border-box;border:1px solid var(--pgg-control);border-radius:10px;padding:9px 12px;background-color:#fff;min-height:44px;color:var(--pgg-ink);direction:rtl;box-shadow:none;font-size:13px}
+.pgg-admin-ui .pgg-admin-field select{padding-inline-end:28px}
+.pgg-admin-ui :is(a,input,select,textarea,button,summary):focus-visible{outline:2px solid var(--pgg-focus);outline-offset:2px}
+.pgg-admin-ui .pgg-admin-field textarea{resize:vertical;min-height:75px}
+.pgg-admin-ui .pgg-admin-small{max-width:140px!important}
+.pgg-admin-ui .pgg-admin-help{background:var(--pgg-surface);border-inline-start:3px solid var(--pgg-action);padding:10px 12px;border-radius:8px;color:var(--pgg-muted);font-size:12px;line-height:1.9;margin:12px 0 17px}
+.pgg-admin-ui .pgg-admin-row{margin:12px 0;border-radius:12px;border:1px solid var(--pgg-stroke);background:var(--pgg-surface);padding:17px}
+.pgg-admin-ui details.pgg-admin-row>summary{cursor:pointer;list-style:revert;font-weight:750;color:#3b4657;padding:3px 0;line-height:1.8}
+.pgg-admin-ui details.pgg-admin-row[open]>summary{margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--pgg-stroke)}
+.pgg-admin-ui fieldset.pgg-admin-row{min-width:0}.pgg-admin-ui fieldset.pgg-admin-row legend{font-size:13px;padding:0 8px;color:#354252}
+.pgg-admin-ui .pgg-admin-box label:has(input[type="checkbox"]){padding:8px 0;line-height:1.8;max-width:100%;font-size:12px;font-weight:650;color:#424a59}
+.pgg-admin-ui .pgg-admin-box input[type="checkbox"]{margin-left:8px;width:17px;height:17px;accent-color:var(--pgg-action)}
+.pgg-admin-ui .pgg-media-field{display:flex;flex-wrap:wrap;align-items:end;gap:9px;margin-bottom:17px}
+.pgg-admin-ui .pgg-media-field label{flex:1 1 220px;min-width:0}
+.pgg-admin-ui .pgg-media-field .pgg-media-button{margin:0!important;min-height:44px;border-radius:10px;border-color:var(--pgg-control);background:#fff;color:var(--pgg-action);font-size:12px;font-weight:750}
+.pgg-admin-ui .pgg-media-field .pgg-media-button:hover{background:var(--pgg-selected)}
+.pgg-admin-ui .pgg-media-preview{height:52px;width:72px;flex:0 0 72px;object-fit:contain;background:#f8f9fb;border-radius:8px;border:1px solid #e8e8e8;display:block}
+.pgg-admin-ui .pgg-media-preview[hidden]{display:none}
+.pgg-admin-ui .pgg-admin-overview{background:#fff;border:1px solid var(--pgg-stroke);border-radius:19px;padding:24px;min-width:0}
+.pgg-admin-overview__heading{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+.pgg-admin-overview__heading>.dashicons{display:grid;place-items:center;font-size:22px;width:38px;height:38px;flex:none;border-radius:11px;color:var(--pgg-peach-ink);background:var(--pgg-peach)}
+.pgg-admin-overview__heading h2{font-size:20px;color:#263247;margin:0 0 2px}
+.pgg-admin-overview__heading p{font-size:12px;color:var(--pgg-muted);margin:0}
+.pgg-admin-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.pgg-admin-shortcuts button{display:grid;grid-template-columns:36px 1fr;gap:1px 10px;align-items:center;text-align:right;background:#fff;border:1px solid var(--pgg-stroke);border-radius:13px;padding:17px;cursor:pointer;color:var(--pgg-ink)}
+.pgg-admin-shortcuts button:hover{border-color:var(--pgg-control);background:var(--pgg-surface)}
+.pgg-admin-shortcuts .dashicons{grid-row:span 2;display:grid;place-items:center;font-size:21px;width:36px;height:36px;border-radius:10px;color:var(--pgg-action-hover);background:var(--pgg-selected)}
+.pgg-admin-shortcuts button:nth-child(even) .dashicons{color:var(--pgg-peach-ink);background:var(--pgg-peach)}
+.pgg-admin-shortcuts strong{font-size:13px}.pgg-admin-shortcuts small{font-size:12px;color:var(--pgg-muted);margin-top:4px}
+.pgg-admin-overview__codes{margin-top:24px;border-top:1px solid #eaebee;padding-top:18px}
+.pgg-admin-overview__codes h3{font-size:15px;margin:0 0 6px}
+.pgg-admin-overview__codes>p{font-size:12px;color:var(--pgg-muted)}
+.pgg-admin-code-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pgg-admin-code-grid button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:12px 14px;border-radius:11px;background:var(--pgg-surface);border:1px solid var(--pgg-stroke);cursor:pointer;color:var(--pgg-ink)}
+.pgg-admin-code-grid button:hover{border-color:var(--pgg-control);background:var(--pgg-selected)}
+.pgg-admin-code-grid button span:first-child{font-size:12px;font-weight:700}.pgg-admin-code-grid code{direction:ltr;unicode-bidi:embed;font-size:11px;color:var(--pgg-action);background:#fff;border-radius:5px;padding:3px 5px}
+.pgg-admin-overview__warning{display:flex;align-items:center;gap:8px;background:#faf6ef;border:1px solid #e1d3bf;color:#6e4b21;border-radius:11px;padding:13px;margin:22px 0 0;font-size:12px;line-height:1.8}
+.pgg-admin-section-index{display:flex;flex-wrap:wrap;align-items:center;gap:7px;background:#fff;border-radius:12px;border:1px solid var(--pgg-stroke);padding:11px 13px;margin:0 0 13px}
+.pgg-admin-section-index>span{font-size:12px;color:var(--pgg-muted);font-weight:700}
+.pgg-admin-section-index button{background:var(--pgg-surface);border:1px solid var(--pgg-stroke);border-radius:999px;color:var(--pgg-action-hover);padding:6px 11px;cursor:pointer;font-size:11px;line-height:1.8}
+.pgg-admin-section-index button:hover{background:var(--pgg-selected);border-color:var(--pgg-control)}
+.pgg-admin-ui.pgg-admin-ready .pgg-admin-box:not(.pgg-admin-visible),.pgg-admin-ui.pgg-admin-ready .pgg-admin-overview:not(.pgg-admin-visible){display:none!important}
+.pgg-admin-ui.pgg-admin-ready .pgg-admin-section-index[hidden],.pgg-admin-ui.pgg-admin-ready .pgg-admin-toolbar button[hidden]{display:none!important}
+.pgg-admin-savebar{background:#fff;border:1px solid var(--pgg-stroke);border-radius:15px;position:sticky;bottom:14px;z-index:35;margin-top:14px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;box-shadow:0 4px 18px rgba(22,31,45,.10)}
+.pgg-admin-savebar__state{display:inline-flex;align-items:center;gap:7px;color:var(--pgg-muted);font-size:12px;font-weight:750}
+.pgg-admin-savebar__state.is-dirty{color:#80580e}.pgg-admin-savebar__state.is-saving{color:#22654a}
+.pgg-admin-ui .pgg-admin-savebar p.submit{margin:0;padding:0}
+.pgg-admin-ui .pgg-admin-savebar .button-primary{background:var(--pgg-action);border:1px solid var(--pgg-action);color:#fff;box-shadow:none;border-radius:10px;min-height:44px;padding:0 22px;font-weight:800;font-size:13px}
+.pgg-admin-ui .pgg-admin-savebar .button-primary:hover{background:var(--pgg-action-hover)}
+.pgg-admin-risk{background:#faf6ef;border:1px solid #e1d3bf;border-radius:11px;padding:11px 13px;color:#6e4b21;font-size:12px;line-height:1.8;margin:10px 0}
+.pgg-admin-ui code{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:1150px){.pgg-admin-status{grid-template-columns:repeat(2,minmax(0,1fr))}.pgg-admin-layout{grid-template-columns:208px minmax(0,1fr)}.pgg-admin-hero__mark{width:94px;height:94px;flex-basis:94px}.pgg-admin-hero__mark span{font-size:39px}}
+@media(max-width:960px){.pgg-admin-layout{display:block}.pgg-admin-sidebar{position:sticky;top:32px;z-index:36;margin-bottom:12px;padding:8px 10px;border-radius:12px}.pgg-admin-sidebar__head,.pgg-admin-sidebar__tip{display:none}.pgg-admin-nav{display:flex;flex-direction:row;overflow-x:auto;gap:4px;scrollbar-width:thin;padding-bottom:3px}.pgg-admin-nav button{white-space:nowrap;min-width:max-content;min-height:40px;padding:9px 11px}.pgg-admin-ui .pgg-admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.pgg-admin-ui{margin-left:10px!important}.pgg-admin-hero{padding:17px 15px}.pgg-admin-hero__mark,.pgg-admin-hero__hint{display:none}.pgg-admin-status{grid-template-columns:1fr 1fr;gap:7px}.pgg-admin-status__item{padding:10px;display:block}.pgg-admin-status__item>span{display:block;margin-bottom:7px}.pgg-admin-status__item strong{display:inline-block}.pgg-admin-toolbar{flex-wrap:wrap}.pgg-admin-toolbar #pgg-admin-search-result{width:100%}.pgg-admin-ui .pgg-admin-box,.pgg-admin-ui .pgg-admin-overview{padding:17px 13px}.pgg-admin-ui .pgg-admin-grid,.pgg-admin-shortcuts,.pgg-admin-code-grid{grid-template-columns:1fr}.pgg-admin-savebar{bottom:7px}.pgg-admin-ui .pgg-admin-savebar .button-primary{padding:0 11px}}
+@media(prefers-reduced-motion:reduce){.pgg-admin-ui *{scroll-behavior:auto!important;transition:none!important}}
+
+/* v2.7.115: focused admin navigation without replacing or resetting options. */
+.pgg-admin-ui .pgg-admin-link--focus{background:var(--pgg-selected);border-color:var(--pgg-control);color:var(--pgg-action-hover)!important;font-weight:800}
+.pgg-admin-ui .pgg-admin-link--focus:hover{background:#c5ebdf}
+.pgg-admin-fast-steps{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 18px}
+.pgg-admin-fast-steps a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:11px;background:var(--pgg-peach);border:1px solid var(--pgg-peach-line);color:var(--pgg-peach-ink);text-decoration:none;font-weight:750;font-size:12px}
+.pgg-admin-fast-steps a:hover{background:#ffe0d1;border-color:#ba8774}
+.pgg-admin-ui .pgg-admin-sidebar{scroll-margin-top:45px}
+@media(max-width:960px){
+  .pgg-admin-toolbar{scroll-margin-block-start:44px}
+  .pgg-admin-ui .pgg-admin-box{scroll-margin-block-start:102px}
+  .pgg-admin-nav{padding:4px;scroll-padding-inline:4px}
+  .pgg-admin-nav button.is-active{padding-inline-start:8px}
+}
+@media(min-width:601px) and (max-width:782px){
+  .pgg-admin-sidebar{top:46px}
+  .pgg-admin-toolbar{scroll-margin-block-start:56px}
+  .pgg-admin-ui .pgg-admin-box{scroll-margin-block-start:116px}
+}
+@media(max-width:600px){.pgg-admin-sidebar{top:0}}
+@media(max-width:680px){.pgg-admin-ui .pgg-admin-hero__actions{gap:7px}.pgg-admin-ui .pgg-admin-link{padding:8px 10px}.pgg-admin-fast-steps a{width:100%;justify-content:center}}

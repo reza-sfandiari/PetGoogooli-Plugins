@@ -1,0 +1,167 @@
+/* Petgoogooli Home Builder 2.7.4 — product content design
+ * Inspired by supplied CLEAN PRODUCT STYLE v7.1, adapted to actual [pgg_product]
+ * markup. Preserves per-product WooCommerce HTML. Scoped exclusively to .pgg-pdp.
+ */
+.pgg-pdp{
+ --pgg-content-cream:#fffaf3;--pgg-content-wash:#fff4e4;
+ --pgg-content-border:#f0e3d4;--pgg-content-brown:#865020;
+ --pgg-content-ink:#292b36;--pgg-content-muted:#665c54;
+ direction:rtl;
+}
+.pgg-pdp .pgg-pdp__intro,
+.pgg-pdp .pgg-pdp__purchase{
+ border-color:var(--pgg-content-border);
+ background:linear-gradient(155deg,#fff 52%,#fffaf3);
+ box-shadow:0 10px 30px rgba(89,58,27,.05);
+}
+.pgg-pdp .pgg-pdp__title{color:var(--pgg-content-ink)!important;line-height:1.75!important}
+.pgg-pdp .pgg-pdp__gallery-main{background:#fff!important;border-color:var(--pgg-content-border)}
+.pgg-pdp .pgg-pdp__main-image{object-fit:contain}
+.pgg-pdp .pgg-pdp__lead{
+ color:var(--pgg-content-muted);font-size:13.5px;line-height:2.05;
+ overflow-wrap:anywhere;
+}
+.pgg-pdp .pgg-pdp__lead :is(p,div){max-width:100%}
+.pgg-pdp .pgg-pdp__lead > p:not([class]){margin:0 0 10px;line-height:2.05}
+.pgg-pdp .pgg-pdp__lead strong{color:#59402a;font-weight:800}
+/* Product-provided HTML wins: do not add a second decorative card around it. */
+.pgg-pdp .pgg-pdp__lead:has(> :is(.pggp-short,.pggc-short,.pggp,.pggc-short-description)){
+ margin-top:12px;
+}
+.pgg-pdp .pgg-pdp__lead > :is(.pggp-short,.pggc-short){margin-block:0!important}
+/* Tab navigation and shell: actual Woodmart markup is inside .pgg-pdp__details. */
+.pgg-pdp .pgg-pdp__details .woocommerce-tabs{
+ border-color:var(--pgg-content-border)!important;
+ background:#fff!important;
+ border-radius:20px!important;
+ box-shadow:0 6px 24px rgba(89,58,27,.04);
+}
+.pgg-pdp .pgg-pdp__details .wc-tabs{
+ display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #f0e3d4;
+}
+.pgg-pdp .pgg-pdp__details .wc-tabs a{
+ border-radius:11px!important;color:#715f4e!important;
+ font-size:13px;font-weight:750;padding:10px 14px;
+}
+.pgg-pdp .pgg-pdp__details .wc-tabs :is(.active,.wd-active)>a{
+ background:#fff1dc!important;color:#774417!important;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel{
+ min-width:0;width:100%;background:#fff;
+ color:#514b47;overflow-wrap:anywhere;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel > .wc-tab-inner{
+ max-width:100%;min-width:0;
+}
+/* Plain editor HTML — many descriptions use native h2/h3/p rather than classes. */
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h2,
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h3{
+ color:#71471f!important;font-weight:850!important;
+ line-height:1.75!important;overflow-wrap:anywhere;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h2{
+ font-size:clamp(17px,1.8vw,21px)!important;
+ margin:22px 0 11px!important;padding:9px 14px!important;
+ border-inline-start:3px solid #e6a84e;
+ border-radius:11px;background:#fff7ed;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h2:first-child{
+ margin-top:0!important;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h3{
+ font-size:16px!important;margin:19px 0 8px!important;
+ border-bottom:1px solid #f0e6d9;padding-bottom:6px;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > p{
+ font-size:14px!important;line-height:2.1!important;
+ color:#5c5046!important;margin:0 0 13px!important;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > :is(ul,ol):not([class]){
+ padding:13px 32px 13px 14px;margin:10px 0 16px!important;
+ border:1px solid #f0e5d7;border-radius:12px;background:#fffcf8;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > :is(ul,ol):not([class]) li{
+ margin:3px 0;line-height:2;padding:2px;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > table{
+ width:100%;max-width:100%;border-collapse:separate;border-spacing:0;
+ border:1px solid #efe4d6;border-radius:12px;overflow:hidden;
+}
+.pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > table :is(th,td){
+ padding:10px 12px;border-bottom:1px solid #f1e7db;text-align:right;overflow-wrap:anywhere;
+}
+/* Rich pggp HTML authored per item: style its native classes; do not recompose it. */
+.pgg-pdp :is(.pggp,.pggp-long){max-width:100%;min-width:0;direction:rtl}
+.pgg-pdp .pggp-short{
+ padding:17px 16px;border:1px solid #efdcc4;border-radius:18px;
+ background:linear-gradient(145deg,#fffaf4,#fff3e6);
+ box-shadow:0 5px 20px rgba(111,69,24,.045);
+}
+.pgg-pdp .pggp-head{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.pgg-pdp :is(.pggp-brand,.pggp-kind){
+ display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;
+ background:#fff;border:1px solid #ecd9c2;color:#88521f;font-size:12px;font-weight:750;
+}
+.pgg-pdp .pggp-kind{background:#ffedd6}
+.pgg-pdp .pggp-title{font-size:17px!important;line-height:1.75;color:#352a24;font-weight:850}
+.pgg-pdp .pggp-intro{font-size:13.5px;line-height:2.05;color:#5e534a}
+.pgg-pdp .pggp-features{display:grid!important;grid-template-columns:1fr!important;gap:7px;list-style:none;padding:0!important}
+.pgg-pdp .pggp-features > li{
+ display:flex;align-items:baseline;justify-content:space-between;gap:9px;
+ margin:0!important;padding:10px 12px!important;border:1px solid #f0e1cf!important;
+ border-radius:12px;background:#fff!important;list-style:none!important;
+}
+.pgg-pdp .pggp-features > li:before{content:none!important}
+.pgg-pdp .pggp-k{color:#7b6b5d;font-size:12px}
+.pgg-pdp .pggp-features strong{font-size:12.5px;text-align:start;overflow-wrap:anywhere}
+.pgg-pdp .pggp-hint{padding-top:10px;border-top:1px dashed #ebd9c3;font-size:12px;color:#846d57}
+.pgg-pdp .pggp-long{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.pgg-pdp .pggp-panel{
+ min-width:0;padding:18px;border:1px solid #efe1d0;border-radius:16px;
+ background:#fff;box-shadow:0 3px 14px rgba(89,58,27,.028);
+}
+.pgg-pdp .pggp-panel:first-child{background:linear-gradient(145deg,#fff9f1,#fffdf9);border-color:#ecd7bc}
+.pgg-pdp .pggp-eyebrow{font-size:11px;font-weight:800;color:#965c24}
+.pgg-pdp .pggp-long :is(h2,h3){line-height:1.75;color:#3c3027}
+.pgg-pdp .pggp-long h2{font-size:19px!important;font-weight:850}
+.pgg-pdp .pggp-long h3{font-size:16px!important;font-weight:800}
+.pgg-pdp .pggp-long p{font-size:13.5px!important;line-height:2.05!important;color:#5c5046}
+.pgg-pdp .pggp-table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;border:1px solid #efe4d6;border-radius:12px;overflow:hidden}
+.pgg-pdp .pggp-table :is(td,th){padding:10px 11px!important;text-align:right;border-bottom:1px solid #f1e7db;overflow-wrap:anywhere}
+.pgg-pdp .pggp-table th{width:39%;background:#fff8ee;color:#705037}
+.pgg-pdp .pggp-close{padding:14px;background:#fff7ec;border:1px solid #ecd9c2;border-radius:12px;color:#775539}
+/* Existing pggc and wn structures remain intact. Scope typography only. */
+.pgg-pdp :is(.pggc-short,.pggc-heading,.pggc-subheading,.pggc-text,.pggc-list,.pggc-closing,.wn-lead,.wn-detail,.wn-foot){max-width:100%;overflow-wrap:anywhere;direction:rtl}
+.pgg-pdp .pggc-short{padding:16px 19px;border:1px solid #ead9c5;border-inline-start:4px solid #b57839;border-radius:16px;background:linear-gradient(135deg,#fffaf4,#fff2e2)}
+.pgg-pdp .pggc-heading{font-size:20px!important;padding:12px 15px;background:#fff7ec;border:1px solid #efdfca;border-inline-start:4px solid #b57839;border-radius:12px;color:#71471f}
+.pgg-pdp .pggc-subheading{font-size:16px!important;color:#71471f}
+.pgg-pdp .pggc-text{font-size:14px!important;line-height:2.1!important}
+.pgg-pdp .pggc-list{display:block!important;margin:12px 0 20px!important;padding:14px 35px 14px 16px!important;background:#fffcf8;border:1px solid #eee2d4;border-radius:12px;list-style:disc outside!important}
+.pgg-pdp .pggc-list > li{display:list-item!important;margin:0 0 7px!important;padding:0!important;border:0!important;background:transparent!important;list-style:inherit!important}
+.pgg-pdp .pggc-list > li:before{content:none!important}
+.pgg-pdp .pggc-closing{padding:14px 17px;background:#fff8ef;border:1px dashed #d9bc96;border-radius:12px}
+/* Do not override product-specific CSS on wn-* or other custom HTML elements. */
+.pgg-pdp .pgg-pdp__details .shop_attributes{
+ width:100%;max-width:100%;border-collapse:separate;border-spacing:0 7px;
+}
+.pgg-pdp .pgg-pdp__details .shop_attributes tr{background:#fff}
+.pgg-pdp .pgg-pdp__details .shop_attributes :is(td,th){
+ padding:10px 12px!important;border-block:1px solid #f0e1cf!important;
+ font-size:12.5px;line-height:1.85;overflow-wrap:anywhere;
+}
+.pgg-pdp .pgg-pdp__details .shop_attributes th{background:#fff8ee!important;color:#865020!important;font-weight:750}
+.pgg-pdp .pgg-pdp__details .shop_attributes td{background:#fff!important}
+.pgg-pdp .pgg-pdp__details .shop_attributes td p{margin:0}
+@media(max-width:767px){
+ .pgg-pdp .pgg-pdp__details .woocommerce-tabs{padding:12px!important}
+ .pgg-pdp .pgg-pdp__details .wc-tabs a{padding:9px 11px;font-size:12px}
+ .pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > h2{font-size:18px!important;padding:9px 11px!important}
+ .pgg-pdp .pgg-pdp__details .woocommerce-Tabs-panel--description > .wc-tab-inner > p{font-size:13.5px!important}
+ .pgg-pdp .pggp-panel{padding:14px 13px}
+ .pgg-pdp .pggp-short{padding:14px 13px}
+ .pgg-pdp .pggc-heading{font-size:18px!important}
+ .pgg-pdp .pgg-pdp__details .shop_attributes :is(td,th){padding:9px 8px!important;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .pgg-pdp .pgg-pdp__details *{transition:none!important;animation:none!important}
+}

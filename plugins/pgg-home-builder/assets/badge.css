@@ -1,0 +1,179 @@
+/* Petgoogooli BNPL v2.7.107. One shared one-line badge for loop cards and product pages.
+ * The number shown is an illustrative price/4, not a guaranteed gateway quote.
+ * No additional JavaScript, AJAX, or database requests are used. */
+.pgg-badge,.pgg-badge *{box-sizing:border-box}
+.pgg-badge.pgg-bnpl-badge{
+  container-type:inline-size;container-name:pgg-bnpl;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  flex-wrap:nowrap!important;gap:7px!important;direction:rtl;
+  width:100%;max-width:100%;min-width:0;min-height:39px;
+  padding:7px 9px!important;margin:7px 0!important;
+  border:1px solid #f0dcbd!important;border-radius:12px!important;
+  background:linear-gradient(120deg,#fff9ee,#fffdf9)!important;
+  box-shadow:0 2px 7px rgba(89,63,25,.045)!important;
+  color:#44331b!important;overflow:hidden!important;font-family:inherit;
+}
+.pgg-badge .pgg-badge__top{display:flex!important;align-items:center!important;flex:0 1 auto;min-width:0;gap:6px;white-space:nowrap}
+.pgg-badge .pgg-badge__icon{
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;
+  flex:0 0 27px;width:27px;height:27px;min-width:27px;min-height:27px;
+  border:1px solid #eddbc2;border-radius:8px;background:#fff;overflow:hidden;
+}
+.pgg-badge .pgg-badge__icon-slide{
+  position:absolute;inset:2px;display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transform:translateY(4px);
+  transition:opacity .24s ease,transform .24s ease,visibility .24s ease;
+}
+.pgg-badge .pgg-badge__icon-slide.is-active{opacity:1;visibility:visible;transform:none}
+.pgg-badge .pgg-badge__icon-slide img{display:block;width:100%;height:100%;object-fit:contain;border-radius:5px}
+.pgg-badge .pgg-badge__provider-initial{font-size:16px;color:#825f28}
+.pgg-badge .pgg-badge__text{display:block!important;min-width:0;flex:0 1 auto;text-align:right}
+.pgg-badge .pgg-badge__title{
+  display:block!important;min-width:0;margin:0!important;padding:0!important;
+  color:#4b3218!important;font-size:12px!important;font-weight:850!important;
+  line-height:1.4!important;white-space:nowrap!important;overflow:hidden;text-overflow:clip;
+}
+.pgg-badge .pgg-badge__installment-summary{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  flex:0 0 auto;flex-wrap:nowrap!important;min-width:0!important;
+  gap:6px!important;margin:0!important;padding:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  white-space:nowrap!important;direction:rtl!important;line-height:1.35!important;
+}
+.pgg-badge .pgg-badge__installment-count{
+  display:inline-flex!important;align-items:center!important;flex:0 0 auto;
+  gap:3px!important;margin:0!important;padding:0!important;
+  font-size:11px!important;font-weight:750!important;color:#7d5a2a!important;
+  white-space:nowrap!important;
+}
+.pgg-badge .pgg-badge__installment-count strong{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:20px;height:21px;padding:0 3px;border-radius:6px;
+  background:#ffe5b7!important;color:#603d13!important;font-size:11px!important;font-weight:850!important;
+}
+.pgg-badge .pgg-badge__installment-amount{display:inline-flex!important;align-items:center!important;flex:0 0 auto;min-width:0;white-space:nowrap!important}
+.pgg-badge .pgg-badge__installment-amount::before{content:"×";display:inline-block;margin-inline-end:4px;font-size:11px;font-weight:700;color:#b59564;line-height:1}
+.pgg-badge .pgg-badge__installment-amount strong{
+  display:inline!important;margin:0!important;padding:0!important;
+  color:#2b281e!important;font-size:13px!important;font-weight:900!important;
+  line-height:1.4!important;white-space:nowrap!important;overflow-wrap:normal!important;
+  font-variant-numeric:tabular-nums;
+}
+/* Keep all cards visually aligned; compact cards use a slimmer variant of the same badge. */
+.pgg-badge.pgg-badge--compact{min-height:32px;padding:5px 6px!important;margin:5px 0!important;border-radius:9px!important;gap:4px!important}
+.pgg-badge--compact .pgg-badge__top{gap:4px!important}
+.pgg-badge--compact .pgg-badge__icon{flex-basis:22px;width:22px;height:22px;min-width:22px;min-height:22px;border-radius:6px}
+.pgg-badge--compact .pgg-badge__title{font-size:10px!important}
+.pgg-badge--compact .pgg-badge__installment-summary{gap:4px!important}
+.pgg-badge--compact .pgg-badge__installment-count{font-size:10px!important;gap:2px!important}
+.pgg-badge--compact .pgg-badge__installment-count strong{min-width:16px;height:17px;font-size:10px!important;border-radius:4px}
+.pgg-badge--compact .pgg-badge__installment-amount strong{font-size:11px!important}
+.pgg-home__product-details>.pgg-badge{margin-top:5px!important}
+.pgg-pdp__purchase>.pgg-badge{margin:9px 0 12px!important}
+.wd-product .pgg-badge--compact{position:relative;z-index:1;margin:5px 0!important}
+/* When cards get narrow, retain the amount and installment count instead of wrapping.
+ * This is container-based, so it works for both desktop grids and mobile cards. */
+@container pgg-bnpl (max-width:265px){
+  .pgg-badge .pgg-badge__text{display:none!important}
+  .pgg-badge .pgg-badge__installment-summary{flex:1 0 auto;justify-content:space-between!important}
+}
+@container pgg-bnpl (max-width:155px){
+  .pgg-badge .pgg-badge__icon{display:none!important}
+  .pgg-badge .pgg-badge__installment-count{font-size:9px!important}
+  .pgg-badge .pgg-badge__installment-amount::before{content:"×";display:inline-block;margin-inline-end:4px;font-size:11px;font-weight:700;color:#b59564;line-height:1}
+.pgg-badge .pgg-badge__installment-amount strong{font-size:10px!important}
+}
+@media(max-width:600px){
+  .pgg-badge.pgg-bnpl-badge{min-height:34px;padding:5px 7px!important;gap:5px!important}
+  .pgg-badge .pgg-badge__title{font-size:11px!important}
+  .pgg-badge .pgg-badge__installment-amount::before{content:"×";display:inline-block;margin-inline-end:4px;font-size:11px;font-weight:700;color:#b59564;line-height:1}
+.pgg-badge .pgg-badge__installment-amount strong{font-size:12px!important}
+  .pgg-badge.pgg-badge--compact{min-height:30px;padding:4px 5px!important;gap:3px!important}
+  .pgg-badge--compact .pgg-badge__installment-amount strong{font-size:10px!important}
+}
+@media(prefers-reduced-motion:reduce){.pgg-badge .pgg-badge__icon-slide{transition:none}}
+
+
+/* v2.7.109 — stronger and genuinely centered installment amount on mobile.
+ * Styling is scoped to this badge: it cannot hide WooCommerce currency elsewhere.
+ * The PHP template already omits the long explanation as of v2.7.107.
+ */
+.pgg-badge.pgg-bnpl-badge .pgg-badge__note,
+.pgg-badge.pgg-bnpl-badge .pgg-badge__installment-caption,
+.pgg-badge.pgg-bnpl-badge .pgg-badge__label,
+.pgg-badge.pgg-bnpl-badge .pgg-badge__spark,
+.pgg-badge.pgg-bnpl-badge .pgg-badge__installment-amount .woocommerce-Price-currencySymbol {
+  display:none!important;
+}
+/* Also normalize amount markup generated by the older wc_price() badge. */
+.pgg-badge.pgg-bnpl-badge .pgg-badge__installment-amount .woocommerce-Price-amount {
+  font-size:inherit!important;
+  font-weight:inherit!important;
+  color:inherit!important;
+  white-space:nowrap!important;
+}
+.pgg-badge.pgg-bnpl-badge .pgg-badge__installment-amount strong {
+  font-size:14px!important;
+}
+.pgg-badge.pgg-badge--compact .pgg-badge__installment-amount strong {
+  font-size:12px!important;
+}
+/* Both the single-product purchase box and all product-card formats. */
+@media (max-width:767px) {
+  .pgg-badge.pgg-bnpl-badge {
+    justify-content:center!important;
+    text-align:center!important;
+    flex-wrap:nowrap!important;
+  }
+  /* Hide provider/title only on mobile to reserve the full width for the amount. */
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__top {
+    display:none!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-summary {
+    display:inline-flex!important;
+    flex:0 1 auto!important;
+    width:max-content!important;
+    max-width:100%!important;
+    margin-inline:auto!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:6px!important;
+    white-space:nowrap!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-count {
+    font-size:12px!important;
+    gap:3px!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-count strong {
+    font-size:12px!important;
+    min-width:19px;
+    height:21px;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-amount strong {
+    font-size:16px!important;
+    line-height:1.35!important;
+  }
+  .pgg-badge.pgg-badge--compact .pgg-badge__installment-amount strong {
+    font-size:14px!important;
+  }
+  .pgg-badge.pgg-badge--compact .pgg-badge__installment-count strong {
+    min-width:17px;height:19px;font-size:11px!important;
+  }
+}
+/* A very narrow 2-column phone card may need a slight reduction to avoid clipping. */
+@container pgg-bnpl (max-width:155px) {
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-summary {
+    justify-content:center!important;
+    gap:3px!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-count {
+    font-size:10px!important;
+    gap:2px!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-count strong {
+    min-width:15px;height:18px;font-size:10px!important;
+  }
+  .pgg-badge.pgg-bnpl-badge .pgg-badge__installment-amount strong {
+    font-size:12px!important;
+  }
+}

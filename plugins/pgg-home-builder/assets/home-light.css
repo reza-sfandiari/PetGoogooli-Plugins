@@ -1,0 +1,101 @@
+/* Home Builder v2.7.106 – opt-in/out lightweight [pgg_home] only.
+ * The full homepage, category shortcode, shop, PDP, WooCommerce and Woodmart remain unchanged. */
+.pgg-home.pgg-home--light{--pgg-light-gap:18px}
+.pgg-home--light .pgg-home__intro{display:block;margin:12px auto 18px}
+.pgg-home--light .pgg-home__intro-main{padding:15px 18px;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;background:#fffaf1}
+.pgg-home--light .pgg-home__intro-main .pgg-home__eyebrow{display:none}
+.pgg-home--light .pgg-home__intro-main h1{font-size:clamp(17px,2vw,23px);margin:0;flex:1 1 60%;line-height:1.55}
+.pgg-home--light .pgg-home__intro-main p{font-size:12px;line-height:1.7;margin:0;flex:1 1 60%}
+.pgg-home--light .pgg-home__intro-main .pgg-home__primary-link{flex:0 0 auto;margin-inline-start:auto}
+.pgg-home--light .pgg-home__hero{margin-bottom:14px}
+.pgg-home--light .pgg-home__pet-explorer{margin-block:12px}
+.pgg-home--light .pgg-home__products,.pgg-home--light .pgg-home__light-categories{margin-block:19px 25px}
+.pgg-home--light .pgg-home__section-head{margin-bottom:10px}
+.pgg-home--light .pgg-home__section-head p{display:none}
+.pgg-home--light .pgg-home__product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pgg-home--light .pgg-home__product-details{gap:6px;padding:10px}
+.pgg-home--light .pgg-home__product-price{min-height:0}
+.pgg-home--light .pgg-home__card-mini{min-height:0}
+.pgg-home--light .pgg-home__product-title{min-height:0!important;max-height:3.35em}
+.pgg-home--light .pgg-home__card-description{margin-top:0}
+.pgg-home--light .pgg-home__light-category-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+.pgg-home--light .pgg-home__light-category{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:64px;padding:9px;border:1px solid #f0dfc7;border-radius:13px;background:#fffaf2;color:#392d1d!important;text-decoration:none;text-align:center}
+.pgg-home--light .pgg-home__light-category>span{font-size:23px;line-height:1.2}
+.pgg-home--light .pgg-home__light-category strong{font-size:12px;font-weight:800;line-height:1.55}
+.pgg-home--light .pgg-home__light-footer{display:flex;justify-content:center;align-items:center;gap:12px;margin:22px auto 29px;flex-wrap:wrap}
+.pgg-home--light .pgg-home__light-shop{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:46px;padding:9px 21px;background:#ffbc47;color:#392812!important;border:1px solid #dda63f;border-radius:12px;text-decoration:none;font-size:14px;font-weight:850}
+.pgg-home--light .pgg-home__light-orders{color:#75512a;font-weight:700;font-size:13px}
+@media(max-width:767px){
+ .pgg-home--light .pgg-home__wrap{width:calc(100% - 12px);max-width:100%;margin-inline:auto}
+ .pgg-home--light .pgg-home__hero{margin-top:5px;margin-bottom:10px}
+ .pgg-home--light .pgg-home__intro{margin:9px auto 13px}
+ .pgg-home--light .pgg-home__intro-main{padding:11px 12px;gap:6px 10px}
+ .pgg-home--light .pgg-home__intro-main h1{font-size:16px;flex-basis:100%}
+ .pgg-home--light .pgg-home__intro-main p{font-size:11px;flex-basis:55%}
+ .pgg-home--light .pgg-home__primary-link{min-height:36px;padding:7px 11px;font-size:11px}
+ .pgg-home--light .pgg-home__products,.pgg-home--light .pgg-home__light-categories{margin-block:15px 19px}
+ .pgg-home--light .pgg-home__product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .pgg-home--light .pgg-home__light-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .pgg-home--light .pgg-home__light-category{min-height:57px;padding:7px 4px;flex-direction:column;gap:3px}
+ .pgg-home--light .pgg-home__light-category>span{font-size:20px}
+ .pgg-home--light .pgg-home__light-category strong{font-size:11px}
+ .pgg-home--light .pgg-home__light-shop{width:100%;font-size:13px}
+}
+
+/* v2.7.110: accessible compact section shortcuts and reliable lightweight brand anchor. */
+.pgg-home--light .pgg-home__quick-nav{display:flex;align-items:center;gap:9px;margin-block:12px 19px;padding:10px 12px;border:1px solid #f3e6d2;border-radius:14px;background:#fffbf4}
+.pgg-home--light .pgg-home__quick-caption{flex:none;margin:0;font-weight:800;font-size:12px;color:#785127}
+.pgg-home--light .pgg-home__quick-links{display:flex;align-items:center;gap:6px;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.pgg-home--light .pgg-home__quick-button{display:inline-flex;align-items:center;gap:4px;flex:none;white-space:nowrap;padding:7px 10px;font-size:12px;font-weight:750;line-height:1.55;border-radius:10px;border:1px solid #efd8ac;color:#49331b!important;background:white;text-decoration:none}
+.pgg-home--light .pgg-home__quick-button:hover,.pgg-home--light .pgg-home__quick-button:focus-visible{background:#ffbc47;color:#302211!important}
+.pgg-home--light .pgg-home__quick-button span{font-size:10px}
+.pgg-home--light .pgg-home__brands--light{margin:19px auto 23px;scroll-margin-top:105px}
+.pgg-home--light .pgg-home__brands--light .pgg-home__section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pgg-home--light .pgg-home__brand-light-links{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.pgg-home--light .pgg-home__brand-light-links a{padding:7px 12px;border:1px solid #e8e1d6;border-radius:999px;background:#fff;color:#47341f!important;text-decoration:none;font-size:12px;font-weight:700}
+.pgg-home--light .pgg-home__sort-tabs{display:flex;align-items:center;gap:5px;max-width:100%;overflow-x:auto;scrollbar-width:thin;margin:0 0 11px;padding:1px 0 3px}
+.pgg-home--light .pgg-home__sort-tabs a{white-space:nowrap;flex:none;font-size:11px;min-height:32px;padding:6px 9px;border-radius:9px}
+@media(max-width:767px){
+ .pgg-home--light .pgg-home__quick-nav{padding:8px 7px;gap:6px;flex-direction:column;align-items:stretch}
+ .pgg-home--light .pgg-home__quick-caption{font-size:11px;padding-inline:4px}
+ .pgg-home--light .pgg-home__quick-links{width:100%;padding-bottom:2px}
+ .pgg-home--light .pgg-home__quick-button{font-size:11px;padding:7px 8px}
+ .pgg-home--light .pgg-home__brand-light-links{gap:5px}
+ .pgg-home--light .pgg-home__brand-light-links a{padding:6px 9px;font-size:11px}
+}
+
+/* Stronger than legacy theme rules that force multiple columns or wrapping. */
+.pgg-home.pgg-home--light .pgg-home__sort-tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;max-width:100%}
+.pgg-home.pgg-home--light .pgg-home__sort-tabs>a{min-height:34px!important;padding:6px 10px!important;flex:none!important}
+.pgg-home.pgg-home--light .pgg-home__quick-nav{display:flex!important}
+
+/* v2.7.116: calmer hierarchy, readable mobile controls, no extra font requests. */
+.pgg-home.pgg-home--light{--pgg-gold:#ffbb47;--pgg-muted:#655b50}
+.pgg-home--light .pgg-home__intro-main{padding:24px;border:1px solid #efdfc4;border-radius:20px;background:linear-gradient(115deg,#fffdf8,#fff5df);gap:12px 24px}
+.pgg-home--light .pgg-home__intro-main h1{font-size:clamp(21px,2.4vw,30px);letter-spacing:-.025em;line-height:1.65}
+.pgg-home--light .pgg-home__intro-main p{font-size:14px;color:#65513b;line-height:1.9}
+.pgg-home--light .pgg-home__intro-main .pgg-home__primary-link{min-height:44px;padding:10px 18px;border-radius:12px;background:#ffbb47;color:#302211}
+.pgg-home--light .pgg-home__section-head h2{font-size:clamp(18px,2vw,24px);line-height:1.7}
+.pgg-home--light .pgg-home__light-category{min-height:82px;border-radius:16px;background:#fffdf8;transition:background-color .15s,border-color .15s}
+.pgg-home--light .pgg-home__light-category strong{font-size:13px}
+.pgg-home--light .pgg-home__light-category:hover{background:#fff2d6;border-color:#cb963b}
+.pgg-home.pgg-home--light .pgg-home__sort-tabs>a,
+.pgg-home--light .pgg-home__quick-button,
+.pgg-home--light .pgg-home__brand-light-links a{min-height:44px!important;display:inline-flex;align-items:center;font-size:13px}
+.pgg-home--light :is(a,button,select,summary):focus-visible{outline:3px solid #765018;outline-offset:3px}
+@media(max-width:767px){
+ .pgg-home--light .pgg-home__wrap{width:calc(100% - 24px)}
+ .pgg-home--light .pgg-home__intro-main{padding:17px 15px;gap:9px}
+ .pgg-home--light .pgg-home__intro-main h1{font-size:20px}
+ .pgg-home--light .pgg-home__intro-main p{font-size:13px;flex-basis:100%}
+ .pgg-home--light .pgg-home__intro-main .pgg-home__primary-link{margin-inline-start:0}
+ .pgg-home--light .pgg-home__product-grid{gap:10px}
+ .pgg-home--light .pgg-home__light-category-grid{gap:8px}
+ .pgg-home--light .pgg-home__light-category{min-height:80px;padding:10px 5px}
+ .pgg-home--light .pgg-home__light-category strong{font-size:12px}
+ .pgg-home--light .pgg-home__products{margin-block:24px}
+ .pgg-home--light .pgg-home__quick-links{scroll-padding-inline:4px;padding:4px}
+}
+@media(prefers-reduced-motion:reduce){
+ .pgg-home--light *, .pgg-home--light *::before,.pgg-home--light *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

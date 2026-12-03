@@ -1,0 +1,647 @@
+/* Home Builder header shortcodes: deliberately scoped, safe beside Woodmart header. */
+.pgg-hdr{--pgg-h-ink:#183b36;--pgg-h-gold:#ffbc47;--pgg-h-line:#cce4dd;color:var(--pgg-h-ink);font:inherit;direction:rtl}
+.pgg-hdr *{box-sizing:border-box}
+.pgg-hdr :where(a,button,summary):focus-visible{outline:2px solid #087569;outline-offset:2px}
+.pgg-hdr__sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.pgg-hdr__logo{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:0;flex:0 0 auto;text-decoration:none!important;color:var(--pgg-h-ink)!important;font-size:16px;font-weight:800}
+.pgg-hdr__logo img{width:auto;max-width:150px;height:auto;max-height:48px;object-fit:contain}
+.pgg-hdr__brand-paw{font-size:25px}
+.pgg-hdr__desktop-header{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1440px;margin:0 auto;padding:8px 24px}
+.pgg-hdr--full{display:block;background:linear-gradient(180deg,#fff,#f7fcfa);border-bottom:1px solid var(--pgg-h-line);position:relative;z-index:50}
+.pgg-hdr__nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap;direction:rtl;min-width:0}
+.pgg-hdr__nav a,.pgg-hdr__group summary{color:#183b36!important;text-decoration:none!important;font-size:13px;font-weight:700;white-space:nowrap}
+.pgg-hdr__nav-link{display:inline-flex;align-items:center;min-height:38px;padding:8px 10px;border-radius:11px}
+.pgg-hdr__nav-link:hover,.pgg-hdr__group summary:hover,.pgg-hdr__group[open]>summary{background:#e7f8f3;color:#087569!important}
+.pgg-hdr__nav-link:not(.pgg-hdr__nav-link--festival)[aria-current="page"]{background:#daf5ee;color:#075b52!important;box-shadow:inset 0 -2px 0 var(--pgg-h-gold,#ffbc47)}
+.pgg-hdr__group{position:relative;display:inline-block;min-width:0}
+.pgg-hdr__group>summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;border-radius:11px;padding:9px 11px;min-height:40px}
+.pgg-hdr__group>summary::-webkit-details-marker{display:none}
+.pgg-hdr__chevron{border:solid currentColor;border-width:0 0 1.8px 1.8px;width:7px;height:7px;transform:rotate(-45deg);margin:0 2px 3px}
+.pgg-hdr__group[open] .pgg-hdr__chevron{transform:rotate(135deg);margin-top:4px}
+.pgg-hdr__panel{position:absolute;right:0;top:calc(100% + 5px);width:min(770px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:#fff;border:1px solid #cce4dd;border-top:3px solid var(--pgg-h-gold);border-radius:18px;box-shadow:0 16px 42px #183b3626;padding:17px;z-index:10000;white-space:normal}
+.pgg-hdr__panel-top{border-bottom:1px solid #cce4dd;padding-bottom:11px;margin-bottom:12px}
+.pgg-hdr__group-all{display:inline-flex!important;padding:8px 12px;background:#e7f8f3;border-radius:10px;font-weight:800!important}
+.pgg-hdr__submenu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 18px}
+.pgg-hdr__submenu-col{min-width:0}
+.pgg-hdr__submenu-title{display:block!important;color:#087569!important;font-weight:800!important;border-bottom:1px solid #cce4dd;padding:6px 0 10px;margin-bottom:6px;white-space:normal!important}
+.pgg-hdr__submenu-list{margin:0;padding:0;list-style:none}
+.pgg-hdr__submenu-list li{margin:0;padding:0}
+.pgg-hdr__submenu-list a{display:block!important;padding:7px 4px;font-weight:500!important;color:#46635e!important;white-space:normal!important;line-height:1.45;border-radius:6px}
+.pgg-hdr__submenu-list a:hover{color:#087569!important;background:#e7f8f3}
+.pgg-hdr__tools{display:flex;align-items:center;gap:4px;flex:0 0 auto}
+.pgg-hdr__tool{position:relative;min-width:40px;min-height:40px;padding:8px;display:inline-flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;color:#183b36!important;text-decoration:none!important;border-radius:10px;line-height:1.2}
+.pgg-hdr__tool:hover{background:#e7f8f3;color:#087569!important}
+.pgg-hdr__tool-text{font-size:10px;white-space:nowrap;font-weight:600}
+.pgg-hdr__cart-count{position:absolute;top:0;right:0;background:#ffbc47;color:#27221e;min-width:18px;height:18px;padding:0 3px;border-radius:20px;text-align:center;font:700 11px/18px sans-serif}
+.pgg-hdr__cart-count[hidden]{display:none!important}
+.pgg-hdr__search{width:clamp(150px,19vw,285px);height:40px;display:flex;align-items:center;background:#f7fcfa;border:1px solid #56867c;border-radius:13px;overflow:hidden;position:relative;margin:0 5px}
+.pgg-hdr__search:focus-within{border-color:#087569;box-shadow:0 0 0 3px #08756929}
+.pgg-hdr__search input[type=search]{font:inherit!important;font-size:12px!important;min-width:0;flex:1;border:0!important;outline:0!important;background:transparent!important;box-shadow:none!important;color:#183b36!important;height:100%!important;padding:0 12px!important}
+.pgg-hdr__search button{flex:0 0 40px;width:40px;height:100%;display:inline-flex;align-items:center;justify-content:center;color:#075b52;border:none;box-shadow:none;background:#e7f8f3;cursor:pointer;padding:0}
+.pgg-hdr__search button:hover{background:#c8eee4}
+.pgg-hdr__search button:focus-visible{outline-offset:-3px}
+.pgg-hdr__mobile-header,.pgg-hdr__full-mobile-search{display:none}
+.pgg-hdr--part{display:inline-block;vertical-align:middle;max-width:100%}
+.pgg-hdr--part:has(.pgg-hdr__nav){display:block}
+.pgg-hdr--part:has(.pgg-hdr__search){display:block;width:100%}
+.pgg-hdr--part .pgg-hdr__search{width:100%;max-width:420px}
+.pgg-hdr--mobile-only{display:none}
+/* Narrow desktop must stay one line; 2-row wrapping creates excessive vertical spacing. */
+@media(min-width:1025px) and (max-width:1190px){.pgg-hdr__desktop-header{flex-wrap:nowrap}.pgg-hdr__desktop-header .pgg-hdr__search{width:clamp(125px,15vw,180px)}}
+/* v2.7.42: distinct animal HOME link and taxonomy-menu toggle. */
+.pgg-hdr .pgg-hdr__pet-group{position:relative;display:inline-flex;align-items:center;min-height:40px;border-radius:12px;white-space:nowrap}
+.pgg-hdr .pgg-hdr__pet-select{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 9px;border-radius:11px;font-weight:750;font-size:13px;color:#183b36!important;text-decoration:none!important}
+.pgg-hdr .pgg-hdr__pet-select:hover,.pgg-hdr .pgg-hdr__pet-select[aria-current="page"]{background:#e7f8f3;color:#087569!important}
+.pgg-hdr .pgg-hdr__pet-group .pgg-hdr__group{position:static}
+.pgg-hdr .pgg-hdr__pet-group .pgg-hdr__group>summary{padding:8px 6px;min-width:27px;min-height:38px;justify-content:center;border-radius:8px}
+.pgg-hdr .pgg-hdr__pet-group .pgg-hdr__chevron{margin:0 0 4px!important}
+.pgg-hdr .pgg-hdr__pet-group .pgg-hdr__group[open] .pgg-hdr__chevron{margin:4px 0 0!important}
+.pgg-hdr .pgg-hdr__pet-group .pgg-hdr__panel{right:0;left:auto}
+/* v2.7.46: compact Woodmart header, no second desktop row, no added CSS request.
+   Only applies when the native Woodmart row contains our explicit shortcodes. */
+@media (min-width:1025px) {
+  .whb-general-header-inner:has(.pgg-hdr--full) {
+    gap:0; justify-content:stretch; min-width:0;
+  }
+  .whb-general-header-inner:has(.pgg-hdr--full)>.whb-col-left {
+    flex:1 1 100%; width:100%; max-width:100%; min-width:0;
+    margin-inline:0; justify-content:stretch;
+  }
+  .whb-general-header-inner .wd-header-text:has(>.pgg-hdr--full) {
+    display:block; width:100%; min-width:0; flex:1 1 100%; padding-inline:0!important;
+  }
+  .whb-general-header-inner .pgg-hdr--full {
+    display:block; width:100%; max-width:100%; min-width:0;
+    background:transparent; border:0;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header {
+    display:grid!important; grid-template-columns:max-content minmax(0,1fr) max-content;
+    justify-content:stretch; align-items:center;
+    gap:8px; max-width:100%; min-height:56px;
+    padding:4px 6px; margin:0;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header>.pgg-hdr__logo {
+    flex:0 0 auto; margin:0 5px 0 0;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header>.pgg-hdr__logo img {
+    max-width:138px; max-height:43px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header>.pgg-hdr--part:has(.pgg-hdr__nav) {
+    display:block; min-width:0; width:max-content; max-width:100%; justify-self:center;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__nav {
+    display:flex; width:max-content; max-width:100%; justify-self:center; justify-content:center; flex-wrap:nowrap;
+    gap:0; white-space:nowrap;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__nav-link {
+    min-height:36px; padding:6px 7px; font-size:12px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-group,
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-select {
+    min-height:36px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-select {
+    padding:6px 7px; gap:4px; font-size:12px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-group summary {
+    min-height:36px; padding:6px 4px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tools {
+    flex:0 0 auto; gap:0; margin:0; justify-self:end;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tool {
+    min-height:37px; min-width:36px; padding:5px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tool-text {
+    font-size:9px;
+  }
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__search {
+    width:clamp(135px,14vw,205px); height:38px; margin:0 3px;
+  }
+}
+@media (min-width:1025px) and (max-width:1100px) {
+  .pgg-hdr--full .pgg-hdr__desktop-header {gap:4px; padding-inline:2px}
+  .pgg-hdr--full .pgg-hdr__desktop-header>.pgg-hdr__logo img {max-width:118px}
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__search {width:128px}
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__nav-link,
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-select {padding-inline:5px}
+  .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tool {padding-inline:3px}
+}
+/* Compact, centered glass toolbar. No negative right offset or duplicate transforms. */
+@media(max-width:1024px) {
+  body .wd-toolbar.wd-toolbar-label-show {
+    position:fixed!important; left:50%!important; right:auto!important;
+    bottom:calc(6px + env(safe-area-inset-bottom,0px))!important;
+    transform:translateX(-50%)!important;
+    width:min(calc(100vw - 24px),540px)!important; max-width:none!important;
+    min-height:58px!important; margin:0!important; padding:5px!important;
+    border:1px solid rgba(255,255,255,.6)!important; border-radius:20px!important;
+    display:flex!important; justify-content:space-around!important; align-items:center!important;
+    background:rgba(255,255,255,.72)!important;
+    box-shadow:0 8px 26px rgba(0,0,0,.1)!important;
+    -webkit-backdrop-filter:blur(12px) saturate(170%)!important;
+    backdrop-filter:blur(12px) saturate(170%)!important;
+    box-sizing:border-box!important; z-index:9999!important;
+  }
+  body .wd-toolbar.wd-toolbar-label-show>a,
+  body .wd-toolbar.wd-toolbar-label-show>div {min-width:0; margin:0; flex:1 1 0%}
+  .whb-row.whb-general-header:has(.pgg-hdr--mobile-only),
+  .whb-row.whb-general-header:has(.pgg-hdr--full) {
+    background:rgba(255,255,255,.72)!important;
+    backdrop-filter:blur(12px) saturate(170%)!important;
+    -webkit-backdrop-filter:blur(12px) saturate(170%)!important;
+  }
+}
+@media(min-width:1025px) {
+  .whb-row.whb-general-header:has(.pgg-hdr--full) {
+    background:rgba(255,255,255,.72)!important;
+    backdrop-filter:blur(12px) saturate(170%)!important;
+    -webkit-backdrop-filter:blur(12px) saturate(170%)!important;
+    border-radius:0 0 18px 18px;
+  }
+}
+/* Match the inline first-paint reset so async CSS cannot reintroduce a gap.
+   Only affect the Home Builder and shop, never the product-detail pages. */
+body.woocommerce-shop:has(.pgg-hdr) .wd-page-content.main-page-wrapper,
+body:has(.pgg-home):has(.pgg-hdr) .wd-page-content.main-page-wrapper {
+  margin-top:0!important;
+}
+
+/* v2.7.48 — WOODMART NATIVE MOBILE MENU + CART
+   `[pgg_header_mobile]` renders ONLY the central logo.
+   Place Woodmart's own Mobile Menu on the right (RTL) and Cart on the left.
+   No duplicate click handling, cart total requests or additional stylesheets. */
+@media (max-width:1024px) {
+ .pgg-hdr--full .pgg-hdr__desktop-header {display:none!important}
+ .pgg-hdr--mobile-only {display:block;max-width:100%;width:auto;min-width:0}
+ .pgg-hdr--full .pgg-hdr__mobile-header,
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-header {
+   display:flex!important;align-items:center;justify-content:center;
+   width:100%;min-height:42px;max-width:100%;padding:0;margin:0;
+   background:transparent;border:0;
+ }
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo {
+   display:flex;align-items:center;justify-content:center;
+   max-width:100%;min-width:0;padding:0!important;margin:0!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo img {
+   display:block;max-width:min(145px,100%);max-height:40px;
+   width:auto;height:auto;object-fit:contain;margin:0 auto;
+ }
+ .pgg-hdr--full .pgg-hdr__full-mobile-search {display:flex!important;width:100%;padding:2px 10px 7px;border:0;background:transparent}
+ .pgg-hdr--full .pgg-hdr__full-mobile-search .pgg-hdr__search {width:100%;height:41px;min-height:41px;margin:0}
+ /* Hide the visible “منو” text only for the REAL Woodmart menu element. */
+ .whb-general-header .wd-header-mobile-nav .wd-tools-text {display:none!important}
+ /* Remove the full-width-column override from older shortcode releases. */
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-mobile-left,
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-mobile-right {
+   width:auto;max-width:none;min-width:0;flex:1 1 0%;
+ }
+ .whb-general-header-inner .wd-header-text:has(>.pgg-hdr--mobile-only) {
+   display:flex;align-items:center;justify-content:center;
+   flex:0 1 auto;width:auto;min-width:0;padding-inline:0!important;
+ }
+ .whb-general-header-inner .pgg-hdr--mobile-only {width:auto;max-width:100%;margin:0 auto}
+}
+@media (max-width:360px) {
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo img {max-width:118px;max-height:36px}
+}
+
+/* v2.7.49 — premium Petgoogooli design INSIDE Woodmart's native mobile-nav. */
+@media (max-width:1024px) {
+ .mobile-nav.pgg-hb-mobile-sidebar { background:#f7fcfa; scrollbar-width:thin; scrollbar-color:#cce4dd transparent; }
+ .mobile-nav.pgg-hb-mobile-sidebar>.wd-search-form {display:none!important}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms {display:block;position:relative;padding:15px 15px 0;font:inherit;color:#183b36;line-height:1.55;direction:rtl}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__head {display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:43px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__head .pgg-hdr__logo {min-width:0}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__head .pgg-hdr__logo img {max-height:43px;max-width:136px;width:auto;height:auto;object-fit:contain}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__close {border:1px solid #cce4dd;background:#fff;border-radius:12px;color:#46635e;font-size:28px;line-height:1;width:35px;height:35px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;box-shadow:none;padding:0}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__welcome {padding:8px 0 12px;display:flex;flex-direction:column;gap:2px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__welcome strong {font-size:14px;font-weight:850;color:#183b36}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__welcome small {font-size:11px;color:#46635e}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__searchbox>.pgg-hdr {display:block!important;width:100%;max-width:none}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__searchbox .pgg-hdr__search {display:flex;width:100%;max-width:none;margin:0;height:42px;border:1px solid #56867c;background:#fff;box-shadow:0 3px 15px #183b3612}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__pet-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__pet-links>a {display:flex;justify-content:center;align-items:center;min-width:0;padding:10px 7px;min-height:42px;border:1px solid #cce4dd;border-radius:13px;background:#e7f8f3;color:#115c50;text-decoration:none!important;font-size:12px;font-weight:850;white-space:nowrap}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__pet-links>a:nth-child(2){background:#ffede4;border-color:#efc6b4;color:#864327}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefits {display:grid;gap:9px;margin:0 0 4px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit {border:1px solid #cce4dd;background:#fff;border-radius:15px;padding:10px 11px 9px;box-shadow:0 5px 18px #183b3612;min-width:0}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit--free {background:#daf5ee;border-color:#cce4dd}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-top {display:flex;align-items:center;gap:9px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-icon {display:grid;place-items:center;background:#ffede4;width:36px;height:36px;flex:0 0 36px;border-radius:11px;font-size:18px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit--free .pgg-ms__benefit-icon {background:#daf5ee}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-top div {min-width:0;display:flex;flex-direction:column}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-top strong {font-size:12px;font-weight:800;color:#183b36}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-top small {font-size:11px;font-weight:800;color:#087569}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__progress {height:6px;background:#f7fcfa;border-radius:9px;overflow:hidden;margin:10px 0 7px;direction:rtl}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__progress-bar {display:block;height:100%;width:0;background:linear-gradient(90deg,#f7be59,#e69c2a);border-radius:9px;transition:width .18s linear}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit--free .pgg-ms__progress-bar {background:linear-gradient(90deg,#57bf7b,#1e9150)}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit-status {padding:0;margin:0;color:#46635e;font-size:10px;line-height:1.5}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__benefit--ready .pgg-ms__benefit-status {color:#087569;font-weight:750}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__shipping-note {font-size:10px;color:#46635e;margin:8px 2px 11px;line-height:1.65}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__shortcuts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;border-top:1px solid #cce4dd;padding-top:11px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__shortcuts>a {display:block;text-align:center;padding:9px 4px;min-width:0;border-radius:11px;color:#46635e;background:#f7fcfa;text-decoration:none!important;font-weight:700;font-size:11px}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__shortcuts>a:hover {background:#e7f8f3}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__list-title {margin:14px -15px 0;padding:13px 17px 8px;font-size:12px;font-weight:900;color:#183b36;background:#e7f8f3;border-top:1px solid #cce4dd}
+ .mobile-nav.pgg-hb-mobile-sidebar>ul.wd-nav-mobile {background:#f7fcfa;margin:0;padding:0 0 16px}
+ .mobile-nav.pgg-hb-mobile-sidebar>ul.wd-nav-mobile>li>a {font-size:13px;font-weight:730;min-height:46px;padding:11px 18px;border-bottom:1px solid #cce4dd;color:#183b36}
+ .mobile-nav.pgg-hb-mobile-sidebar>ul.wd-nav-mobile>li>a:hover {background:#e7f8f3;color:#087569}
+ .mobile-nav.pgg-hb-mobile-sidebar .wd-nav-opener {color:#087569}
+}
+@media(prefers-reduced-motion:reduce){.mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__progress-bar{transition:none}}
+
+/* v2.7.50: stock-aware dog/cat menus; food & treats occupy the leading positions. */
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col--priority{background:#e7f8f3;border:1px solid #cce4dd;border-radius:12px;padding:9px 11px}
+.pgg-hdr__submenu-col--priority .pgg-hdr__submenu-title{color:#087569!important;border-bottom-color:#cce4dd}
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col--priority:first-child{background:#e7f8f3;border-color:#cce4dd}
+@media(max-width:700px){.pgg-hdr__submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.pgg-hdr__submenu-col--priority{padding:7px!important}}
+
+/* v2.7.51 — 2.7.47 search returns directly in [pgg_header_mobile].
+   Real Woodmart menu/cart remain the only interactive buttons. */
+@media(max-width:1024px){
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only){position:relative;padding-bottom:52px!important;min-height:0!important;box-sizing:border-box}
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-mobile-left,
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-mobile-right,
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .wd-header-text:has(>.pgg-hdr--mobile-only),
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only {position:static!important}
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr__mobile-search{
+   display:block!important;position:absolute!important;inset-inline:12px!important;
+   top:auto!important;bottom:6px!important;width:auto!important;margin:0!important;
+   max-width:none!important;z-index:15
+ }
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-search .pgg-hdr__search{
+   display:flex!important;width:100%!important;max-width:none!important;
+   height:42px!important;min-height:42px!important;margin:0!important;
+   background:#f7fcfa;border:1px solid #56867c;border-radius:14px;
+   box-shadow:0 2px 12px rgb(24 59 54 / 5%)
+ }
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-search .pgg-hdr__search:focus-within{
+   border-color:#087569;box-shadow:0 0 0 3px #08756929
+ }
+}
+/* v2.7.51 — one clear visual hierarchy for stock-aware pet megamenus. */
+@media(min-width:1025px){
+ .pgg-hdr__panel{width:min(850px,calc(100vw - 35px))!important;max-height:min(76vh,650px);
+   border:1px solid #cce4dd;border-top:3px solid var(--pgg-h-gold);background:#fff;
+   box-shadow:0 20px 60px rgb(24 59 54 / 16%);padding:19px 20px 22px}
+ .pgg-hdr__submenu-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
+ .pgg-hdr__submenu-col--priority{grid-column:span 2;min-height:110px}
+}
+.pgg-hdr__panel-head{display:flex;align-items:center;gap:10px;direction:rtl;margin-bottom:10px}
+.pgg-hdr__panel-symbol{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:14px;
+ background:#ffede4;font-size:24px}
+.pgg-hdr__panel-head>div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.pgg-hdr__panel-head strong{font-size:16px;font-weight:900;color:#183b36}
+.pgg-hdr__panel-head small{font-size:11px;color:#46635e}
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col{position:relative;border:1px solid #cce4dd;
+ border-radius:13px;padding:10px 11px;background:#fff;transition:border-color .16s,background .16s,box-shadow .16s}
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col:hover{border-color:#daf5ee;background:#e7f8f3;box-shadow:0 5px 13px rgb(24 59 54 / 5%)}
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col--priority{background:#e7f8f3;border-color:#cce4dd}
+.pgg-hdr__submenu-grid .pgg-hdr__submenu-col--food{background:#ffede4;border-color:#efc6b4}
+.pgg-hdr__submenu-symbol{display:inline-grid;place-items:center;float:right;margin-left:6px;width:26px;height:26px;
+ border-radius:8px;background:#e7f8f3;font-size:16px}
+.pgg-hdr__submenu-col .pgg-hdr__submenu-title{padding:2px 0 8px;margin-bottom:5px;color:#183b36!important;
+ font-weight:850!important;font-size:13px!important;line-height:1.6;border-bottom:1px solid #cce4dd}
+.pgg-hdr__submenu-col--priority .pgg-hdr__submenu-title{color:#087569!important}
+.pgg-hdr__submenu-list a{padding:6px 5px!important;font-size:12px!important;line-height:1.6}
+.pgg-hdr__group-all{background:#e7f8f3!important;color:#087569!important;border:1px solid #cce4dd}
+.pgg-hdr__nav-link--festival{background:#ffede4;color:#864327!important;
+ border:1px solid #efc6b4;margin-inline:3px;font-weight:850!important}
+.pgg-hdr__nav-link--festival:hover{background:#ffdccd;color:#6f361f!important}
+@media(max-width:700px){
+ .pgg-hdr__submenu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .pgg-hdr__submenu-grid .pgg-hdr__submenu-col--priority{grid-column:span 1;min-height:0}
+ .pgg-hdr__submenu-grid .pgg-hdr__submenu-col{padding:9px 8px}
+}
+@media(prefers-reduced-motion:reduce){.pgg-hdr__submenu-grid .pgg-hdr__submenu-col{transition:none}}
+
+/* v2.7.52 — full mobile header in ONE shortcode: menu | logo | cart, then search.
+   Reuses Woodmart's delegated native menu/cart handlers; never a second drawer. */
+@media (max-width:1024px) {
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) {
+   display:flex!important;flex-wrap:nowrap!important;align-items:stretch!important;
+   padding-block:0!important;padding-bottom:0!important;min-height:0!important;
+ }
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-column:not(:has(.pgg-hdr--mobile-only)) {
+   display:none!important;
+ }
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only)>.whb-column:has(.pgg-hdr--mobile-only) {
+   display:flex!important;flex:1 1 100%!important;width:100%!important;
+   min-width:0!important;max-width:100%!important;margin:0!important;
+   align-items:stretch!important;
+ }
+ .whb-general-header-inner .wd-header-text:has(>.pgg-hdr--mobile-only){
+   display:block!important;flex:1 1 100%!important;width:100%!important;max-width:100%!important;
+   min-width:0!important;margin:0!important;padding:0!important;
+ }
+ .whb-general-header-inner .pgg-hdr--mobile-only{
+   display:block!important;width:100%!important;max-width:100%!important;margin:0!important;
+   padding:4px 10px 7px!important;
+ }
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-header,
+ .pgg-hdr--full .pgg-hdr__mobile-header {
+   display:grid!important;grid-template-columns:50px minmax(0,1fr) 50px;
+   gap:7px;align-items:center;justify-content:stretch;
+   width:100%;min-height:52px;padding:2px 0;margin:0;
+   background:transparent;border:0;direction:rtl;
+ }
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo {
+   grid-column:2;grid-row:1;min-width:0;max-width:100%;justify-self:center;
+   display:flex!important;align-items:center;justify-content:center;
+ }
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo img {
+   max-width:min(145px,100%)!important;max-height:42px!important;
+   width:auto;height:auto;object-fit:contain;
+ }
+ .pgg-hdr .pgg-hdr__mobile-action {
+   position:relative;display:block!important;min-width:0;min-height:48px;
+   margin:0!important;padding:0!important;line-height:1!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-action--menu{grid-column:1;grid-row:1;--pgg-h-mobile-fill:#e7f8f3}
+ .pgg-hdr .pgg-hdr__mobile-action--cart{grid-column:3;grid-row:1;--pgg-h-mobile-fill:#ffede4;--pgg-h-mobile-ink:#864327}
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link {
+   display:flex!important;position:relative;flex-direction:column;align-items:center;justify-content:center;
+   gap:3px;width:100%;height:48px;min-width:0;min-height:48px;
+   margin:0!important;padding:3px 2px!important;
+   background:var(--pgg-h-mobile-fill,#f7fcfa)!important;
+   border:1px solid #56867c!important;border-radius:14px!important;
+   color:var(--pgg-h-mobile-ink,#087569)!important;text-decoration:none!important;
+   box-shadow:0 2px 9px rgb(24 59 54 / 8%)!important;
+   transition:background .18s,box-shadow .18s,transform .18s;
+ }
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link:active{
+   transform:scale(.96);background:#daf5ee!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link:focus-visible{
+   outline:2px solid #087569!important;outline-offset:3px;
+ }
+ .pgg-hdr .pgg-hdr__mobile-icon {
+   display:flex!important;align-items:center;justify-content:center;
+   min-width:24px;min-height:24px;width:24px;height:24px;
+   color:inherit!important;background:none!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-icon:before,
+ .pgg-hdr .pgg-hdr__mobile-icon:after{display:none!important;content:none!important}
+ .pgg-hdr .pgg-hdr__mobile-icon svg{display:block!important;width:21px;height:21px;color:inherit;stroke:currentColor}
+ .pgg-hdr .pgg-hdr__mobile-action .pgg-hdr__mobile-label,
+ .whb-general-header .wd-header-mobile-nav.pgg-hdr__mobile-action .wd-tools-text {
+   display:block!important;position:static!important;opacity:1!important;
+   font-size:10px!important;font-weight:850!important;line-height:1.05!important;
+   color:inherit!important;white-space:nowrap;
+ }
+ .pgg-hdr .pgg-hdr__mobile-count {top:-5px;right:-6px;z-index:3;
+   border:2px solid #fff;background:#ffbc47;color:#3b2d17;min-width:20px;height:20px;
+   font-size:10px;line-height:16px}
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-search {
+   display:block!important;position:static!important;inset:auto!important;
+   width:100%!important;max-width:100%!important;
+   margin:4px 0 0!important;padding:0!important;z-index:auto!important;
+ }
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-search .pgg-hdr__search {
+   display:flex!important;width:100%!important;height:42px!important;
+   min-height:42px!important;margin:0!important;max-width:none!important;
+   border:1px solid #56867c;border-radius:13px;
+ }
+ .pgg-hdr--full .pgg-hdr__mobile-header {padding:4px 10px}
+}
+@media (max-width:360px) {
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-header,
+ .pgg-hdr--full .pgg-hdr__mobile-header{grid-template-columns:44px minmax(0,1fr) 44px;gap:4px}
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link{height:44px;min-height:44px;border-radius:12px!important}
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo img{max-width:125px!important;max-height:37px!important}
+}
+/* Increase desktop nav legibility without reintroducing a second line at tablet widths. */
+@media (min-width:1025px) {
+ .pgg-hdr__nav a,.pgg-hdr__group summary {font-size:14px;font-weight:800}
+ .pgg-hdr .pgg-hdr__pet-select,
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-select,
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__nav-link {font-size:clamp(12px,1.09vw,14.5px)}
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tool-text{font-size:10.5px}
+ .pgg-hdr__submenu-col .pgg-hdr__submenu-title{font-size:14.5px!important}
+ .pgg-hdr__submenu-list a{font-size:13.25px!important}
+ .pgg-hdr__panel-head strong{font-size:17px}
+}
+@media (min-width:1025px) and (max-width:1190px){
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__pet-select,
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__nav-link{font-size:12px}
+ .pgg-hdr--full .pgg-hdr__desktop-header .pgg-hdr__tool-text{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link{transition:none}
+}
+/* High-specificity override for v2.7.51's absolute search placement.
+   Keep the search on its OWN line so it cannot cover menu/cart tap targets. */
+@media (max-width:1024px) {
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) {
+   width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+ }
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only .pgg-hdr__mobile-search {
+   display:block!important;position:static!important;
+   top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+   inset:auto!important;inset-inline:auto!important;
+   width:100%!important;max-width:100%!important;min-width:0!important;
+   margin:4px 0 0!important;padding:0!important;
+   transform:none!important;
+ }
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only .pgg-hdr__mobile-header{
+   position:relative;z-index:1;
+ }
+}
+@media(max-width:1024px){
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only{
+   box-sizing:border-box!important;
+ }
+}
+
+/* v2.7.53 — refined, short mobile header; the same real Woodmart drawer/cart. */
+@media(max-width:1024px){
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only{padding:2px 9px 4px!important}
+ .pgg-hdr--mobile-only .pgg-hdr__mobile-header,.pgg-hdr--full .pgg-hdr__mobile-header{
+   grid-template-columns:40px minmax(0,1fr) 40px!important;gap:5px!important;min-height:40px!important;padding:0!important}
+ .pgg-hdr .pgg-hdr__mobile-action{min-height:40px!important}
+ .pgg-hdr .pgg-hdr__mobile-action>.pgg-hdr__mobile-action-link{
+   height:40px!important;min-height:40px!important;gap:1px!important;padding:1px!important;
+   border-radius:12px!important;background:var(--pgg-h-mobile-fill,#f7fcfa)!important;border:1px solid #56867c!important;
+   box-shadow:0 1px 6px #183b3612!important}
+ .pgg-hdr .pgg-hdr__mobile-action .pgg-hdr__mobile-label,
+ .whb-general-header .wd-header-mobile-nav.pgg-hdr__mobile-action .wd-tools-text{font-size:9px!important;line-height:1!important}
+ .pgg-hdr .pgg-hdr__mobile-icon{width:21px!important;height:21px!important;min-height:21px!important;min-width:21px!important}
+ .pgg-hdr .pgg-hdr__mobile-icon svg{width:19px!important;height:19px!important}
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__logo img{max-width:128px!important;max-height:34px!important}
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only .pgg-hdr__mobile-search{
+   margin:2px 0 0!important}
+ .whb-general-header-inner:has(.pgg-hdr--mobile-only) .pgg-hdr--mobile-only .pgg-hdr__mobile-search .pgg-hdr__search{
+   height:36px!important;min-height:36px!important;border-radius:11px!important;margin:0!important;
+   background:#fff!important;border:1px solid #cce4dd!important;box-shadow:none!important}
+ .pgg-hdr--mobile-only .pgg-hdr__search input[type=search]{font-size:12px!important}
+ .pgg-hdr .pgg-hdr__mobile-count{top:-5px;right:-4px}
+}
+
+/* v2.7.54 — truly icon-only controls, without losing accessible labels. */
+@media(max-width:1024px){
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__mobile-action .pgg-hdr__mobile-action-link{
+   flex-direction:row!important;gap:0!important;padding:0!important;
+   height:40px!important;min-height:40px!important;line-height:1!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__mobile-action .pgg-hdr__mobile-icon,
+ .pgg-hdr .pgg-hdr__mobile-header>.pgg-hdr__mobile-action .pgg-hdr__mobile-icon svg{
+   width:23px!important;height:23px!important;min-width:23px!important;min-height:23px!important;
+ }
+ .pgg-hdr .pgg-hdr__mobile-label,
+ .whb-general-header .pgg-hdr .pgg-hdr__mobile-label{display:none!important}
+ .pgg-hdr .pgg-hdr__mobile-action-link[aria-expanded="true"]{
+   background:#daf5ee!important;border-color:#087569!important;color:#075b52!important;
+ }
+ /* Keep native drawer navigation, with a separate live WooCommerce category view. */
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__switch{
+   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;
+   margin:13px -15px 0;padding:8px 12px;background:#daf5ee;border-top:1px solid #cce4dd;
+ }
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__switch-btn{
+   border:1px solid transparent;border-radius:11px;background:transparent;box-shadow:none;
+   color:#46635e;padding:9px 5px;font-size:12px;font-weight:800;min-height:38px;cursor:pointer;
+ }
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__switch-btn.is-active{
+   background:#fff!important;color:#087569;border-color:#56867c;box-shadow:0 2px 7px #183b3612;
+ }
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__categories{display:block;padding:8px 13px 22px;direction:rtl}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__categories[hidden]{display:none!important}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-group{margin:7px 0 14px;padding:10px;border:1px solid #cce4dd;border-radius:13px;background:#fff}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-group h3{margin:0 0 8px;font-size:13px;line-height:1.7;font-weight:850;color:#183b36}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-all{display:block;font-weight:850;color:#087569;padding:7px;border-radius:7px;background:#e7f8f3;text-decoration:none!important}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 6px;list-style:none;padding:8px 0 0;margin:0}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-list a{display:block;padding:8px 5px;border-radius:7px;color:#46635e;text-decoration:none!important;font-size:11px;font-weight:700;line-height:1.65;overflow-wrap:anywhere}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__category-list a:hover{background:#e7f8f3;color:#087569}
+ .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > ul.wd-nav-mobile,
+ .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > .wd-nav-mob-tab,
+ .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > .wd-nav-mob-tabs,
+ .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > .wd-nav-mob-tabs-wrapper{display:none!important}
+}
+
+@media(max-width:1024px){
+ /* Menu categories and WordPress list appear before optional marketing content. */
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras{margin:0 -15px;padding:0 14px;border-bottom:1px solid #cce4dd}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras>summary{cursor:pointer;list-style:none;font-size:11px;line-height:1.5;font-weight:750;padding:10px 8px;color:#46635e}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras>summary::-webkit-details-marker{display:none}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras>summary:after{content:"⌄";float:left;font-size:17px;line-height:1}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras[open]>summary:after{transform:rotate(180deg)}
+ .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__extras .pgg-ms__shortcuts{margin-bottom:12px}
+}
+
+/* v2.7.55 — show precisely the two existing Woodmart drawers, not replicas. */
+@media(max-width:1024px) {
+  /* Keep the native Woodmart search that accompanies the supplied mobile menu.
+     The extra Petgoogooli search (inside optional guide) would be redundant. */
+  .mobile-nav.pgg-hb-mobile-sidebar > .wd-search-form {
+    display:block!important;
+    padding:9px 14px 4px;
+    margin:0;
+  }
+  .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > .wd-search-form{display:none!important}
+  .mobile-nav.pgg-hb-mobile-sidebar .pgg-ms__searchbox{display:none!important}
+  .mobile-nav.pgg-hb-mobile-sidebar.pgg-ms--categories > ul.mobile-pages-menu{display:none!important}
+}
+/* 2.7.56: authoritative mobile reveal for existing Woodmart drawers.
+   Some Woodmart header presets and CSS optimizers leave the original panel
+   translated out of the viewport even after JS sets wd-opened. */
+@media(max-width:1024px){
+ html.pgg-hdr--side-open .mobile-nav[data-pgg-hdr-panel-open="1"],
+ html.pgg-hdr--side-open .cart-widget-side[data-pgg-hdr-panel-open="1"]{
+   display:flex!important;flex-direction:column!important;
+   position:fixed!important;top:0!important;bottom:0!important;
+   height:100vh!important;height:100dvh!important;
+   width:min(400px,90vw)!important;max-width:90vw!important;
+   margin:0!important;transform:translate3d(0,0,0)!important;
+   translate:none!important;opacity:1!important;visibility:visible!important;
+   pointer-events:auto!important;z-index:2147483000!important;
+   overflow-x:hidden!important;overflow-y:auto!important;
+ }
+ html.pgg-hdr--side-open .mobile-nav[data-pgg-hdr-panel-open="1"]{
+   right:0!important;left:auto!important;
+ }
+ html.pgg-hdr--side-open .cart-widget-side[data-pgg-hdr-panel-open="1"]{
+   left:0!important;right:auto!important;direction:rtl;
+ }
+ html.pgg-hdr--side-open .wd-close-side.wd-close-side-opened,
+ html.pgg-hdr--side-open .pgg-hdr__fallback-shade.wd-close-side-opened{
+   position:fixed!important;inset:0!important;
+   display:block!important;opacity:1!important;visibility:visible!important;
+   pointer-events:auto!important;z-index:2147482999!important;
+   background:rgba(20,23,27,.55)!important;
+ }
+ html.pgg-hdr--side-open .cart-widget-side .widget_shopping_cart{
+   display:flex;flex-direction:column;min-height:0;flex:1 1 auto;
+ }
+ html.pgg-hdr--side-open .cart-widget-side .widget_shopping_cart_content{
+   display:flex;flex-direction:column;min-height:0;flex:1 1 auto;
+ }
+ html.pgg-hdr--side-open .cart-widget-side .shopping-cart-widget-body{
+   flex:1 1 auto;min-height:0;overflow:auto;
+ }
+ html.pgg-hdr--side-open .cart-widget-side .shopping-cart-widget-footer{
+   flex:0 0 auto;
+ }
+}
+.pgg-cart-feedback {
+  position: absolute;
+  z-index: 12;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: calc(100vw - 28px);
+  padding: 8px 13px;
+  border: 1px solid #174d41;
+  border-radius: 14px;
+  background: #175b4c;
+  color: #fff;
+  box-shadow: 0 5px 16px rgb(25 54 43 / 18%);
+  pointer-events: none;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.55;
+  direction: rtl;
+  text-align: right;
+}
+
+.pgg-cart-feedback--floating {
+  left: 0;
+  bottom: calc(100% + 8px);
+}
+
+.pgg-cart-feedback--floating::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid #174d41;
+  border-bottom: 1px solid #174d41;
+  background: #175b4c;
+  transform: rotate(45deg);
+}
+
+.pgg-cart-feedback--drawer {
+  top: calc(100% + 5px);
+  inset-inline-start: 12px;
+}
+
+.wd-dropdown-cart > .pgg-cart-feedback--drawer {
+  top: 12px;
+}
+
+.pgg-cart-feedback--page {
+  position: fixed;
+  z-index: 9999;
+  inset-block-end: calc(96px + env(safe-area-inset-bottom,0px));
+  left: max(12px,env(safe-area-inset-left,0px));
+}
+
+.pgg-cart-feedback__live {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

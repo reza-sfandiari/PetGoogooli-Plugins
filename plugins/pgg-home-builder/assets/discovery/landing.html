@@ -1,0 +1,1371 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پت گوگولی | عشق به حیوانات</title>
+
+<style>
+/* No external Google Fonts request; respect Iranian network conditions and system font fallback. */
+
+:root {
+  --orange: #ff8a24;
+  --orange-light: #ffb15b;
+  --navy: #18243b;
+  --cream: #fffaf3;
+  --muted: #7c8493;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'PGGGoogooli', Tahoma, sans-serif;
+  background: var(--cream);
+  color: var(--navy);
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* نوار بالای سایت */
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 9px 20px;
+  font-size: 12px;
+  letter-spacing: .2px;
+}
+
+header {
+  max-width: 1440px;
+  margin: auto;
+  padding: 22px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 25px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #ffb65e, #ff8520);
+  color: white;
+  font-size: 27px;
+  box-shadow: 0 8px 20px #ff8a2435;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  color: #50596b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--orange);
+}
+
+.header-btn {
+  border: none;
+  background: var(--navy);
+  color: white;
+  border-radius: 14px;
+  padding: 13px 23px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.header-btn:hover {
+  background: var(--orange);
+  transform: translateY(-2px);
+}
+
+/* بخش اصلی */
+
+.hero {
+  max-width: 1440px;
+  margin: 20px auto 0;
+  padding: 45px 6% 65px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  min-height: 570px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff0df;
+  color: #d76d12;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.eyebrow i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.hero h1 {
+  font-size: clamp(36px, 4vw, 61px);
+  line-height: 1.55;
+  font-weight: 900;
+  letter-spacing: -1.8px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+  position: relative;
+}
+
+.hero-description {
+  max-width: 490px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 2.4;
+  margin-top: 18px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 15px 23px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .25s;
+}
+
+.primary-btn {
+  color: white;
+  border: none;
+  background: linear-gradient(135deg, #ffa844, #ff8520);
+  box-shadow: 0 10px 25px #ff8a2430;
+}
+
+.secondary-btn {
+  background: white;
+  border: 1px solid #eee7df;
+  color: var(--navy);
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-3px);
+}
+
+.trust-row {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  color: #667083;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trust-row span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.trust-row b {
+  color: var(--orange);
+  font-size: 16px;
+}
+
+/* بخش پنجه */
+
+.paw-stage {
+  min-height: 450px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  isolation: isolate;
+}
+
+.paw-glow {
+  position: absolute;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  background: #ffe6c8;
+  filter: blur(35px);
+  z-index: -2;
+}
+
+.decor {
+  position: absolute;
+  color: #ffc786;
+  font-size: 27px;
+  opacity: .8;
+}
+
+.decor.one {
+  top: 50px;
+  right: 35px;
+}
+
+.decor.two {
+  bottom: 55px;
+  left: 35px;
+}
+
+.paw {
+  width: 365px;
+  height: 365px;
+  position: relative;
+  filter: drop-shadow(0 24px 28px #b95a1724);
+  animation: pawFloat 5s ease-in-out infinite;
+}
+
+.paw button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  border: 3px solid #ffffffb8;
+  color: white;
+  background: linear-gradient(145deg, #ffb34e 0%, #ff8a24 60%, #f77b16 100%);
+  box-shadow: inset 0 4px 9px #ffffff35,
+              0 9px 18px #c56b2530;
+  transition: transform .25s, filter .25s, box-shadow .25s;
+}
+
+.paw button:hover {
+  filter: brightness(1.08);
+  box-shadow: inset 0 4px 9px #ffffff55,
+              0 14px 25px #c56b2545;
+  z-index: 5;
+}
+
+.toe {
+  width: 94px;
+  height: 112px;
+  border-radius: 50%;
+}
+
+.toe .emoji {
+  font-size: 30px;
+  line-height: 1.5;
+}
+
+.toe small,
+.main-pad small {
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.cat {
+  top: 94px;
+  right: 12px;
+  transform: rotate(25deg);
+}
+
+.cat:hover {
+  transform: rotate(25deg) translateY(-7px);
+}
+
+.dog {
+  top: 7px;
+  right: 94px;
+  transform: rotate(8deg);
+}
+
+.dog:hover {
+  transform: rotate(8deg) translateY(-7px);
+}
+
+.bird {
+  top: 7px;
+  left: 94px;
+  transform: rotate(-8deg);
+}
+
+.bird:hover {
+  transform: rotate(-8deg) translateY(-7px);
+}
+
+.rodents {
+  top: 94px;
+  left: 12px;
+  transform: rotate(-25deg);
+}
+
+.rodents:hover {
+  transform: rotate(-25deg) translateY(-7px);
+}
+
+.main-pad {
+  width: 220px;
+  height: 205px;
+  right: 72px;
+  bottom: 5px;
+  border-radius: 48% 48% 43% 43%;
+}
+
+.main-pad .emoji {
+  font-size: 47px;
+  margin-bottom: 3px;
+}
+
+.main-pad strong {
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 3px;
+}
+
+@keyframes pawFloat {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-9px) rotate(1deg); }
+}
+
+/* نوار مزایا */
+
+.benefits {
+  max-width: 1280px;
+  margin: 0 auto 75px;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.benefit {
+  background: white;
+  border: 1px solid #f2ece4;
+  border-radius: 20px;
+  padding: 23px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: .25s;
+}
+
+.benefit:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #19243b0a;
+}
+
+.benefit-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: #fff0df;
+  border-radius: 16px;
+  font-size: 24px;
+}
+
+.benefit h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.benefit p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+/* صفحه محصولات */
+
+.products-section {
+  display: none;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 30px 30px 90px;
+}
+
+.products-section.active {
+  display: block;
+}
+
+.products-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.products-heading h2 {
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.products-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.back-btn {
+  background: white;
+  color: var(--navy);
+  border: 1px solid #eee7df;
+  border-radius: 13px;
+  padding: 12px 18px;
+  font-weight: 700;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #f1ebe4;
+  border-radius: 22px;
+  padding: 18px;
+  transition: .25s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px #18243b0d;
+}
+
+.product-image {
+  min-height: 155px;
+  background: #fff5e9;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-size: 57px;
+  margin-bottom: 17px;
+}
+
+.product-card h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.product-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  gap: 8px;
+}
+
+.product-price {
+  font-size: 13px;
+  font-weight: 900;
+  color: #e87b18;
+}
+
+.add-btn {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 11px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px 6%;
+  text-align: center;
+  font-size: 12px;
+}
+
+footer span {
+  color: var(--orange-light);
+}
+
+.product-image img {width:100%;height:175px;object-fit:contain;display:block}
+.product-card h3 {line-height:1.9;min-height:56px}
+.product-bottom {flex-wrap:wrap}
+.add-btn {display:inline-block;text-decoration:none;text-align:center}
+/* واکنش‌گرایی */
+
+@media (min-width: 1500px) {
+  .hero {
+    padding-top: 65px;
+    padding-bottom: 80px;
+  }
+
+  .paw {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 1000px) {
+  header {
+    padding: 18px 4%;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 35px 4%;
+    gap: 20px;
+  }
+
+  .paw {
+    transform: scale(.85);
+  }
+
+  .benefits {
+    padding: 0 20px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .header-btn {
+    padding: 11px 14px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 35px 6% 45px;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .hero-actions,
+  .trust-row {
+    justify-content: center;
+  }
+
+  .paw-stage {
+    min-height: 350px;
+    overflow: hidden;
+  }
+
+  .paw {
+    transform: scale(.78);
+    transform-origin: center;
+    margin: -35px 0;
+  }
+
+  .benefits {
+    grid-template-columns: 1fr;
+    margin-bottom: 45px;
+  }
+
+  .products-section {
+    padding: 25px 18px 55px;
+  }
+
+  .products-heading h2 {
+    font-size: 20px;
+  }
+
+  .product-grid {
+    gap: 12px;
+  }
+
+  .product-card {
+    padding: 12px;
+  }
+
+  .product-image {
+    min-height: 110px;
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 390px) {
+  .paw {
+    transform: scale(.68);
+  }
+
+  .paw-stage {
+    min-height: 310px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ===== افکت RGB و حرکت‌های نرم پت گوگولی ===== */
+:root {
+  --rgb-a: #ff8a24;
+  --rgb-b: #ff4fa3;
+  --rgb-c: #7c5cff;
+  --rgb-d: #21c9e8;
+}
+@keyframes rgbHue {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+@keyframes rgbGlow {
+  0%, 100% {
+    box-shadow: 0 0 14px #ff8a2455, 0 0 28px #ff4fa322;
+    border-color: #ffb15b;
+  }
+  33% {
+    box-shadow: 0 0 18px #ff4fa366, 0 0 35px #ff4fa333;
+    border-color: #ff4fa3;
+  }
+  66% {
+    box-shadow: 0 0 18px #21c9e866, 0 0 35px #7c5cff33;
+    border-color: #21c9e8;
+  }
+}
+@keyframes floatDecor {
+  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+  50% { transform: translateY(-13px) rotate(12deg) scale(1.12); }
+}
+@keyframes driftGlow {
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: .75; }
+  50% { transform: scale(1.12) translate(-8px, 8px); opacity: 1; }
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(18px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes sparkle {
+  0%, 100% { opacity: .35; }
+  50% { opacity: 1; text-shadow: 0 0 14px currentColor; }
+}
+.logo-icon {
+  animation: rgbGlow 6s linear infinite, floatDecor 4s ease-in-out infinite;
+}
+.paw-glow {
+  animation: driftGlow 5s ease-in-out infinite, rgbHue 18s linear infinite;
+}
+.paw {
+  animation: pawFloat 4.2s ease-in-out infinite, rgbHue 26s linear infinite;
+}
+.paw button {
+  animation: rgbGlow 7s linear infinite;
+}
+.paw button:nth-child(2) { animation-delay: -1.2s; }
+.paw button:nth-child(3) { animation-delay: -2.4s; }
+.paw button:nth-child(4) { animation-delay: -3.6s; }
+.paw button:nth-child(5) { animation-delay: -4.8s; }
+.decor {
+  animation: floatDecor 3.6s ease-in-out infinite, sparkle 2.2s ease-in-out infinite;
+}
+.decor.two { animation-delay: -1.1s; }
+.primary-btn, .header-btn {
+  background-size: 220% 220%;
+  background-image: linear-gradient(120deg, #ffb15b, #ff4fa3, #7c5cff, #21c9e8, #ff8a24);
+  animation: rgbHue 12s linear infinite;
+}
+.benefit {
+  position: relative;
+  overflow: hidden;
+}
+.benefit::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid transparent;
+  pointer-events: none;
+  animation: rgbGlow 8s linear infinite;
+}
+.product-card {
+  animation: cardIn .55s ease both;
+}
+.product-card:nth-child(2) { animation-delay: .08s; }
+.product-card:nth-child(3) { animation-delay: .16s; }
+.product-card:nth-child(4) { animation-delay: .24s; }
+.product-image {
+  animation: rgbHue 24s linear infinite;
+}
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible, a:focus-visible {
+  outline: 3px solid #7c5cff;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-icon, .paw-glow, .paw, .paw button, .decor,
+  .primary-btn, .header-btn, .benefit::after, .product-card, .product-image {
+    animation: none !important;
+  }
+}
+
+
+/* Compact campaign landing, 75vh total homepage */
+html,body{min-height:0}
+body{overflow-x:hidden}
+.topbar{display:none}
+header{height:11vh;min-height:58px;padding:8px 5%;max-width:1280px}
+header nav{display:none}
+.hero{height:64vh;min-height:0;max-width:1280px;padding:8px 5% 16px;margin:0 auto;gap:22px;grid-template-columns:1.1fr 1fr}
+.hero h1{font-size:clamp(22px,2.8vw,40px);line-height:1.65;letter-spacing:0}
+.hero-description{font-size:12px;line-height:2;margin-top:10px}
+.eyebrow{margin-bottom:8px;padding:5px 12px}
+.hero-actions{margin-top:14px;gap:8px}
+.primary-btn,.secondary-btn{padding:10px 14px;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.trust-row{margin-top:14px;gap:12px}
+.paw-stage{min-height:0;height:100%;max-height:100%;overflow:hidden}
+.paw{transform:scale(.72);transform-origin:center;flex-shrink:0}
+.paw-glow{width:270px;height:270px}
+.hero-cat-photo{position:absolute;width:130px;height:96px;display:grid;place-items:center;background:#fff7e6;font-size:2.5rem;border-radius:18px;left:3%;bottom:5%;border:3px solid white;box-shadow:0 8px 24px #18243b24;z-index:3}
+.benefits,footer{display:none}
+.products-section{min-height:75vh;padding-top:24px}
+@media(max-width:700px){
+ header{height:9vh;min-height:52px;flex-wrap:nowrap;padding:5px 5%}
+ .logo{font-size:18px}.logo-icon{width:36px;height:36px;font-size:20px}
+ .header-btn{padding:8px 11px;font-size:11px}
+ .hero{height:66vh;grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);padding:3px 5% 6px;text-align:center;gap:0}
+ .hero h1{font-size:clamp(19px,5vw,27px);line-height:1.5}
+ .hero-description{font-size:11px;line-height:1.7;margin:5px auto 0}
+ .eyebrow{font-size:10px;margin-bottom:4px}
+ .hero-actions{justify-content:center;margin-top:8px;gap:6px}
+ .primary-btn,.secondary-btn{padding:7px 9px;font-size:10px;border-radius:9px}
+ .trust-row{display:none}
+ .paw-stage{min-height:0;height:100%;overflow:hidden}
+ .paw{transform:scale(.55);margin:-65px 0;transform-origin:center}
+ .hero-cat-photo{width:85px;height:64px;bottom:3%;left:5%}
+}
+@media(max-width:390px){.paw{transform:scale(.48)}.hero-description{display:none}}
+
+
+/* Detailed WooCommerce product cards */
+.pg-product-link{display:block;text-decoration:none;color:inherit}
+.pg-product-link:hover h3{color:#e77515}
+.pg-card-cats,.pg-card-brand{font-size:11px;line-height:1.8;color:#667085;margin-top:4px}
+.pg-card-brand{font-weight:750;color:#c26a18}
+.pg-price-stack{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.pg-price-old{text-decoration:line-through;color:#9299a3;font-size:11px}
+.pg-price-new{font-size:14px;font-weight:850;color:#df6517}
+.pg-card-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.pg-card-actions a{font-size:11px;text-decoration:none;border-radius:9px;padding:8px 10px;font-weight:750}
+.pg-view{background:#fff0df;color:#985008}
+.pg-card-actions .pg-buy{background:#f98d21;color:#171d2c}
+.pg-card-actions .pg-unavailable{background:#eee;color:#777;pointer-events:none}
+.pg-expiry.expired{color:#c32929}
+/* Fast purchase controls */
+.pg-filters{margin:12px auto 20px;max-width:1120px;padding:0 12px}
+.pg-subcats{display:flex;gap:8px;overflow-x:auto;padding:8px 0;scrollbar-width:thin}
+.pg-chip{white-space:nowrap;border:1px solid #ffd3a0;background:#fff8f0;color:#9c4b09;padding:8px 13px;border-radius:24px;font:inherit;font-size:12px;cursor:pointer}
+.pg-chip.selected{background:#ff9b32;color:#1e2536;border-color:#ff9b32;font-weight:800}
+.pg-controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.pg-controls label{cursor:pointer}.pg-controls select{padding:9px;border-radius:10px;border:1px solid #ffd3a0;background:white;font:inherit}
+.pg-expiry-note{font-size:11px;color:#9a6b43;margin-top:8px}
+.product-image{position:relative}.pg-sale-badge{position:absolute;top:8px;right:8px;background:#e94d39;color:white;padding:5px 9px;border-radius:12px;font-size:11px;font-weight:800}
+.pg-expiry{display:block;color:#9a6b43;margin:7px 0;font-size:11px}
+/* Loading skeleton */
+.product-grid .loading-label{grid-column:1/-1;text-align:center;color:#d76d12;font-size:13px;font-weight:800;padding:8px}
+.skeleton-card{pointer-events:none;overflow:hidden}
+.sk-image,.sk-line{background:linear-gradient(100deg,#fff0df 10%,#fffaf3 40%,#ffe7ca 60%,#fff0df 90%);background-size:220% 100%;animation:pg-shimmer 1.35s ease-in-out infinite;border-radius:12px}
+.sk-image{height:150px;margin-bottom:18px}.sk-line{height:13px;margin:10px 0}.sk-line.short{width:60%}
+@keyframes pg-shimmer{to{background-position-x:-220%}}
+.pg-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}
+.pg-tag{font-size:10px;font-weight:700;color:#d76d12;background:#fff0df;padding:3px 8px;border-radius:20px}
+@media(prefers-reduced-motion:reduce){.sk-image,.sk-line{animation:none}}
+.pg-out-stock{position:absolute;left:8px;top:8px;background:#555b65;color:white;padding:5px 10px;border-radius:12px;font-size:11px;z-index:2}
+.product-image img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.product-image{overflow:hidden;background:#fff}
+
+body,button,select,input{font-family:GoogooliVariable,system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif}
+/* v1.7 progressive browsing */
+.pg-heading-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pg-restart-btn,.pg-clear-filters,#pg-load-more{border:1px solid #ffca8a;background:#fff2df;color:#854000;border-radius:12px;padding:10px 15px;font:inherit;font-size:12px;font-weight:850;cursor:pointer}
+.pg-restart-btn{background:#18243b;color:white;border-color:#18243b}
+.pg-clear-filters:hover,#pg-load-more:hover{background:#ffcf90}
+.pg-catalog-meta{max-width:1120px;margin:12px auto;padding:0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#606a77;font-size:12px}
+.pg-tip{color:#ba680d}.pg-load-footer{text-align:center;margin:22px auto 36px;padding:0 12px}
+#pg-load-more{display:inline-flex;justify-content:center;min-width:220px;background:#ffad48;color:#18243b}
+#pg-load-more[hidden]{display:none}#pg-load-more:disabled{opacity:.6;cursor:wait}
+.pg-cart-note{max-width:550px;margin:12px auto;font-size:11px;color:#677182;line-height:1.8}
+.pg-no-results{grid-column:1/-1;text-align:center;padding:26px 10px;color:#8e5e20}
+@media(max-width:600px){.pg-heading-actions{gap:6px}.pg-restart-btn,.pg-clear-filters{font-size:11px;padding:8px 10px}.pg-catalog-meta{font-size:11px}}
+
+/* v2.7.34: feedback, large touch targets and compact catalog information. */
+.pg-repeat-note{margin:12px auto 18px;max-width:1100px;padding:12px 16px;border:1px solid #f4d59e;background:#fff6e6;color:#7f4a08;border-radius:13px;font-size:13px;line-height:1.9}
+.pg-repeat-note[hidden]{display:none!important}
+.pg-heading-actions button,.pg-controls button,.pg-load-footer button{min-height:44px}
+@media(max-width:600px){.pg-catalog-meta{flex-wrap:wrap;gap:8px}.pg-repeat-note{margin-inline:14px}}
+@media(prefers-reduced-motion:reduce){.product-card,.primary-btn,.secondary-btn{transition:none!important}}
+/* 2.7.58: restart/reset controls are parked, never interactable. */
+#start-shopping[hidden], .pg-restart-btn[hidden], #pg-shopping-reset-modal[hidden] { display:none!important; }
+</style>
+<style>
+.pg-reset-modal[hidden]{display:none!important}.pg-reset-modal{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;padding:20px;direction:rtl}
+.pg-reset-modal__backdrop{position:absolute;inset:0;background:#102038ab;backdrop-filter:blur(5px)}
+.pg-reset-modal__panel{position:relative;width:min(100%,460px);padding:25px;background:#fffdfa;border:1px solid #efd7b5;border-radius:23px;box-shadow:0 25px 55px #10192955;display:grid;gap:12px;color:#18243b}
+.pg-reset-modal__panel h2{font-size:21px;margin:0;font-weight:900}.pg-reset-modal__panel p{margin:0;font-size:13px;line-height:2;color:#5e6776}
+.pg-reset-modal__panel button{border:0;background:#18243b;color:#fff;border-radius:12px;font-family:inherit;font-weight:800;font-size:13px;min-height:45px;padding:11px;cursor:pointer}
+.pg-reset-modal__panel button.pg-reset-modal__danger{background:#b52839}.pg-reset-modal__panel button.pg-reset-modal__cancel{background:#fff0df;color:#674026}
+.pg-reset-modal__panel button:focus-visible{outline:3px solid #ffc658;outline-offset:2px}.pg-reset-modal__panel button:disabled{opacity:.5;cursor:wait}
+.pg-reset-modal__panel small{color:#b52839;line-height:1.8}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  🐾 دنیای دوست‌داشتنی حیوانات، فقط در پت گوگولی
+</div>
+
+<header>
+  <a class="logo" href="#" onclick="goHome(); return false;">
+    <div class="logo-icon">🐾</div>
+    پت <span>گوگولی</span>
+  </a>
+
+  <button class="header-btn" id="start-shopping" onclick="showShoppingReset()" hidden disabled aria-hidden="true" tabindex="-1">
+    شروع خرید ←
+  </button>
+</header>
+
+<main id="home">
+  <section class="hero" id="categories">
+
+    <div class="hero-content">
+      <div class="eyebrow"><i></i> به پت گوگولی خوش آمدید</div>
+
+      <h1>به پت گوگولی خوش آمدید:<br><span>جایی که عشق به حیوانات آغاز می‌شود!</span></h1>
+
+      <p class="hero-description">
+        هر چیزی که دوست کوچولوی تو برای زندگی شادتر لازم داره،
+        توی دنیای پت گوگولی منتظرشه. روی پنجه بزن و وارد دنیای موردعلاقه‌ات شو!
+      </p>
+
+      <div class="hero-actions">
+        <button class="primary-btn" onclick="openCategory('cat')">
+          کشف محصولات 🐾
+        </button>
+        <button class="secondary-btn" onclick="openCategory('campaign')">دیدن محصولات کمپین</button>
+        <a class="secondary-btn" href="/وبلاگ/" target="_top" rel="noopener">📚 وبلاگ پت گوگولی</a>
+      </div>
+
+      <div class="trust-row">
+        <span><b>✦</b> انتخاب راحت محصولات</span>
+        <span><b>♡</b> مخصوص دوست‌های پشمالو</span>
+      </div>
+    </div>
+
+    <div class="paw-stage">
+      <div class="paw-glow"></div>
+      <span class="hero-cat-photo" aria-hidden="true">🐱</span>
+      <span class="decor one">✦</span>
+      <span class="decor two">✧</span>
+
+      <div class="paw">
+        <button class="toe cat" onclick="openCategory('cat')" aria-label="محصولات گربه">
+          <span class="emoji">🐱</span>
+          <small>گربه</small>
+        </button>
+
+        <button class="toe dog" onclick="openCategory('dog')" aria-label="محصولات سگ">
+          <span class="emoji">🐶</span>
+          <small>سگ</small>
+        </button>
+
+        <button class="toe bird" onclick="openCategory('bird')" aria-label="محصولات پرنده">
+          <span class="emoji">🐦</span>
+          <small>پرنده</small>
+        </button>
+
+        <button class="toe rodents" onclick="openCategory('rodents')" aria-label="محصولات جوندگان">
+          <span class="emoji">🐹</span>
+          <small>جوندگان</small>
+        </button>
+
+        <button class="main-pad" onclick="openCategory('toys')" aria-label="اسباب‌بازی حیوانات">
+          <span class="emoji">🧸</span>
+          <strong>اسباب‌بازی‌ها</strong>
+          <small>وقت بازی و شادی!</small>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits" id="benefits">
+    <div class="benefit">
+      <div class="benefit-icon">🐾</div>
+      <div>
+        <h3>دسته‌بندی راحت</h3>
+        <p>محصولات دوست کوچولوت رو سریع پیدا کن.</p>
+      </div>
+    </div>
+
+    <div class="benefit">
+      <div class="benefit-icon">💛</div>
+      <div>
+        <h3>انتخاب با عشق</h3>
+        <p>برای دوست‌های دوست‌داشتنی ما.</p>
+      </div>
+    </div>
+
+    <div class="benefit">
+      <div class="benefit-icon">🎁</div>
+      <div>
+        <h3>دنیای متنوع محصولات</h3>
+        <p>از خوراکی گرفته تا وسایل بازی.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="products-section" id="products">
+  <div class="products-heading">
+    <div>
+      <h2 id="category-title">محصولات</h2>
+      <p id="category-description">محصولات موردعلاقه دوست کوچولوت</p>
+    </div>
+    <div class="pg-heading-actions"><button class="pg-restart-btn" onclick="showShoppingReset()" hidden disabled aria-hidden="true" tabindex="-1">شروع خرید ←</button><button class="back-btn" onclick="goHome()">→ بازگشت</button></div>
+  </div>
+
+  <div class="pg-filters" aria-label="فیلتر محصولات">
+   <div class="pg-subcats" id="pg-subcats"></div>
+   <div class="pg-controls"><label><input type="checkbox" id="pg-discount"> 🔥 فقط تخفیف‌دارها</label>
+   <select id="pg-expiry-month" aria-label="ماه دقیق انقضا"><option value="">تمام ماه‌های انقضا</option></select> <select id="pg-expiry-filter" aria-label="فیلتر تاریخ انقضا"><option value="all">همه تاریخ‌ها</option><option value="near">انقضا تا ۳ ماه آینده</option><option value="long">ماندگاری حداقل ۶ ماه</option></select> <select id="pg-sort" aria-label="مرتب‌سازی"><option value="variety">تنوع بیشتر (پیشنهادی)</option><option value="newest">جدیدترین محصولات</option><option value="popular">پرفروش‌ترین</option><option value="price_asc">ارزان‌ترین</option><option value="price_desc">گران‌ترین</option><option value="discount">بیشترین تخفیف</option><option value="expiry">نزدیک‌ترین تاریخ انقضا</option></select><button type="button" id="pg-clear-filters" class="pg-clear-filters">پاک‌کردن فیلترها</button></div>
+   <p class="pg-expiry-note" id="pg-expiry-note" hidden>تاریخ انقضا از ویژگی «تاریخ انقضاء» ووکامرس خوانده می‌شود. محصولات بدون تاریخ در مرتب‌سازی انقضا نمایش داده نمی‌شوند.</p>
+  </div>
+  <div class="pg-catalog-meta"><span id="pg-catalog-count" aria-live="polite"></span><span class="pg-tip">برای دیدن کالاهای بیشتر، به پایین اسکرول کن ↓</span></div>
+  <p id="pg-repeat-note" class="pg-repeat-note" role="status" aria-live="polite" hidden></p>
+  <div class="product-grid" id="product-grid"></div>
+  <div class="pg-load-footer"><button id="pg-load-more" type="button" hidden>نمایش محصولات بیشتر ↓</button><p class="pg-cart-note">سبد خرید شما هنگام مرور و انتخاب محصولات محفوظ می‌ماند.</p></div>
+</section>
+
+<div id="pg-shopping-reset-modal" class="pg-reset-modal" hidden inert role="dialog" aria-modal="true" aria-labelledby="pg-reset-title">
+  <div class="pg-reset-modal__backdrop" onclick="closeShoppingReset()"></div>
+  <div class="pg-reset-modal__panel">
+    <h2 id="pg-reset-title">🐾 شروع دوباره خرید</h2>
+    <p>مرتب‌سازی، فیلترها و تاریخچه نمایش محصولات پاک می‌شوند و انتخاب‌ها از اول آغاز می‌شود.</p>
+    <button type="button" onclick="resetShoppingSession(false)">شروع دوباره با حفظ سبد خرید</button>
+    <button type="button" class="pg-reset-modal__danger" onclick="resetShoppingSession(true)">خالی کردن سبد و شروع دوباره</button>
+    <button type="button" class="pg-reset-modal__cancel" onclick="closeShoppingReset()">انصراف</button>
+    <small id="pg-reset-feedback" role="status" aria-live="polite"></small>
+  </div>
+</div>
+
+<footer>
+  <strong>پت <span>گوگولی</span></strong>
+  <p style="margin-top:10px; color:#c3cad5;">
+    عشق به حیوانات از گوگولی شروع میشه! 🐾
+  </p>
+</footer>
+
+<script>
+/* Petgoogooli Home Builder 2.7.34 — discovery with reliable paging and IndexedDB. */
+const categories = {
+ cat:{title:'دنیای گربه‌ها 🐱',description:'محصولات گربه'},
+ dog:{title:'دنیای سگ‌ها 🐶',description:'محصولات سگ'},
+ bird:{title:'دنیای پرنده‌ها 🐦',description:'محصولات پرنده'},
+ rodents:{title:'دنیای جوندگان 🐹',description:'محصولات جوندگان'},
+ toys:{title:'دنیای اسباب‌بازی‌ها 🧸',description:'اسباب‌بازی‌های حیوانات'},
+ campaign:{title:'🔥 کمپین گوگولی',description:'محصولات منتخب جشنواره'}
+};
+const pgApi='/wp-json/pgg-home/v1/discovery/';
+const groupRoot={cat:17,dog:15,bird:18,rodents:2111};
+const defaults=()=>({subcat:0,discount:false,sort:'variety',expiryFilter:'all',expiryMonth:''});
+let activeGroup='cat',activeSubcat=0,requestId=0,categoryInterest={},prefs={},seen=new Set();
+let sessionSeed=0,nextPage=1,hasMore=false,sourceHasMore=false,loading=false,shown=new Set(),io=null;
+let repeatBuffer=[],repeatIds=new Set(),pendingController=null,loadError=false;
+let loadedTotal=0,groupCategoryList=null,dbConnection=null;
+function randomSeed(){try {const a=new Uint32Array(1);crypto.getRandomValues(a);return (a[0] & 0x7fffffff)||1;}catch(e){return (Date.now() & 0x7fffffff)||1;}}
+function openStorage(){
+ if (!('indexedDB' in window))return Promise.resolve(null);
+ return new Promise(resolve=>{
+  try{
+   const request=indexedDB.open('petgoogooli-dynamic-discovery',1);
+   request.onupgradeneeded=()=>{
+    const db=request.result;
+    if(!db.objectStoreNames.contains('state'))db.createObjectStore('state',{keyPath:'key'});
+    if(!db.objectStoreNames.contains('seen'))db.createObjectStore('seen',{keyPath:'id'});
+   };
+   request.onsuccess=()=>resolve(request.result);
+   request.onerror=()=>resolve(null);request.onblocked=()=>resolve(null);
+  }catch(e){resolve(null)}
+ });
+}
+function storageAction(store,mode,fn){
+ return new Promise(resolve=>{
+  if(!dbConnection)return resolve(null);
+  try{
+   const tx=dbConnection.transaction(store,mode);const req=fn(tx.objectStore(store));
+   let answer=null;
+   if(req){req.onsuccess=()=>{answer=req.result};req.onerror=()=>resolve(null)}
+   tx.oncomplete=()=>resolve(answer);tx.onerror=()=>resolve(null);tx.onabort=()=>resolve(null);
+  }catch(e){resolve(null)}
+ });
+}
+const getState=key=>storageAction('state','readonly',store=>store.get(key));
+const putState=(key,value)=>storageAction('state','readwrite',store=>store.put({key,value}));
+const putSeen=id=>storageAction('seen','readwrite',store=>store.put({id,at:Date.now()}));
+function loadSeen(){return new Promise(resolve=>{
+ if(!dbConnection)return resolve([]);
+ try{
+  const req=dbConnection.transaction('seen','readonly').objectStore('seen').getAll();
+  req.onsuccess=()=>resolve(req.result||[]);req.onerror=()=>resolve([]);
+ }catch(e){resolve([])}
+});}
+const ready=(async()=>{
+ dbConnection=await openStorage();
+ const [stored,storedSeen]=await Promise.all([getState('session'),loadSeen()]);
+ if(stored?.value && typeof stored.value==='object' && Date.now()-(stored.value.updated||0)<7*86400000){
+  sessionSeed=Number(stored.value.seed)||randomSeed();
+  prefs=stored.value.prefs&&typeof stored.value.prefs==='object'?stored.value.prefs:{};
+  seen=new Set(storedSeen.map(x=>Number(x.id)).filter(Boolean));
+ }else{
+  sessionSeed=randomSeed();prefs={};seen=new Set();
+  await storageAction('seen','readwrite',s=>s.clear());
+  await putState('session',{seed:sessionSeed,prefs,updated:Date.now()});
+ }
+})().catch(()=>{sessionSeed=randomSeed();prefs={};seen=new Set()});
+function uiElements(){return {sort:document.getElementById('pg-sort'),discount:document.getElementById('pg-discount'),month:document.getElementById('pg-expiry-month'),expiry:document.getElementById('pg-expiry-filter')};}
+function readFilters(){const {sort,discount,month,expiry}=uiElements();return {subcat:activeSubcat,discount:discount.checked,sort:sort.value,expiryFilter:expiry.value,expiryMonth:month.value};}
+async function saveFilters(){prefs[activeGroup]=readFilters();await putState('session',{seed:sessionSeed,prefs,updated:Date.now()});}
+function applyFilters(state){const p={...defaults(),...(state||{})},ui=uiElements();
+ activeSubcat=Number(p.subcat)||0;
+ ui.discount.checked=Boolean(p.discount);
+ ui.sort.value=[...ui.sort.options].some(x=>x.value===p.sort)?p.sort:'variety';
+ ui.expiry.value=[...ui.expiry.options].some(x=>x.value===p.expiryFilter)?p.expiryFilter:'all';
+ ui.month.value=p.expiryMonth||'';
+ document.getElementById('pg-expiry-note').hidden=ui.sort.value!=='expiry';
+}
+async function loadExpiryMonths(){
+ try{
+  const res=await fetch(pgApi+'expiry-months',{credentials:'same-origin'});
+  if(!res.ok)return;
+  const months=await res.json(),select=document.getElementById('pg-expiry-month');
+  months.forEach(item=>{
+   const opt=document.createElement('option');opt.value=item.month;
+   opt.textContent=item.month+' — '+Number(item.count).toLocaleString('fa-IR')+' کالا';select.append(opt);
+  });
+ }catch(e){}
+}
+let monthsReady=loadExpiryMonths();
+async function loadSubcategories(key,version){
+ const holder=document.getElementById('pg-subcats');holder.replaceChildren();
+ try{
+  if(!groupCategoryList){const res=await fetch(pgApi+'categories');if(!res.ok)throw Error();groupCategoryList=await res.json();}
+  if(key!==activeGroup || version!==requestId)return;
+  const all=groupCategoryList;
+  const roots=key==='toys'?all.filter(x=>['cat-toys','dog-toys'].includes(x.slug)).map(x=>x.id):key==='campaign'?[]:[groupRoot[key]];
+  const candidates=key==='campaign'?[]:all.filter(x=>x.count>0&&roots.some(root=>x.parent===root));
+  const found=activeSubcat===0 || candidates.some(x=>x.id===activeSubcat);
+  if(!found){activeSubcat=0;await saveFilters();}
+  [{id:0,name:'همه محصولات'},...candidates].forEach(c=>{
+   const btn=document.createElement('button');btn.type='button';btn.className='pg-chip'+(activeSubcat===c.id?' selected':'');
+   btn.textContent=c.name;btn.setAttribute('aria-pressed',String(activeSubcat===c.id));
+   btn.onclick=()=>{
+    activeSubcat=c.id;holder.querySelectorAll('button').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});
+    btn.classList.add('selected');btn.setAttribute('aria-pressed','true');saveFilters();loadProducts(true);
+   };holder.append(btn);
+  });
+ }catch(e){if(key===activeGroup)holder.textContent='';}
+}
+function goHome(){requestId++;if(pendingController){pendingController.abort();pendingController=null;}if(io){io.disconnect();io=null;}
+ document.getElementById('home').style.display='';document.getElementById('products').classList.remove('active');
+}
+const pgShoppingResetEnabled=false; // Temporary: preserve every current WooCommerce cart.
+let modalOpener=null;
+function showShoppingReset(){
+ if(!pgShoppingResetEnabled)return;
+ modalOpener=document.activeElement;
+ const modal=document.getElementById('pg-shopping-reset-modal');
+ modal.hidden=false;
+ document.getElementById('pg-reset-feedback').textContent='';
+ modal.querySelector('button').focus();
+}
+function closeShoppingReset(){document.getElementById('pg-shopping-reset-modal').hidden=true; if(modalOpener && typeof modalOpener.focus==='function')modalOpener.focus();}
+document.getElementById('pg-shopping-reset-modal').addEventListener('keydown',e=>{
+ const modal=e.currentTarget;
+ if(e.key==='Escape'){e.preventDefault();closeShoppingReset();return;}
+ if(e.key!=='Tab')return;
+ const elements=[...modal.querySelectorAll('button:not([disabled])')];
+ if(!elements.length)return;
+ if(e.shiftKey && document.activeElement===elements[0]){e.preventDefault();elements[elements.length-1].focus();}
+ else if(!e.shiftKey && document.activeElement===elements[elements.length-1]){e.preventDefault();elements[0].focus();}
+});
+async function resetWooCartExplicitly(){
+ if(!pgShoppingResetEnabled)throw Error("شروع دوباره خرید غیرفعال است");
+ const tokenResponse=await fetch(pgApi+'shopping-reset-token',{credentials:'same-origin',cache:'no-store'});
+ if(!tokenResponse.ok)throw Error('توکن سبد در دسترس نیست');
+ const data=await tokenResponse.json();
+ if(!data || !data.nonce)throw Error('توکن نامعتبر است');
+ const params=new URLSearchParams({action:'pgg_home_discovery_clear_cart',nonce:data.nonce});
+ const clearResponse=await fetch('/wp-admin/admin-ajax.php',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:params.toString()});
+ const result=await clearResponse.json();
+ if(!clearResponse.ok || !result.success)throw Error(result?.data?.message||'سبد خالی نشد');
+}
+async function resetShoppingSession(clearCart){
+ if(!pgShoppingResetEnabled)return;
+ const modal=document.getElementById('pg-shopping-reset-modal');
+ const buttons=modal.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);
+ const feedback=document.getElementById('pg-reset-feedback');feedback.textContent='';
+ try{
+  if(clearCart){
+   if(!window.confirm('تمام کالاهای سبد خرید ووکامرس حذف شوند؟ این عملیات برگشت‌پذیر نیست.'))return;
+   await resetWooCartExplicitly();
+   if(window.parent && window.parent!==window){window.parent.postMessage({type:'pgg-home-discovery-cart-cleared'},window.location.origin)}
+  }
+  await startShopping();
+  closeShoppingReset();
+ }catch(e){feedback.textContent=e?.message||'بازنشانی انجام نشد. دوباره تلاش کنید.';}
+ finally{buttons.forEach(b=>b.disabled=false)}
+}
+async function startShopping(){
+ if(!pgShoppingResetEnabled)return;
+ // Reset only browser IndexedDB; the WC basket never changes unless explicitly confirmed above.
+ requestId++;if(pendingController){pendingController.abort();pendingController=null;}if(io){io.disconnect();io=null;}
+ const startBtn=document.getElementById('start-shopping');startBtn.disabled=true;
+ try{
+  await ready;
+  prefs={};seen.clear();sessionSeed=randomSeed();categoryInterest={};
+  await Promise.all([storageAction('seen','readwrite',store=>store.clear()),putState('session',{seed:sessionSeed,prefs,updated:Date.now()})]);
+  await openCategory('cat',true);
+ }finally{startBtn.disabled=false;}
+}
+async function openCategory(key,forceDefault=false){
+ const category=categories[key];if(!category)return;
+ await Promise.all([ready,monthsReady]);
+ categoryInterest[key]=(categoryInterest[key]||0)+1;
+ activeGroup=key;
+ applyFilters(forceDefault?defaults():prefs[key]);
+ const version=++requestId;
+ document.getElementById('home').style.display='none';
+ document.getElementById('products').classList.add('active');
+ document.getElementById('category-title').textContent=category.title;
+ document.getElementById('category-description').textContent=category.description;
+ document.getElementById('pg-expiry-note').hidden=document.getElementById('pg-sort').value!=='expiry';
+ await loadSubcategories(key,version);
+ if(version!==requestId)return;
+ await loadProducts(true);
+}
+async function clearFilters(){applyFilters(defaults());await saveFilters();
+ await loadSubcategories(activeGroup,requestId);await loadProducts(true);
+}
+function skeleton(grid){
+ const label=document.createElement('p');label.className='loading-label';label.textContent='🐾 داریم محصولات بیشتری رو آماده می‌کنیم…';grid.append(label);
+ for(let i=0;i<6;i++){const sk=document.createElement('div');sk.className='product-card skeleton-card';sk.setAttribute('aria-hidden','true');sk.innerHTML='<div class="sk-image"></div><div class="sk-line"></div><div class="sk-line short"></div><div class="sk-line"></div>';grid.append(sk)}
+ return ()=>{label.remove();grid.querySelectorAll('.skeleton-card').forEach(x=>x.remove())};
+}
+function cardFor(product){
+ const card=document.createElement('article');card.className='product-card';
+ const link=document.createElement('a');link.className='pg-product-link';link.href=product.url;link.target='_top';
+ const box=document.createElement('div');box.className='product-image';
+ if(product.image){const img=document.createElement('img');img.src=product.image;img.alt=product.name;img.loading='lazy';box.append(img);}else{box.textContent='🐾'}
+ if(!product.in_stock){const out=document.createElement('span');out.className='pg-out-stock';out.textContent='ناموجود';box.append(out);}
+ if(product.discount_percent){const badge=document.createElement('span');badge.className='pg-sale-badge';badge.textContent='-'+product.discount_percent+'٪';box.append(badge)}
+ const title=document.createElement('h3');title.textContent=product.name;link.append(box,title);card.append(link);
+ if(product.categories?.length){const x=document.createElement('div');x.className='pg-card-cats';x.textContent=product.categories.slice(0,3).join('، ');card.append(x)}
+ if(product.brands?.length){const x=document.createElement('div');x.className='pg-card-brand';x.textContent='برند: '+product.brands.join('، ');card.append(x)}
+ if(product.expiry_date){const x=document.createElement('small');x.className='pg-expiry'+(product.expiry_status==='expired'?' expired':'');x.textContent='تاریخ انقضا: '+product.expiry_date+(product.expiry_status==='expired'?' (منقضی‌شده)':product.expiry_status==='near'?' (نزدیک)':'');card.append(x)}
+ if(product.tags?.length){const ts=document.createElement('div');ts.className='pg-tags';product.tags.slice(0,3).forEach(t=>{const x=document.createElement('span');x.className='pg-tag';x.textContent=t;ts.append(x)});card.append(ts)}
+ const prices=document.createElement('div');prices.className='pg-price-stack';
+ if(product.regular_price_text){const old=document.createElement('del');old.className='pg-price-old';old.textContent=product.regular_price_text;prices.append(old)}
+ const price=document.createElement('strong');price.className='pg-price-new';price.textContent=product.sale_price_text||product.price_text;prices.append(price);
+ const bottom=document.createElement('div');bottom.className='product-bottom';bottom.append(prices);card.append(bottom);
+ const actions=document.createElement('div');actions.className='pg-card-actions';
+ const view=document.createElement('a');view.href=product.url;view.target='_top';view.className='pg-view';view.textContent='مشاهده محصول';actions.append(view);
+ const buy=document.createElement('a');buy.href=product.add_to_cart_url||product.url;buy.target='_top';buy.className=product.add_to_cart_url?'pg-buy':(product.in_stock?'pg-view':'pg-unavailable');buy.textContent=product.add_to_cart_url?'افزودن به سبد':(product.in_stock?'انتخاب گزینه‌ها':'ناموجود');actions.append(buy);
+ card.append(actions);return card;
+}
+function updateLoadUI(){
+ const btn=document.getElementById('pg-load-more'),info=document.getElementById('pg-catalog-count');
+ btn.hidden=!hasMore;
+ btn.disabled=loading;
+ btn.textContent=loading?'در حال دریافت…':(loadError?'تلاش دوباره برای دریافت محصولات ↻':'نمایش محصولات بیشتر ↓');
+ info.textContent=loadedTotal?`از ${loadedTotal.toLocaleString('fa-IR')} محصول، ${shown.size.toLocaleString('fa-IR')} مورد نمایش داده شد`:'هنوز محصولی در این فیلتر پیدا نشد';
+}
+async function loadProducts(reset=true){
+ if(!reset){return loadMore();}
+ const version=++requestId;
+ if(pendingController){pendingController.abort();pendingController=null;}
+ if(io){io.disconnect();io=null;}
+ loading=false;nextPage=1;sourceHasMore=true;hasMore=true;shown=new Set();loadedTotal=0;
+ repeatBuffer=[];repeatIds=new Set();loadError=false;
+ document.getElementById('pg-repeat-note').hidden=true;
+ const grid=document.getElementById('product-grid');grid.replaceChildren();
+ updateLoadUI();await loadMore(version,true);
+}
+async function loadMore(requiredVersion=requestId,isInitial=false){
+ if(loading || !hasMore || requiredVersion!==requestId)return;
+ loading=true;loadError=false;
+ const grid=document.getElementById('product-grid'),clearSkeleton=skeleton(grid);
+ updateLoadUI();
+ const found=[];
+ let replayCount=0;
+ try{
+  // Traverse up to five consecutive pages, prioritizing products unseen in this browser.
+  // Keep seen products in a bounded second-pass queue so no catalog items disappear.
+  for(let attempts=0;attempts<5 && sourceHasMore && found.length<(isInitial?16:12);attempts++){
+   const f=readFilters();
+   const params=new URLSearchParams({group:activeGroup,category_id:String(f.subcat),sort:f.sort,
+    expiry_filter:f.expiryFilter,expiry_month:f.expiryMonth,discount:f.discount?'1':'0',
+    page:String(nextPage),per_page:'24',seed:String(sessionSeed)});
+   const controller=new AbortController();pendingController=controller;
+   const res=await fetch(pgApi+'products?'+params,{credentials:'same-origin',cache:'no-store',signal:controller.signal});
+   if(!res.ok)throw new Error('HTTP '+res.status);
+   const data=await res.json();
+   if(requiredVersion!==requestId)return;
+   loadedTotal=Number(data.total)||0;nextPage+=1;sourceHasMore=Boolean(data.has_more);
+   const items=Array.isArray(data.items)?data.items:[];
+   for(const item of items){
+    const id=Number(item.id);
+    if(!id || shown.has(id) || found.some(p=>Number(p.id)===id))continue;
+    if(!seen.has(id))found.push(item);
+    else if(!repeatIds.has(id)){
+     repeatIds.add(id);repeatBuffer.push(item);
+    }
+   }
+  }
+  if(requiredVersion!==requestId)return;
+  // Only once the unseen catalogue is exhausted, allow a second pass.
+  // Replayed products are distinct within the current grid, even across groups.
+  if(!sourceHasMore){
+   while(found.length<24 && repeatBuffer.length){
+    const item=repeatBuffer.shift(),id=Number(item.id);
+    repeatIds.delete(id);
+    if(shown.has(id) || found.some(p=>Number(p.id)===id))continue;
+    found.push(item);replayCount++;
+   }
+  }
+  hasMore=sourceHasMore || repeatBuffer.length>0;
+  clearSkeleton();
+  grid.querySelectorAll('.pg-no-results').forEach(x=>x.remove());
+  if(!found.length && !shown.size){
+   const p=document.createElement('p');p.className='pg-no-results';
+   p.textContent=loadedTotal?'در حال بررسی سایر محصولات برای نمایش موارد جدید…':'محصولی مطابق این فیلتر پیدا نشد. فیلترها را تغییر بده.';
+   grid.append(p);
+  }
+  for(const p of found){
+   const id=Number(p.id);
+   if(shown.has(id))continue;
+   shown.add(id);seen.add(id);grid.append(cardFor(p));
+  }
+  if(replayCount){
+   const note=document.getElementById('pg-repeat-note');
+   note.hidden=false;note.textContent='محصولات جدید این فیلتر تمام شده‌اند؛ برای انتخاب بیشتر، بعضی کالاهای قبلاً دیده‌شده دوباره نمایش داده می‌شوند.';
+  }
+  // One IndexedDB write transaction per page instead of per card.
+  if(dbConnection && found.length){try{
+   const tx=dbConnection.transaction('seen','readwrite');
+   for(const p of found)tx.objectStore('seen').put({id:Number(p.id),at:Date.now()});
+  }catch(e){}}
+ }catch(e){
+  if(requiredVersion===requestId && e?.name!=='AbortError'){
+   clearSkeleton();loadError=true;hasMore=true;
+   grid.querySelectorAll('.pg-no-results').forEach(x=>x.remove());
+   const p=document.createElement('p');p.className='pg-no-results';
+   p.textContent='ارتباط با فروشگاه برقرار نشد. برای ادامه، دکمه تلاش دوباره را بزن.';
+   grid.append(p);
+  }
+ }finally{
+  if(requiredVersion===requestId){pendingController=null;loading=false;updateLoadUI();observeMore();}
+ }
+}
+function observeMore(){
+ if(io){io.disconnect();io=null;}
+ const btn=document.getElementById('pg-load-more');
+ // Avoid infinite automatic retries when the REST endpoint is temporarily unavailable.
+ if(!hasMore || loadError || !('IntersectionObserver' in window))return;
+ io=new IntersectionObserver(entries=>{
+  if(entries.some(x=>x.isIntersecting) && !loading && hasMore && !loadError){loadMore();}
+ },{rootMargin:'200px 0px'});
+ io.observe(btn);
+}
+function filtersChanged(){saveFilters();loadProducts(true);}
+document.getElementById('pg-discount').addEventListener('change',filtersChanged);
+document.getElementById('pg-expiry-filter').addEventListener('change',filtersChanged);
+document.getElementById('pg-expiry-month').addEventListener('change',filtersChanged);
+document.getElementById('pg-sort').addEventListener('change',()=>{
+ document.getElementById('pg-expiry-note').hidden=document.getElementById('pg-sort').value!=='expiry';filtersChanged();
+});
+document.getElementById('pg-load-more').addEventListener('click',()=>loadMore());
+document.getElementById('pg-clear-filters').addEventListener('click',clearFilters);
+</script>
+
+</body>
+</html>

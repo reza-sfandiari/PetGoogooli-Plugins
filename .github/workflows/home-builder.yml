@@ -1,0 +1,40 @@
+name: Home Builder checks and ZIP
+
+on:
+  pull_request:
+    paths:
+      - 'plugins/pgg-home-builder/**'
+      - '.github/workflows/home-builder.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'plugins/pgg-home-builder/**'
+      - '.github/workflows/home-builder.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check PHP syntax (PHP 7.4)
+        run: |
+          docker run --rm -v "$PWD:/source:ro" -w /source php:7.4-cli sh -ec '
+            find plugins/pgg-home-builder -type f -name "*.php" -print0 | xargs -0 -r -n1 php -l
+          '
+      - name: Check JavaScript syntax
+        run: find plugins/pgg-home-builder -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
+      - name: Make WordPress installer
+        working-directory: plugins
+        run: zip -qr ../pgg-home-builder.zip pgg-home-builder && unzip -tq ../pgg-home-builder.zip
+      - name: Attach installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: pgg-home-builder-install
+          path: pgg-home-builder.zip
+          if-no-files-found: error

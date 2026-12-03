@@ -1,0 +1,512 @@
+/* v2.7.77 — scoped ONLY to Elementor Woodmart product cards enhanced by JS.
+   No global .wd-product/.pgg-home overrides and no new font assets. */
+.elementor .wd-product.pgg-wdb-card{
+  min-width:0!important;overflow:visible!important;direction:rtl;
+  font-family:inherit!important;
+}
+.elementor .wd-product.pgg-wdb-card>.product-wrapper{
+  display:flex!important;flex-direction:column!important;height:100%!important;
+  overflow:hidden!important;min-width:0!important;position:relative!important;
+  border:1px solid #eadcc9!important;border-radius:18px!important;
+  background:#fff!important;box-shadow:0 4px 15px rgba(54,39,23,.055)!important;
+  transition:border-color .18s,box-shadow .18s;
+}
+.elementor .wd-product.pgg-wdb-card>.product-wrapper:hover{
+  border-color:#e1bd89!important;box-shadow:0 10px 22px rgba(54,39,23,.09)!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-element-top.pgg-home__card-media{
+  box-sizing:border-box!important;display:block!important;position:relative!important;
+  width:100%!important;min-width:0!important;aspect-ratio:1/1!important;
+  padding:8px!important;margin:0!important;overflow:hidden!important;
+  background:linear-gradient(140deg,#fff7e8,#faf7f0)!important;border-radius:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-img{
+  position:relative!important;display:block!important;width:100%!important;height:100%!important;
+  padding:0!important;margin:0!important;border:0!important;overflow:hidden!important;
+  background:transparent!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-img>img,
+.elementor .wd-product.pgg-wdb-card .product-element-top .wd-product-grid-slider img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:100%!important;max-height:100%!important;object-fit:contain!important;
+  padding:3px!important;margin:0!important;border-radius:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-element-top .wd-product-grid-slider{
+  inset:0!important;width:100%!important;height:100%!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-element-top .product-labels{
+  z-index:5!important;top:8px!important;right:8px!important;left:auto!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-labels .pgg-wdb-original-sale{display:none!important}
+.elementor .wd-product.pgg-wdb-card .product-labels .attribute-label{font-size:10px!important;line-height:1.4!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-sale{
+  display:inline-block!important;position:absolute!important;z-index:6!important;top:9px!important;left:9px!important;
+  right:auto!important;bottom:auto!important;border-radius:9px!important;padding:6px 9px!important;
+  background:#d94031!important;color:#fff!important;font-family:inherit!important;font-weight:800!important;font-size:11px!important;line-height:1.35!important;
+  box-shadow:0 2px 8px rgba(67,28,12,.15);
+}
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details{
+  position:relative!important;display:flex!important;flex:1 1 auto!important;flex-direction:column!important;
+  min-width:0!important;width:100%!important;gap:7px!important;
+  text-align:right!important;padding:11px!important;margin:0!important;
+  border:0!important;border-radius:0!important;background:#fff!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-mini{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  min-height:21px;gap:6px;flex-wrap:wrap;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-stock{
+  font-family:inherit!important;font-size:11px!important;line-height:1.5!important;
+  color:#237b48!important;font-weight:750!important;
+}
+.elementor .wd-product.pgg-wdb-card.outofstock .pgg-wdb-stock{color:#a95335!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-brand{display:flex!important;max-width:100%;gap:5px;flex-wrap:wrap;margin:0!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__card-brand{
+  display:inline-flex!important;background:#fff2dc!important;border-radius:7px!important;
+  padding:3px 6px!important;font-family:inherit!important;font-weight:750!important;font-size:10px!important;line-height:1.5!important;color:#8a5e31!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-title{
+  display:block!important;padding:0!important;margin:0!important;
+  min-height:45px!important;max-height:45px!important;overflow:hidden!important;
+  line-height:1.75!important;font-size:13px!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-title .pgg-home__product-title{
+  display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  font-family:inherit!important;font-size:13px!important;line-height:1.75!important;
+  font-weight:800!important;color:#3b3028!important;white-space:normal!important;
+}
+.elementor .wd-product.pgg-wdb-card .wd-product-cats{display:none!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-specs{
+  display:flex!important;flex-wrap:wrap!important;gap:4px!important;min-height:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-specs span{
+  padding:4px 6px!important;background:#fcfaf5!important;border:1px solid #ece4d6!important;
+  border-radius:7px!important;color:#655848!important;font-family:inherit!important;
+  font-size:10px!important;line-height:1.6!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-specs b{color:#483e32!important;font-family:inherit!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price{
+  display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  flex-wrap:wrap!important;width:100%!important;min-height:49px!important;margin:auto 0 0!important;
+  padding:6px 7px!important;background:#fff9ee!important;border:1px solid #f8ead6!important;
+  border-radius:9px!important;font-family:inherit!important;text-align:center!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price :is(bdi,.amount,ins,del,.woocommerce-Price-currencySymbol){
+  font-family:inherit!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price ins{text-decoration:none!important;color:#216b40!important;font-weight:850!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price ins :is(.amount,bdi){font-size:14px!important;color:#216b40!important;font-weight:850!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price del :is(.amount,bdi){font-size:11px!important;color:#938577!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price>.amount{font-weight:850!important;color:#216b40!important}
+.elementor .wd-product.pgg-wdb-card .product-element-top .wd-buttons{z-index:8!important}
+/* Once the shared real-cart quantity is mounted, prevent a second Add button. */
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-has-quantity .product-element-top .wd-add-btn{display:none!important}
+/* v2.7.114: quantity is an in-flow control, never a floating pill. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity button:disabled{opacity:.45!important;cursor:default!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-minus,
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-value{display:none!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-error{display:none!important;
+  padding:7px 9px;border:1px solid #efc4bb;border-radius:9px;background:#fff2ef;
+  color:#8c261b;font-family:inherit;font-weight:650;font-size:11px;line-height:1.65}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-error.is-visible{display:block!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-peek{
+  position:absolute!important;z-index:3!important;bottom:60px!important;right:7px!important;left:7px!important;
+  background:rgba(255,252,246,.97);border:1px solid #ecd6b5;border-radius:10px;padding:8px;
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-peek strong{display:block;color:#a76c1d;font-family:inherit;font-weight:800;font-size:11px;line-height:1.6}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-peek p{font-family:inherit;font-weight:500;font-size:11px;line-height:1.8;margin:0!important;color:#524335;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media(hover:hover){.elementor .wd-product.pgg-wdb-card:hover .pgg-wdb-peek{opacity:1;visibility:visible}}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions{
+  position:relative!important;inset:auto!important;transform:none!important;
+  display:block!important;padding:0!important;margin:0!important;opacity:1!important;visibility:visible!important;
+  width:100%!important;height:auto!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions .wd-add-btn{display:block!important;width:100%!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions .wd-add-btn a{
+  width:100%!important;min-height:42px!important;display:flex!important;align-items:center;justify-content:center;
+  background:#ffbc47!important;border:1px solid #e7a93e!important;border-radius:11px!important;
+  color:#4a3013!important;font-family:inherit!important;font-weight:800!important;font-size:12px!important;line-height:1.5!important;text-align:center!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-payment-badge{
+  position:relative!important;inset:auto!important;width:100%!important;max-width:100%!important;
+  margin:4px 0 0!important;font-family:inherit!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-payment-badge :is(h4,.amount,.installment-number,.installment-text){font-family:inherit!important}
+@media(max-width:767px){
+  .elementor .wd-product.pgg-wdb-card>.product-wrapper{border-radius:14px!important}
+  .elementor .wd-product.pgg-wdb-card .product-element-top.pgg-home__card-media{aspect-ratio:1.18/1!important;padding:5px!important}
+  .elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details{gap:5px!important;padding:8px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-title{min-height:39px!important;max-height:39px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-title .pgg-home__product-title{font-size:11px!important;line-height:1.7!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-specs span{font-size:9px!important;padding:2px 5px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-home__product-price{min-height:39px!important;padding:4px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-home__product-price ins :is(.amount,bdi){font-size:12px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-sale{padding:5px 6px!important;font-size:10px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-peek{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){.elementor .wd-product.pgg-wdb-card>.product-wrapper{transition:none!important}}
+
+/* v2.7.74 — clear, honest unavailable product presentation.
+   Do not advertise a sale for an item that cannot currently be purchased.
+   Preserve native links, exact price HTML and Woodmart image slider. */
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable>.product-wrapper{
+  border-color:#e6e1da!important;background:#fdfcfb!important;
+  box-shadow:0 2px 9px rgba(55,48,39,.045)!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .product-element-top.pgg-home__card-media{
+  background:#f7f6f3!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-home__product-img>img{
+  opacity:.77!important;filter:saturate(.72)!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .product-labels .onsale,
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-sale,
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-peek,
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-quantity{display:none!important}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .product-labels .out-of-stock,
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-unavailable-label{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  position:absolute!important;z-index:12!important;top:9px!important;right:9px!important;
+  left:auto!important;bottom:auto!important;width:auto!important;height:auto!important;
+  max-width:calc(100% - 18px)!important;margin:0!important;padding:7px 11px!important;
+  border:1px solid #e0d8ca!important;border-radius:9px!important;
+  background:#f3f0eb!important;color:#65594b!important;font-family:inherit!important;font-size:11px!important;font-weight:750!important;line-height:1.6!important;
+  white-space:nowrap!important;box-shadow:0 3px 9px rgba(33,29,22,.07)!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-home__product-price{
+  border-color:#e8e4dc!important;background:#f9f8f6!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-home__product-price :is(.amount,bdi,ins,del){
+  color:#716c65!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-actions .wd-add-btn a{
+  background:#f5f3ef!important;border-color:#e1dbd2!important;
+  color:#544d43!important;box-shadow:none!important;
+}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-unavailable .pgg-wdb-actions .wd-add-btn a:hover{
+  background:#ede8df!important;color:#403a31!important;
+}
+
+
+/* v2.7.76 — native Woodmart secondary actions: compact, accessible and RTL.
+   Only enhanced Elementor cards are styled. Original hrefs and Woodmart JS
+   handlers remain untouched. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions{
+  box-sizing:border-box!important;position:relative!important;inset:auto!important;
+  float:none!important;transform:none!important;translate:none!important;
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;gap:6px!important;
+  width:100%!important;max-width:100%!important;height:auto!important;
+  padding:3px 0 0!important;margin:0!important;
+  opacity:1!important;visibility:visible!important;overflow:visible!important;
+  background:transparent!important;box-shadow:none!important;border:0!important;
+}
+/* First row: the original main link, visually centered rather than stretched. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-add-btn{
+  box-sizing:border-box!important;grid-column:1/-1!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;height:auto!important;
+  position:static!important;inset:auto!important;opacity:1!important;
+  margin:0!important;padding:0!important;transform:none!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-add-btn>a{
+  box-sizing:border-box!important;display:inline-flex!important;
+  flex-direction:row!important;align-items:center!important;justify-content:center!important;
+  gap:6px!important;width:min(100%,225px)!important;max-width:100%!important;
+  min-height:40px!important;padding:8px 12px!important;
+  margin:0 auto!important;border-radius:11px!important;
+  text-align:center!important;text-decoration:none!important;
+  font-family:inherit!important;font-size:12px!important;font-weight:800!important;
+  line-height:1.6!important;white-space:normal!important;letter-spacing:normal!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-add-btn>a>span{
+  display:inline!important;position:static!important;width:auto!important;height:auto!important;
+  font:inherit!important;letter-spacing:normal!important;white-space:normal!important;
+  color:inherit!important;visibility:visible!important;
+}
+/* The plus/minus controller replaces ONLY the main Add button. */
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-has-quantity .pgg-wdb-actions>.wd-add-btn{
+  display:none!important;
+}
+/* Secondary actions: original anchors stay clickable and retain live Woodmart behavior. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn){
+  box-sizing:border-box!important;display:flex!important;align-items:stretch!important;
+  justify-content:stretch!important;float:none!important;position:relative!important;
+  inset:auto!important;transform:none!important;translate:none!important;
+  margin:0!important;padding:0!important;width:100%!important;height:auto!important;
+  min-width:0!important;max-width:none!important;
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a{
+  box-sizing:border-box!important;display:flex!important;flex-direction:column!important;
+  justify-content:center!important;align-items:center!important;gap:4px!important;
+  position:relative!important;inset:auto!important;transform:none!important;
+  width:100%!important;min-width:0!important;max-width:none!important;
+  min-height:58px!important;height:auto!important;
+  margin:0!important;padding:7px 3px!important;border:1px solid #eadfcf!important;
+  border-radius:11px!important;background:#fffaf2!important;
+  box-shadow:none!important;color:#55402b!important;
+  font-family:inherit!important;font-size:0!important;font-weight:700!important;
+  text-decoration:none!important;text-align:center!important;
+  line-height:1!important;letter-spacing:normal!important;
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+  transition:background-color .17s,border-color .17s,transform .17s!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a:hover{
+  background:#fff0d1!important;border-color:#edbc65!important;transform:translateY(-1px)!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a:focus-visible{
+  outline:2px solid #cb8319!important;outline-offset:2px!important;
+}
+/* Replace Woodmart pseudo-icons visually (not action text or handlers). */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a::before{
+  content:""!important;display:block!important;position:static!important;
+  width:20px!important;height:20px!important;min-width:20px!important;
+  margin:0!important;padding:0!important;border:0!important;
+  background-color:transparent!important;background-repeat:no-repeat!important;
+  background-position:center!important;background-size:20px 20px!important;
+  font-size:0!important;line-height:0!important;
+  mask:none!important;-webkit-mask:none!important;
+  opacity:1!important;transform:none!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.quick-view>a::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2355402b%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2012s3.8-7%2010-7%2010%207%2010%207-3.8%207-10%207S2%2012%202%2012Z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E")!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-compare-btn>a::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2355402b%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%203v15m0-15L4%206m3-3%203%203M17%2021V6m0%2015-3-3m3%203%203-3%22%2F%3E%3Cpath%20d%3D%22M3%2010h8M13%2014h8%22%2F%3E%3C%2Fsvg%3E")!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-wishlist-btn>a::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2355402b%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20.8%205.6a5.5%205.5%200%200%200-7.8%200L12%206.7l-1.1-1.1a5.5%205.5%200%200%200-7.8%207.8L12%2022l8.8-8.6a5.5%205.5%200%200%200%200-7.8Z%22%2F%3E%3C%2Fsvg%3E")!important}
+/* Compact captions; old Woo/Woodmart span and text remain accessible. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.quick-view>a::after{content:"مشاهده سریع"!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-compare-btn>a::after{content:"مقایسه"!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-wishlist-btn>a::after{content:"علاقه‌مندی"!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a::after{
+  display:block!important;position:static!important;white-space:nowrap!important;
+  max-width:100%!important;padding:0!important;margin:0!important;
+  color:#55402b!important;font-family:inherit!important;font-size:10px!important;
+  line-height:1.45!important;font-weight:750!important;letter-spacing:normal!important;
+  overflow:hidden!important;text-overflow:ellipsis!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a>span{
+  font-size:0!important;line-height:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions .wd-wishlist-btn a.added,
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions .wd-compare-btn a.added{
+  background:#fff0e3!important;border-color:#edbd8f!important;
+}
+@media(max-width:767px){
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions{gap:4px!important;padding-top:2px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-add-btn>a{
+    min-height:38px!important;padding:7px 8px!important;font-size:11px!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a{
+    min-height:42px!important;padding:8px 2px!important;gap:0!important;border-radius:10px!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a::after{
+    display:none!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+ .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a{transition:none!important}
+}
+
+/* v2.7.77 – smaller eye, comparison, heart icons in ALL bridge modes. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a::before{
+ width:16px!important;height:16px!important;min-width:16px!important;
+ background-size:16px 16px!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a{
+ gap:3px!important;min-height:51px!important;
+}
+@media(max-width:767px){
+ .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.quick-view,.wd-compare-btn,.wd-wishlist-btn)>a{min-height:40px!important}
+}
+
+
+/* v2.7.78 — direct product details instead of Woodmart quick view.
+   Only opt-in Elementor/Woodmart cards, compact secondary actions. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:4px!important;padding:1px 0 0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions.pgg-wdb-actions--two{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn){
+  box-sizing:border-box!important;display:flex!important;position:static!important;
+  flex:1 1 auto!important;width:100%!important;min-width:0!important;height:auto!important;
+  float:none!important;margin:0!important;padding:0!important;transform:none!important;
+  visibility:visible!important;opacity:1!important;background:transparent!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a{
+  box-sizing:border-box!important;display:flex!important;flex-direction:row!important;
+  align-items:center!important;justify-content:center!important;gap:4px!important;
+  width:100%!important;min-width:0!important;height:38px!important;min-height:38px!important;
+  padding:3px 4px!important;margin:0!important;border-radius:9px!important;
+  background:#fffaf2!important;border:1px solid #eadfcf!important;color:#55402b!important;
+  font-family:inherit!important;white-space:nowrap!important;font-size:0!important;
+  text-decoration:none!important;text-align:center!important;line-height:1!important;
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a::before{
+  content:""!important;display:block!important;flex:0 0 15px!important;
+  width:15px!important;min-width:15px!important;height:15px!important;
+  padding:0!important;margin:0!important;position:static!important;
+  background-repeat:no-repeat!important;background-position:center!important;
+  background-size:15px 15px!important;border:0!important;
+  transform:none!important;opacity:1!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.pgg-wdb-details-btn>a::before{
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2355402b%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%204h9a2%202%200%200%201%202%202v12a2%202%200%200%201-2%202H7a2%202%200%200%201-2-2V7a3%203%200%200%201%203-3Z%22%2F%3E%3Cpath%20d%3D%22M9%2010h6M9%2014h6%22%2F%3E%3C%2Fsvg%3E")!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.pgg-wdb-details-btn>a::after{content:"جزئیات"!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a::after{
+  display:block!important;position:static!important;max-width:100%!important;
+  font-family:inherit!important;font-weight:750!important;font-size:10px!important;
+  line-height:1.3!important;white-space:nowrap!important;overflow:hidden!important;
+  text-overflow:ellipsis!important;margin:0!important;padding:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a:hover{
+  background:#fff0d1!important;border-color:#edbc65!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a:focus-visible{
+  outline:2px solid #cb8319!important;outline-offset:2px!important;
+}
+@media(max-width:767px){
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions{gap:4px!important;padding-top:1px!important}
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a{
+    height:38px!important;min-height:38px!important;gap:0!important;padding:3px!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a::after{display:none!important}
+}
+
+
+/* v2.7.102: leaner Woodmart/Elementor cards, scoped to opted-in bridge. */
+.elementor .wd-product.pgg-wdb-card .product-element-top.pgg-home__card-media{aspect-ratio:1.18!important}
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details{gap:5px!important;padding:8px!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-title{min-height:0!important;max-height:42px!important}
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price{min-height:36px!important;margin-top:auto!important;padding:4px!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>.wd-add-btn>a{background:#ffbc47!important;color:#3b2a10!important;border:1px solid #dba035!important;min-height:42px!important;font-weight:900!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-actions>:is(.pgg-wdb-details-btn,.wd-compare-btn,.wd-wishlist-btn)>a{min-height:42px!important;padding:5px 3px!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra{margin:0!important;min-width:0;border-top:1px solid #f1e7d9}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra summary{display:flex;align-items:center;justify-content:space-between;gap:6px;cursor:pointer;color:#835b24;font-size:11px;font-weight:800;min-height:28px;list-style:none}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra summary::-webkit-details-marker{display:none}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra .pgg-wdb-card-extra-sign{width:20px;height:20px;display:grid;place-items:center;border-radius:6px;background:#fff2dd;border:1px solid #eed4ab;font-size:15px}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra[open] .pgg-wdb-card-extra-sign{font-size:0}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra[open] .pgg-wdb-card-extra-sign::before{content:'−';font-size:16px}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-extra-body{font-size:11px;line-height:1.7;padding:7px;background:#fffaf3;border-radius:8px}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-extra-body .pgg-wdb-specs{display:flex!important}
+@media(max-width:767px){
+ .elementor .wd-product.pgg-wdb-card .product-element-top.pgg-home__card-media{aspect-ratio:1.22!important;padding:4px!important}
+ .elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details{padding:6px!important;gap:4px!important}
+ .elementor .wd-product.pgg-wdb-card .pgg-wdb-peek{display:none!important}
+ .elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra summary{font-size:10px;min-height:26px}
+}
+.elementor .wd-product.pgg-wdb-card[hidden]{display:none!important}
+
+/* v2.7.113 — FIX Elementor/Woodmart quantity placement.
+   The old pill used position:absolute at bottom-left; that overlaps price/BNPL
+   in regular carousels and outside the homepage. Scope strictly to bridged cards. */
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-quantity{
+  box-sizing:border-box!important;
+  position:relative!important;inset:auto!important;top:auto!important;right:auto!important;
+  bottom:auto!important;left:auto!important;transform:none!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  flex:0 0 auto!important;float:none!important;align-self:stretch!important;
+  width:100%!important;min-width:0!important;max-width:100%!important;
+  min-height:44px!important;height:auto!important;
+  margin:2px 0 0!important;padding:3px 4px!important;gap:6px!important;
+  direction:rtl!important;border-radius:11px!important;
+  border:1px solid #efd5a6!important;background:#fff9ed!important;
+  box-shadow:none!important;z-index:1!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-btn{
+  box-sizing:border-box!important;position:static!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 38px!important;width:38px!important;min-width:38px!important;max-width:38px!important;
+  height:38px!important;min-height:38px!important;
+  padding:0!important;margin:0!important;border-radius:8px!important;
+  font-size:21px!important;line-height:1!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity output.pgg-home__qty-value{
+  flex:1 1 auto!important;min-width:18px!important;text-align:center!important;
+  line-height:1.4!important;font-size:16px!important;font-weight:850!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-add-label{display:none!important}
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-quantity[data-quantity="0"]{
+  width:100%!important;min-height:44px!important;height:auto!important;
+  background:#ffbc47!important;border-color:#e2a437!important;padding:3px!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-plus{
+  width:100%!important;max-width:none!important;min-width:0!important;
+  flex:1 1 auto!important;min-height:38px!important;height:38px!important;
+  background:#ffbc47!important;color:#372712!important;border-radius:8px!important;
+  font-weight:900!important;white-space:nowrap!important;gap:7px!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-add-label{
+  display:inline!important;position:static!important;visibility:visible!important;
+  font-size:13px!important;font-weight:900!important;line-height:1.4!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-symbol{
+  font-size:20px!important;line-height:1!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-error.is-visible{
+  position:static!important;order:4!important;flex:0 0 100%!important;width:100%!important;
+  max-width:100%!important;margin:4px 0 0!important;box-shadow:none!important;
+}
+/* The error remains on its own line without :has() compatibility requirements. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity{flex-wrap:wrap!important}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-error{flex:0 0 100%!important}
+.elementor .wd-product.pgg-wdb-card.pgg-wdb-has-quantity .pgg-wdb-actions > .wd-add-btn{
+  display:none!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-card-extra{
+  order:99!important;width:100%!important;max-width:100%!important;
+  margin:4px 0 0!important;align-self:stretch!important;
+}
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-payment-badge{
+  flex:0 0 auto!important;width:100%!important;max-width:100%!important;
+  margin:2px 0!important;align-self:stretch!important;
+}
+@media(max-width:767px){
+  .elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-quantity{
+    width:100%!important;min-width:0!important;min-height:42px!important;padding:2px 3px!important;
+    margin:2px 0 0!important;left:auto!important;bottom:auto!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity .pgg-home__qty-btn{
+    flex-basis:36px!important;width:36px!important;min-width:36px!important;
+    max-width:36px!important;height:36px!important;min-height:36px!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-plus{
+    flex:1 1 auto!important;width:100%!important;max-width:none!important;min-width:0!important;
+  }
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-add-label{
+    font-size:12px!important;
+  }
+}
+
+/* Ensure fixed card widths include padding and borders inside Elementor carousels. */
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-home__product-price,
+.elementor .wd-product.pgg-wdb-card .product-element-bottom.pgg-home__product-details > .pgg-wdb-payment-badge{
+  box-sizing:border-box!important;min-width:0!important;
+}
+
+/* v2.7.114 — final consistent controls and price accessibility for narrow product grids. */
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity:not([data-quantity="0"]) .pgg-home__qty-plus{
+  background:#ffbc47!important;color:#30220d!important;border:0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity:not([data-quantity="0"]) .pgg-home__qty-minus{
+  background:#fff!important;color:#8a331e!important;border:1px solid #ebd8c0!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity button:focus-visible,
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-card-extra summary:focus-visible{
+  outline:2px solid #98621c!important;outline-offset:2px!important;
+}
+.elementor .wd-product.pgg-wdb-card .pgg-wdb-payment-badge,
+.elementor .wd-product.pgg-wdb-card .pgg-home__product-price{max-width:100%!important;overflow-wrap:normal!important}
+@media(max-width:767px){
+  .elementor .wd-product.pgg-wdb-card .pgg-home__product-price ins :is(.amount,bdi){font-size:13px!important}
+}
+@media(max-width:390px){
+  .elementor .wd-product.pgg-wdb-card .pgg-wdb-quantity[data-quantity="0"] .pgg-home__qty-add-label{
+    font-size:11px!important;letter-spacing:-.2px!important;
+  }
+}

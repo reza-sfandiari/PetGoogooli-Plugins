@@ -1,0 +1,22 @@
+/* v2.7.102: native WooCommerce/Woodmart card polish, no checkout or PDP overrides. */
+/* Fallback for third-party loops that explicitly render unavailable WC cards. */
+.woocommerce ul.products li.product.outofstock,
+.woocommerce .products .product.outofstock,
+.wd-products .wd-product.outofstock{display:none!important}
+/* Direct purchase link must read visually as the primary action. */
+.woocommerce ul.products li.product a.button.add_to_cart_button,
+.woocommerce ul.products li.product a.button.product_type_variable,
+.wd-products .wd-product:not(.pgg-wdb-card) .wd-add-btn>a{
+  background:#ffbc47!important;color:#37270e!important;border:1px solid #d9a035!important;
+  border-radius:10px!important;box-shadow:0 2px 7px rgba(126,79,10,.12)!important;
+  font-weight:850!important;text-decoration:none!important;
+}
+.woocommerce ul.products li.product a.button.add_to_cart_button:hover,
+.woocommerce ul.products li.product a.button.product_type_variable:hover,
+.wd-products .wd-product:not(.pgg-wdb-card) .wd-add-btn>a:hover{
+  background:#f4b536!important;color:#2e200e!important;
+}
+@media(max-width:767px){
+  .woocommerce ul.products li.product a.button.add_to_cart_button,
+  .woocommerce ul.products li.product a.button.product_type_variable{font-weight:850!important;min-height:40px!important}
+}
